@@ -1,8 +1,8 @@
-import { a as __toESM, i as __toCommonJS, t as __commonJSMin } from "./_chunks/rolldown-runtime-ppdSCyCg.js";
-import { n as _polyfill_node_crypto_exports, r as init__polyfill_node_crypto } from "./_chunks/polyfills-B7DMYx1F.js";
+import { a as __toESM, i as __toCommonJS, t as __commonJSMin } from "./_chunks/rolldown-runtime-BuyAiOSE.js";
+import { n as _polyfill_node_crypto_exports, r as init__polyfill_node_crypto } from "./_chunks/polyfills-CzUYf7E3.js";
 
-var require_alea = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	(function(global, module$6, define) {
+var require_alea = /* @__PURE__ */ __commonJSMin(((exports, module, this$7) => {
+	(function(global, module, define) {
 		function Alea(seed) {
 			var me = this, mash = Mash();
 			me.next = function() {
@@ -65,16 +65,16 @@ var require_alea = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			};
 			return mash;
 		}
-		if (module$6 && module$6.exports) module$6.exports = impl;
+		if (module && module.exports) module.exports = impl;
 		else if (define && define.amd) define(function() {
 			return impl;
 		});
 		else this.alea = impl;
-	})(exports, typeof module == "object" && module, typeof define == "function" && define);
+	})(this$7, typeof module == "object" && module, typeof define == "function" && define);
 }));
 
-var require_xor128 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	(function(global, module$5, define) {
+var require_xor128 = /* @__PURE__ */ __commonJSMin(((exports, module, this$6) => {
+	(function(global, module, define) {
 		function XorGen(seed) {
 			var me = this, strseed = "";
 			me.x = 0;
@@ -122,16 +122,16 @@ var require_xor128 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			}
 			return prng;
 		}
-		if (module$5 && module$5.exports) module$5.exports = impl;
+		if (module && module.exports) module.exports = impl;
 		else if (define && define.amd) define(function() {
 			return impl;
 		});
 		else this.xor128 = impl;
-	})(exports, typeof module == "object" && module, typeof define == "function" && define);
+	})(this$6, typeof module == "object" && module, typeof define == "function" && define);
 }));
 
-var require_xorwow = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	(function(global, module$4, define) {
+var require_xorwow = /* @__PURE__ */ __commonJSMin(((exports, module, this$5) => {
+	(function(global, module, define) {
 		function XorGen(seed) {
 			var me = this, strseed = "";
 			me.next = function() {
@@ -184,16 +184,16 @@ var require_xorwow = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			}
 			return prng;
 		}
-		if (module$4 && module$4.exports) module$4.exports = impl;
+		if (module && module.exports) module.exports = impl;
 		else if (define && define.amd) define(function() {
 			return impl;
 		});
 		else this.xorwow = impl;
-	})(exports, typeof module == "object" && module, typeof define == "function" && define);
+	})(this$5, typeof module == "object" && module, typeof define == "function" && define);
 }));
 
-var require_xorshift7 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	(function(global, module$3, define) {
+var require_xorshift7 = /* @__PURE__ */ __commonJSMin(((exports, module, this$4) => {
+	(function(global, module, define) {
 		function XorGen(seed) {
 			var me = this;
 			me.next = function() {
@@ -256,16 +256,16 @@ var require_xorshift7 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			}
 			return prng;
 		}
-		if (module$3 && module$3.exports) module$3.exports = impl;
+		if (module && module.exports) module.exports = impl;
 		else if (define && define.amd) define(function() {
 			return impl;
 		});
 		else this.xorshift7 = impl;
-	})(exports, typeof module == "object" && module, typeof define == "function" && define);
+	})(this$4, typeof module == "object" && module, typeof define == "function" && define);
 }));
 
-var require_xor4096 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	(function(global, module$2, define) {
+var require_xor4096 = /* @__PURE__ */ __commonJSMin(((exports, module, this$3) => {
+	(function(global, module, define) {
 		function XorGen(seed) {
 			var me = this;
 			me.next = function() {
@@ -348,16 +348,16 @@ var require_xor4096 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			}
 			return prng;
 		}
-		if (module$2 && module$2.exports) module$2.exports = impl;
+		if (module && module.exports) module.exports = impl;
 		else if (define && define.amd) define(function() {
 			return impl;
 		});
 		else this.xor4096 = impl;
-	})(exports, typeof module == "object" && module, typeof define == "function" && define);
+	})(this$3, typeof module == "object" && module, typeof define == "function" && define);
 }));
 
-var require_tychei = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	(function(global, module$1, define) {
+var require_tychei = /* @__PURE__ */ __commonJSMin(((exports, module, this$2) => {
+	(function(global, module, define) {
 		function XorGen(seed) {
 			var me = this, strseed = "";
 			me.next = function() {
@@ -411,15 +411,15 @@ var require_tychei = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			}
 			return prng;
 		}
-		if (module$1 && module$1.exports) module$1.exports = impl;
+		if (module && module.exports) module.exports = impl;
 		else if (define && define.amd) define(function() {
 			return impl;
 		});
 		else this.tychei = impl;
-	})(exports, typeof module == "object" && module, typeof define == "function" && define);
+	})(this$2, typeof module == "object" && module, typeof define == "function" && define);
 }));
 
-var require_seedrandom$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+var require_seedrandom$1 = /* @__PURE__ */ __commonJSMin(((exports, module, this$1) => {
 	(function(global, pool, math) {
 		var width = 256, chunks = 6, digits = 52, rngname = "random", startdenom = math.pow(width, chunks), significance = math.pow(2, digits), overflow = significance * 2, mask = width - 1, nodecrypto;
 		function seedrandom(seed, options, callback) {
@@ -532,7 +532,7 @@ var require_seedrandom$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			return seedrandom;
 		});
 		else math["seed" + rngname] = seedrandom;
-	})(typeof self !== "undefined" ? self : exports, [], Math);
+	})(typeof self !== "undefined" ? self : this$1, [], Math);
 }));
 
 var require_seedrandom = /* @__PURE__ */ __commonJSMin(((exports, module) => {
@@ -1064,14 +1064,28 @@ function buildPermutationTable(random) {
 	return p;
 }
 
-/**
-* @alias pex-random
-*/
+const CURL_EPSILON = .01;
+/** @alias pex-random */
 var Random = class Random {
-	/**
-	* @private
-	*/
+	/** @private */
 	static #instanceCount = 0;
+	static #createNoise(rng) {
+		return {
+			noise2D: createNoise2D(rng),
+			noise3D: createNoise3D(rng),
+			noise4D: createNoise4D(rng)
+		};
+	}
+	static #derivative(noise, axis, x, y, z, w) {
+		const dx = axis == 0 ? CURL_EPSILON : 0;
+		const dy = axis == 1 ? CURL_EPSILON : 0;
+		const dz = axis == 2 ? CURL_EPSILON : 0;
+		return (noise(x + dx, y + dy, z + dz, w) - noise(x - dx, y - dy, z - dz, w)) / (2 * CURL_EPSILON);
+	}
+	#seed;
+	#simplex;
+	#simplexVec2;
+	#simplexVec3;
 	/**
 	* @private
 	* @property {number} NOW Runtime performance.now() value.
@@ -1079,7 +1093,8 @@ var Random = class Random {
 	static NOW = performance.now();
 	/**
 	* Creates an instance of Random.
-	* @param {string|number} [seed=Random.NOW + Random.#instanceCount]
+	*
+	* @param {string | number} [seed=Random.NOW + Random.#instanceCount]
 	*/
 	constructor(seed = Random.NOW + Random.#instanceCount) {
 		this.seed(seed);
@@ -1087,26 +1102,53 @@ var Random = class Random {
 	}
 	/**
 	* Create an instance of Random.
-	* @param {string|number} [seed] If omitted, the global PRNG seed will be used and incremented for each local PRNG.
+	*
+	* @param {string | number} [seed] If omitted, the global PRNG seed will be
+	*   used and incremented for each local PRNG.
 	* @returns {Random}
 	*/
 	create = (seed) => new Random(seed);
 	/**
 	* Set the seed for the random number generator.
+	*
 	* @param {string} s Seed value
 	*/
 	seed(s) {
 		this.rng = (0, import_seedrandom.default)(s);
-		this.simplex = {
-			noise2D: createNoise2D(this.rng),
-			noise3D: createNoise3D(this.rng),
-			noise4D: createNoise4D(this.rng)
-		};
+		if (s != null && Object.is(s, this.#seed)) return;
+		this.#seed = s;
+		this.#simplex = null;
+		this.#simplexVec2 = null;
+		this.#simplexVec3 = null;
+	}
+	#noiseRng(channel = "") {
+		return (0, import_seedrandom.default)(this.#seed == null ? void 0 : [this.#seed, `\0noise${channel}`]);
+	}
+	/** @private */
+	get simplex() {
+		this.#simplex ||= Random.#createNoise(this.#noiseRng());
+		return this.#simplex;
+	}
+	/** @private */
+	get simplexVec2() {
+		this.#simplexVec2 ||= [this.simplex.noise3D, createNoise3D(this.#noiseRng(1))];
+		return this.#simplexVec2;
+	}
+	/** @private */
+	get simplexVec3() {
+		this.#simplexVec3 ||= [
+			this.simplex.noise4D,
+			createNoise4D(this.#noiseRng(1)),
+			createNoise4D(this.#noiseRng(2))
+		];
+		return this.#simplexVec3;
 	}
 	/**
 	* Get a float between min and max. Defaults to:
+	*
 	* - `0 <= x < 1` if no argument supplied
 	* - `0 <= x < max` if only one argument supplied
+	*
 	* @param {number} [min]
 	* @param {number} [max]
 	* @returns {number}
@@ -1123,8 +1165,10 @@ var Random = class Random {
 	}
 	/**
 	* Get an int between min and max. Defaults to:
+	*
 	* - `0 <= x < Number.MAX_SAFE_INTEGER` if no argument supplied
 	* - `0 <= x < max` if only one argument supplied
+	*
 	* @param {number} [min]
 	* @param {number} [max]
 	* @returns {number}
@@ -1141,74 +1185,87 @@ var Random = class Random {
 	}
 	/**
 	* Get a vec2 included in a radius.
-	* @param {number} [r=1] radius
-	* @returns {import("./types.js").vec2}
+	*
+	* @param {number} [r=1] Radius
+	* @param {import("pex-math").Vec2} [out=[]]
+	* @returns {import("pex-math").Vec2}
 	*/
-	vec2(r = 1) {
+	vec2(r = 1, out = []) {
 		const x = 2 * this.rng() - 1;
 		const y = 2 * this.rng() - 1;
 		const rr = this.rng() * r;
 		const len = Math.sqrt(x * x + y * y);
-		return [rr * x / len, rr * y / len];
+		out[0] = rr * x / len;
+		out[1] = rr * y / len;
+		return out;
 	}
 	/**
 	* Get a vec3 included in a radius.
-	* @param {number} [r=1] radius
-	* @returns {import("./types.js").vec3}
+	*
+	* @param {number} [r=1] Radius
+	* @param {import("pex-math").Vec3} [out=[]]
+	* @returns {import("pex-math").Vec3}
 	*/
-	vec3(r = 1) {
+	vec3(r = 1, out = []) {
 		const x = 2 * this.rng() - 1;
 		const y = 2 * this.rng() - 1;
 		const z = 2 * this.rng() - 1;
 		const rr = this.rng() * r;
 		const len = Math.sqrt(x * x + y * y + z * z);
-		return [
-			rr * x / len,
-			rr * y / len,
-			rr * z / len
-		];
+		out[0] = rr * x / len;
+		out[1] = rr * y / len;
+		out[2] = rr * z / len;
+		return out;
 	}
 	/**
 	* Get a vec2 included in a rectangle.
-	* @param {number} rect rectangle
-	* @returns {import("./types.js").vec2}
+	*
+	* @param {number} rect Rectangle
+	* @param {import("pex-math").Vec2} [out=[]]
+	* @returns {import("pex-math").Vec2}
 	*/
-	vec2InRect(rect) {
-		return [rect[0][0] + this.rng() * (rect[1][0] - rect[0][0]), rect[0][1] + this.rng() * (rect[1][1] - rect[0][1])];
+	vec2InRect(rect, out = []) {
+		out[0] = rect[0][0] + this.rng() * (rect[1][0] - rect[0][0]);
+		out[1] = rect[0][1] + this.rng() * (rect[1][1] - rect[0][1]);
+		return out;
 	}
 	/**
 	* Get a vec3 included in a rectangle bbox.
-	* @param {number} bbox rectangle bbox
-	* @returns {import("./types.js").vec3}
+	*
+	* @param {number} bbox Rectangle bbox
+	* @param {import("pex-math").Vec3} [out=[]]
+	* @returns {import("pex-math").Vec3}
 	*/
-	vec3InAABB(bbox) {
-		return [
-			bbox[0][0] + this.rng() * (bbox[1][0] - bbox[0][0]),
-			bbox[0][1] + this.rng() * (bbox[1][1] - bbox[0][1]),
-			bbox[0][2] + this.rng() * (bbox[1][2] - bbox[0][2])
-		];
+	vec3InAABB(bbox, out = []) {
+		out[0] = bbox[0][0] + this.rng() * (bbox[1][0] - bbox[0][0]);
+		out[1] = bbox[0][1] + this.rng() * (bbox[1][1] - bbox[0][1]);
+		out[2] = bbox[0][2] + this.rng() * (bbox[1][2] - bbox[0][2]);
+		return out;
 	}
 	/**
 	* Get a random quaternion.
+	*
+	* @param {import("pex-math").Quat} [out=[]]
+	* @returns {import("pex-math").Quat}
 	* @see [Graphics Gems III, Edited by David Kirk, III.6 UNIFORM RANDOM ROTATIONS]
 	* @see [Steve LaValle]{@link https://web.archive.org/web/20211105205926/http://planning.cs.uiuc.edu/node198.html}
-	* @returns {import("./types.js").quat}
 	*/
-	quat() {
+	quat(out = []) {
 		const x0 = this.rng();
 		const theta1 = 2 * Math.PI * this.rng();
 		const theta2 = 2 * Math.PI * this.rng();
 		const r1 = Math.sqrt(1 - x0);
 		const r2 = Math.sqrt(x0);
-		return [
-			Math.sin(theta1) * r1,
-			Math.cos(theta1) * r1,
-			Math.sin(theta2) * r2,
-			Math.cos(theta2) * r2
-		];
+		out[0] = Math.sin(theta1) * r1;
+		out[1] = Math.cos(theta1) * r1;
+		out[2] = Math.sin(theta2) * r2;
+		out[3] = Math.cos(theta2) * r2;
+		return out;
 	}
 	/**
-	* Returns a chance of an event occuring according to a given probability between 0 and 1.
+	* Returns a chance of an event occuring according to a given probability
+	* between 0 and 1.
+	*
 	* @param {number} [probability=0.5] Float between 0 and 1.
 	* @returns {boolean}
 	*/
@@ -1217,47 +1274,119 @@ var Random = class Random {
 	}
 	/**
 	* Gets a random element from a list.
+	*
 	* @param {Array} list
-	* @returns {*}
+	* @returns {any}
 	*/
 	element(list) {
 		return list[Math.floor(this.rng() * list.length)];
 	}
 	/**
 	* Samples the noise field in 2 dimensions.
+	*
 	* @param {number} x
 	* @param {number} y
-	* @returns {number} in the interval [-1, 1]
+	* @returns {number} In the interval [-1, 1]
 	*/
 	noise2(x, y) {
 		return this.simplex.noise2D(x, y);
 	}
 	/**
 	* Samples the noise field in 3 dimensions.
+	*
 	* @param {number} x
 	* @param {number} y
 	* @param {number} z
-	* @returns {number} in the interval [-1, 1]
+	* @returns {number} In the interval [-1, 1]
 	*/
 	noise3(x, y, z) {
 		return this.simplex.noise3D(x, y, z);
 	}
 	/**
 	* Samples the noise field in 4 dimensions.
+	*
 	* @param {number} x
 	* @param {number} y
 	* @param {number} z
 	* @param {number} w
-	* @returns {number} in the interval [-1, 1]
+	* @returns {number} In the interval [-1, 1]
 	*/
 	noise4(x, y, z, w) {
 		return this.simplex.noise4D(x, y, z, w);
 	}
 	/**
-	* Fractional Brownian motion (also called fractal Brownian motion) noise. Default to 1/f noise with 8 octaves.
+	* Samples a vector noise field in 2 dimensions.
+	*
+	* @param {number} x
+	* @param {number} y
+	* @param {number} [z=0] E.g. time
+	* @param {import("pex-math").Vec2} [out=[]]
+	* @returns {import("pex-math").Vec2} Each component in the interval [-1, 1]
+	*/
+	vec2Noise(x, y, z = 0, out = []) {
+		const [nx, ny] = this.simplexVec2;
+		out[0] = nx(x, y, z);
+		out[1] = ny(x, y, z);
+		return out;
+	}
+	/**
+	* Samples a vector noise field in 3 dimensions.
+	*
+	* @param {number} x
+	* @param {number} y
+	* @param {number} z
+	* @param {number} [w=0] E.g. time
+	* @param {import("pex-math").Vec3} [out=[]]
+	* @returns {import("pex-math").Vec3} Each component in the interval [-1, 1]
+	*/
+	vec3Noise(x, y, z, w = 0, out = []) {
+		const [nx, ny, nz] = this.simplexVec3;
+		out[0] = nx(x, y, z, w);
+		out[1] = ny(x, y, z, w);
+		out[2] = nz(x, y, z, w);
+		return out;
+	}
+	/**
+	* Samples a divergence-free curl noise field in 2 dimensions.
+	*
+	* @param {number} x
+	* @param {number} y
+	* @param {number} [t=0] Time
+	* @param {import("pex-math").Vec2} [out=[]]
+	* @returns {import("pex-math").Vec2}
+	* @see [Bridson et al., Curl-Noise for Procedural Fluid Flow]{@link https://doi.org/10.1145/1239451.1239497}
+	*/
+	curl2(x, y, t = 0, out = []) {
+		const noise = this.simplex.noise3D;
+		out[0] = Random.#derivative(noise, 1, x, y, t);
+		out[1] = -Random.#derivative(noise, 0, x, y, t);
+		return out;
+	}
+	/**
+	* Samples a divergence-free curl noise field in 3 dimensions.
+	*
+	* @param {number} x
+	* @param {number} y
+	* @param {number} z
+	* @param {number} [t=0] Time
+	* @param {import("pex-math").Vec3} [out=[]]
+	* @returns {import("pex-math").Vec3}
+	* @see [Bridson et al., Curl-Noise for Procedural Fluid Flow]{@link https://doi.org/10.1145/1239451.1239497}
+	*/
+	curl3(x, y, z, t = 0, out = []) {
+		const [nx, ny, nz] = this.simplexVec3;
+		out[0] = Random.#derivative(nz, 1, x, y, z, t) - Random.#derivative(ny, 2, x, y, z, t);
+		out[1] = Random.#derivative(nx, 2, x, y, z, t) - Random.#derivative(nz, 0, x, y, z, t);
+		out[2] = Random.#derivative(ny, 0, x, y, z, t) - Random.#derivative(nx, 1, x, y, z, t);
+		return out;
+	}
+	/**
+	* Fractional Brownian motion (also called fractal Brownian motion) noise.
+	* Default to 1/f noise with 8 octaves.
+	*
 	* @param {import("./types.js").FBMOptions} options
-	* @param  {...number} d x, y, z?, w?
-	* @returns {number} in the interval [-1, 1]
+	* @param {...number} d X, y, z?, w?
+	* @returns {number} In the interval [-1, 1]
 	*/
 	fbm({ octaves = 8, lacunarity = 2, gain = .5, frequency = 1, amplitude = gain, noise }, ...d) {
 		let value = 0;

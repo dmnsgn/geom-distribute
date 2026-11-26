@@ -1,21 +1,19 @@
-import { a as __toESM, r as __exportAll, t as __commonJSMin } from "./_chunks/rolldown-runtime-ppdSCyCg.js";
-import { G as updateBuffer, U as createBuffer, V as createTimestampQuery, W as isGpuBuffer, a as copyExternalImage, c as generateMipmaps, d as textureByteSize, h as frameState, l as isGpuTexture, m as commandsState, o as createTexture, s as fullMipLevelCount } from "./_chunks/vertex-layout-ByhEderR.js";
-import { c as submit, d as endFrame, i as createSampler, l as beginFrame } from "./_chunks/lib-CbyljHbD.js";
-import { $ as EPSILON, A as multQuat, B as fromQuat, C as copy, D as length, E as dot, F as vec3_exports, H as identity, I as distance$1, J as perspectiveZO, K as mult, M as scale, N as set, O as lerp, P as sub, Q as transpose, R as create$1, S as addScaled, T as distance, U as invert, V as frustumZO, W as lookAt, X as set$2, Y as scale$1, Z as translate, _ as create$4, a as normalize, at as create$3, b as vec4_exports, c as slerp, d as set$4, dt as identity$1, et as clamp, h as set3, ht as translate$1, i as fromMat4, j as normalize$1, k as multMat4, m as set$3, mt as scale$2, nt as toDegrees, ot as fromMat2x3, pt as rotate, q as orthoZO, r as create$2, rt as toRadians, s as set$1, st as fromMat4$1, tt as lerp$1, ut as create$5, v as multMat4$1, w as create, x as add, y as set$5, z as determinant } from "./_chunks/pex-math-C8hwTnFH.js";
-import { t as Buffer } from "./_chunks/polyfills-B7DMYx1F.js";
-import { $ as hooksKey, A as NAMESPACE, B as areaPowerToLuminance, C as uniformName, D as vertexPreviousWorld, E as vertexOutputStruct, F as TEMP_MAT4, G as exposureFromEV100, H as computeFrustumPlanes, I as TEMP_QUAT, J as getDefaultViewport, K as fullscreenTriangle, L as TEMP_VEC3, M as TEMP_BOUNDS_POINTS, N as TEMP_FRUSTUM, O as vertexTransform, P as TEMP_MAT3, Q as getSkyboxEnvMap, R as TEMP_VEC4, S as textureSamplerDeclaration, T as vertexJitter, U as definesKey, V as compareStrings, W as ev100, X as getEnvironmentRotation, Y as getDirname, Z as getFileExtension, _ as modelStruct, _t as size, a as SCENE_OUTPUT_MEMBERS, at as pointPowerToIntensity, b as textureMatrixField, c as createBindingAllocator, ct as spotPowerToIntensity, d as frameStruct, dt as empty, et as isAABBInFrustum, f as getDefineFlags, ft as fromPoints, g as locationMembers, gt as isEmpty, h as hookMembers, ht as includePoint, i as FRAGMENT_VELOCITY, it as pointIntensityToPower, j as TEMP_AABB, k as vertexVelocity, lt as utils_exports, m as hookBindingsDeclaration, mt as includeAABB, n as fullscreenVertex, nt as mapKeys, o as VELOCITY_MEMBERS, ot as quad, p as getTexCoordGetter, pt as getCorners, q as getCubeFaceCamera, r as postProcessingStruct, rt as mapValues, s as bindingDeclaration, st as spotIntensityToPower, t as FRAGMENT_COORD, tt as isObject, u as fragmentOutputStruct, ut as create$6, v as samplerName, w as vertexInputStruct, x as textureMatrixName, y as sceneOutputMembers, z as Y_UP } from "./_chunks/common-BiA813CC.js";
-import { a as inverseMat4, c as quatToMat4, i as glslMod, l as random, n as PI, o as max3, r as TWO_PI, s as multQuat$1, u as saturate } from "./_chunks/math-CwQZH5H7.js";
-import { n as lumaShader, t as finalShader } from "./_chunks/final-Db87XKdR.js";
-import { t as encode_decode_default } from "./_chunks/encode-decode-DxwgT9tU.js";
-import { n as thresholdShader, r as upsampleShader, t as downsampleShader } from "./_chunks/bloom-BgckP8aE.js";
-import { t as depth_read_default } from "./_chunks/depth-read-DxwvLw-k.js";
-import { n as TONE_MAP_OPERATORS, r as combineShader, t as TONE_MAP_DEFINE } from "./_chunks/combine-hRSyhc7m.js";
-import { a as saoShader, i as gtaoShader, n as depthPyramidShader, r as gtaoDenoiseShader, t as bilateralBlurShader } from "./_chunks/ssao-JM5aNoS4.js";
-import { a as dofGatherShader, c as dofTileDilateShader, i as dofFocusShader, l as dofTileMaxXShader, n as dofCompositeShader, o as dofPostFilterShader, r as dofDownsampleShader, s as dofPrefilterShader, t as dofCoCResolveShader, u as dofTileMaxYShader } from "./_chunks/dof-BFusxSKr.js";
-import { i as lensFlareStreakShader, n as lensFlareMainShader, r as lensFlareStreakSeedShader, t as lensFlareBrightShader } from "./_chunks/lens-flare-CCT0nPnj.js";
-import { i as motionBlurTileMaxYShader, n as motionBlurShader, r as motionBlurTileMaxXShader, t as motionBlurNeighborMaxShader } from "./_chunks/motion-blur-CWB_6Jk6.js";
-import { n as taaShader, r as taaSharpenShader, t as taaDepthHistoryShader } from "./_chunks/taa-v1XFvCDp.js";
-import { a as loadArrayBuffer, c as loadJson, i as smaaWeightsShader, n as smaaEdgesShader, o as loadBlob, r as smaaResolveShader, s as loadImage, t as smaaBlendShader } from "./_chunks/smaa-Dj3RpXT9.js";
+import { a as __toESM, r as __exportAll } from "./_chunks/rolldown-runtime-BuyAiOSE.js";
+import { A as shared, C as createTimestampQuery, D as updateBuffer, E as isGpuBuffer, M as isTypedArray, O as assertSchema, S as untrackResource, T as createBuffer, _ as resetFrameTiming, a as copyExternalImage, b as trackPassTiming, c as generateMipmaps, d as completeFrameTiming, f as debugCounters, g as resetFrameCounters, h as recordCacheAccess, i as smaaWeightsShader, j as alignTo, k as objectId, l as isGpuTexture, m as debugLog, n as smaaEdgesShader, o as createTexture, p as debugGroupsEnabled, r as smaaResolveShader, s as fullMipLevelCount, t as smaaBlendShader, u as textureByteSize, v as resolveFrameTiming, w as BUFFER_USAGE_PRESETS, x as trackResource, y as trackCollectable } from "./_chunks/smaa-Db1J5ow0.js";
+import { $ as getFileExtension, A as vertexPreviousWorld, B as TEMP_QUAT$8, C as textureSamplerDeclaration, D as vertexInputStruct, E as vertexColorAssignment, F as TEMP_AABB, G as compareStrings, H as TEMP_VEC4, I as TEMP_BOUNDS_POINTS, J as fullscreenTriangle, K as computeFrustumPlanes, L as TEMP_FRUSTUM, M as vertexVelocity, N as FAR_ENOUGH, O as vertexJitter, P as NAMESPACE, Q as getEnvironmentRotation, R as TEMP_MAT3, S as textureMatrixName, T as vertexAttributes, U as Y_UP, V as TEMP_VEC3$4, W as areaPowerToLuminance, X as getDefaultViewport, Y as getCubeFaceCamera, Z as getDirname, _ as locationMembers, _t as includeAABB, a as SCENE_OUTPUT_MEMBERS, at as mapValues, b as sceneOutputMembers, bt as size, c as createBindingAllocator, ct as quad, d as fragmentOutputStruct, dt as utils_exports, et as getSkyboxEnvMap, f as frameStruct, ft as center, g as hookMembers, gt as getCorners, h as hookBindingsDeclaration, ht as fromPoints, i as FRAGMENT_VELOCITY, it as mapKeys, j as vertexTransform, k as vertexOutputStruct, l as defineOverrides, lt as spotIntensityToPower, m as getTexCoordGetter, mt as empty, n as fullscreenVertex, nt as isAABBInFrustum, o as VELOCITY_MEMBERS, ot as pointIntensityToPower, p as getDefineFlags, pt as create$1, q as definesKey, r as postProcessingStruct, rt as isObject, s as bindingDeclaration, st as pointPowerToIntensity, t as FRAGMENT_COORD, tt as hooksKey, ut as spotPowerToIntensity, v as modelStruct, vt as includePoint, w as uniformName, x as textureMatrixField, y as samplerName, yt as isEmpty, z as TEMP_MAT4 } from "./_chunks/common-CWeAUxzR.js";
+import { $ as frustumZO, A as cross, B as normalize$1, Ct as identity$1, D as add, Dt as translate$1, E as vec4_exports, Et as scale$2, F as length, G as create$4, H as set$1, I as lengthSq, J as vec2_exports, K as distance, L as lerp, M as distanceSq, N as dot, O as addScaled, P as equals, Q as frustum$1, R as multMat4, St as create$7, T as set$5, Tt as rotate, U as sub, V as scale, W as vec3_exports, X as determinant, Y as create$5, Z as fromQuat, _ as set$4, _t as create$6, a as dot$1, at as ortho, b as set$3, c as fromPointToPoint, ct as scale$1, d as normalize, dt as transpose, et as identity, ft as EPSILON, ht as lerp$1, i as create$3, it as mult$1, j as distance$1, k as create$2, l as invert, lt as set$2, m as slerp, mt as clamp, nt as lookAt, o as fromAxisAngle, ot as orthoZO, p as set, pt as Y_UP$1, q as length$1, r as conjugate, s as fromMat4$1, st as perspectiveZO, tt as invert$1, u as mult, ut as translate, vt as fromMat2x3, w as multMat4$1, x as set3, yt as fromMat4, z as multQuat } from "./_chunks/pex-math-CT0blO5W.js";
+import { i as loadJson, n as loadBlob, r as loadImage, t as loadArrayBuffer } from "./_chunks/pex-io-CKkhuvId.js";
+import { a as inverseMat4, c as quatToMat4, i as glslMod, l as random, n as PI, o as max3, r as TWO_PI, s as multQuat$1, u as saturate } from "./_chunks/math-D8ja8MXZ.js";
+import { a as saoShader, i as gtaoShader, n as depthPyramidShader, r as gtaoDenoiseShader, t as bilateralBlurShader } from "./_chunks/ssao-BD25Eok0.js";
+import { t as encode_decode_default } from "./_chunks/encode-decode-RFXJbQzY.js";
+import { a as dofGatherShader, c as dofTileDilateShader, i as dofFocusShader, l as dofTileMaxXShader, n as dofCompositeShader, o as dofPostFilterShader, r as dofDownsampleShader, s as dofPrefilterShader, t as dofCoCResolveShader, u as dofTileMaxYShader } from "./_chunks/dof-CcBEqjHm.js";
+import { t as depth_read_default } from "./_chunks/depth-read-DQ5u9JFb.js";
+import { n as thresholdShader, r as upsampleShader, t as downsampleShader } from "./_chunks/bloom-Drx6rCgo.js";
+import { i as lensFlareStreakShader, n as lensFlareMainShader, r as lensFlareStreakSeedShader, t as lensFlareBrightShader } from "./_chunks/lens-flare-CtouuLhX.js";
+import { n as TONE_MAP_OPERATORS, r as combineShader, t as TONE_MAP_DEFINE } from "./_chunks/combine-fxTGbk3B.js";
+import { n as taaShader, r as taaSharpenShader, t as taaDepthHistoryShader } from "./_chunks/taa-Dw-zafYP.js";
+import { i as motionBlurTileMaxYShader, n as motionBlurShader, r as motionBlurTileMaxXShader, t as motionBlurNeighborMaxShader } from "./_chunks/motion-blur-CaPVo8C6.js";
+import { n as lumaShader, t as finalShader } from "./_chunks/final-CCxAdpfY.js";
 
 var world_default = ({ entities = [], systems = [] } = {}) => {
 	let prevTime = performance.now();
@@ -39,7 +37,8 @@ var world_default = ({ entities = [], systems = [] } = {}) => {
 			for (let i = 0; i < this.systems.length; i++) this.systems[i].update(this.entities, { deltaTime });
 		},
 		dispose(entities) {
-			const entitiesToDispose = entities ? Array.isArray(entities) ? entities : [entities] : this.entities;
+			let entitiesToDispose = this.entities;
+			if (entities) entitiesToDispose = Array.isArray(entities) ? entities : [entities];
 			for (let i = 0; i < this.systems.length; i++) this.systems[i].dispose?.(entitiesToDispose);
 			this.entities = this.entities.filter((entity) => !entitiesToDispose.includes(entity));
 			entitiesToDispose.length = 0;
@@ -56,53 +55,1717 @@ var entity_default = (components = {}) => {
 	};
 };
 
-/** @module ray */
+const SCALARS = {
+	f32: {
+		size: 4,
+		align: 4,
+		suffix: "float32",
+		vertexFormat: "float32"
+	},
+	i32: {
+		size: 4,
+		align: 4,
+		suffix: "sint32",
+		vertexFormat: "sint32"
+	},
+	u32: {
+		size: 4,
+		align: 4,
+		suffix: "uint32",
+		vertexFormat: "uint32"
+	},
+	f16: {
+		size: 2,
+		align: 2,
+		suffix: "float16"
+	}
+};
+/** Normalize predeclared aliases: vec3f → vec3<f32>, mat4x4f → mat4x4<f32>, … */
+function normalizeType(type) {
+	return type.trim().replaceAll(/\s+/g, "").replaceAll(/\b(vec[234]|mat[234]x[234])([fiuh])\b/g, (_, base, suffix) => `${base}<${{
+		f: "f32",
+		i: "i32",
+		u: "u32",
+		h: "f16"
+	}[suffix]}>`);
+}
+const layoutKey = (space, name) => `${space}:${name}`;
+function typeInfo(type, space, structs) {
+	const scalar = SCALARS[type];
+	if (scalar) return scalar;
+	let match = /^vec([234])<(\w+)>$/.exec(type);
+	if (match) {
+		const n = Number(match[1]);
+		const component = SCALARS[match[2]];
+		if (!component) throw reflectionError(`unknown vector component in "${type}"`);
+		const vertexFormat = component.suffix === "float16" && n === 3 ? void 0 : `${component.suffix}x${n}`;
+		return {
+			size: n * component.size,
+			align: (n === 3 ? 4 : n) * component.align,
+			...vertexFormat && { vertexFormat }
+		};
+	}
+	match = /^mat([234])x([234])<(\w+)>$/.exec(type);
+	if (match) {
+		const [cols, rows] = [Number(match[1]), Number(match[2])];
+		const column = typeInfo(`vec${rows}<${match[3]}>`, space, structs);
+		return {
+			size: cols * alignTo(column.size, column.align),
+			align: column.align
+		};
+	}
+	const struct = structs.get(layoutKey(space, type));
+	if (struct) return {
+		size: struct.size,
+		align: struct.align,
+		structLayout: struct
+	};
+	throw reflectionError(`unsupported type "${type}" in buffer layout`);
+}
+/** Element stride and alignment of an array<T, N> under `space`'s rules. */
+function arrayInfo(elementType, space, structs) {
+	const element = typeInfo(elementType, space, structs);
+	const stride = alignTo(element.size, element.align);
+	return space === "uniform" ? {
+		stride: alignTo(stride, 16),
+		align: alignTo(element.align, 16)
+	} : {
+		stride,
+		align: element.align
+	};
+}
+const reflectionError = (message) => /* @__PURE__ */ new Error(`pex-gpu: WGSL reflection: ${message}`);
+function stripComments(source) {
+	let out = "";
+	let i = 0;
+	while (i < source.length) if (source.startsWith("//", i)) {
+		const end = source.indexOf("\n", i);
+		i = end === -1 ? source.length : end;
+	} else if (source.startsWith("/*", i)) {
+		let depth = 1;
+		i += 2;
+		while (i < source.length && depth > 0) if (source.startsWith("/*", i)) depth++, i += 2;
+		else if (source.startsWith("*/", i)) depth--, i += 2;
+		else i++;
+	} else out += source[i++];
+	return out;
+}
 /**
-* Enum for different intersections values
-*
-* @property {number} Intersect Ray intersects the target
-* @property {number} NoIntersect Ray does not intersect the target
-* @property {number} SamePlane Ray lies on the same plane as the target
-* @property {number} Parallel Ray is parallel to the target
-* @property {number} TriangleDegenerate Triangle has zero area and cannot be
-*   tested
-* @readonly
-* @enum {number}
+* Split on commas at nesting depth 0. Defaults suit type expressions; argument
+* lists pass `"(["`/`")]"` instead, where `<` and `>` are comparisons.
 */
-const Intersections = Object.freeze({
-	Intersect: 1,
-	NoIntersect: 0,
-	SamePlane: -1,
-	Parallel: -2,
-	TriangleDegenerate: -2
+function splitTopLevel(input, open = "<(", close = ">)") {
+	const parts = [];
+	let depth = 0;
+	let current = "";
+	for (const char of input) {
+		if (open.includes(char)) depth++;
+		else if (close.includes(char)) depth--;
+		if (char === "," && depth === 0) {
+			parts.push(current);
+			current = "";
+		} else current += char;
+	}
+	if (current.trim()) parts.push(current);
+	return parts;
+}
+function parseAttributes(input) {
+	const attributes = {};
+	for (const [, name, value] of input.matchAll(/@(\w+)\s*\(\s*([^)]*?)\s*\)/g)) if (name === "builtin") attributes.builtin = value;
+	else if (name === "location" || name === "align" || name === "size" || name === "group" || name === "binding") attributes[name] = Number(value);
+	return attributes;
+}
+function parseStructs(source) {
+	const structs = /* @__PURE__ */ new Map();
+	for (const [, name, body] of source.matchAll(/struct\s+(\w+)\s*\{([^}]*)\}/g)) {
+		const members = [];
+		for (const entry of splitTopLevel(body)) {
+			const match = /^((?:\s*@\w+\s*\([^)]*\)\s*)*)\s*(\w+)\s*:\s*(.+)$/s.exec(entry);
+			if (!match) continue;
+			members.push({
+				name: match[2],
+				type: normalizeType(match[3]),
+				attributes: parseAttributes(match[1])
+			});
+		}
+		structs.set(name, members);
+	}
+	return structs;
+}
+/**
+* Compute (and cache) a struct's byte layout under `space`'s rules, recursing
+* into nested struct and array element types.
+*/
+function computeLayout(name, space, rawStructs, layouts) {
+	const cached = layouts.get(layoutKey(space, name));
+	if (cached) return cached;
+	const raw = rawStructs.get(name);
+	if (!raw) throw reflectionError(`unknown struct "${name}"`);
+	let offset = 0;
+	let structAlign = 0;
+	const members = [];
+	for (const { name: memberName, type, attributes } of raw) {
+		if (attributes.builtin !== void 0 || attributes.location !== void 0) continue;
+		let info;
+		let arrayCount;
+		let arrayStride;
+		const array = /^array<(.+?)(?:,\s*(\d+)\s*)?>$/.exec(type);
+		if (array) {
+			const elementType = array[1];
+			if (rawStructs.has(elementType)) computeLayout(elementType, space, rawStructs, layouts);
+			const element = arrayInfo(elementType, space, layouts);
+			arrayCount = array[2] ? Number(array[2]) : void 0;
+			arrayStride = element.stride;
+			if (arrayCount === void 0) throw reflectionError(`runtime-sized array "${memberName}" is only allowed as the last member of a storage buffer struct; bind it as a whole buffer instead`);
+			info = {
+				size: arrayCount * element.stride,
+				align: element.align
+			};
+		} else {
+			if (rawStructs.has(type)) computeLayout(type, space, rawStructs, layouts);
+			info = typeInfo(type, space, layouts);
+			if (space === "uniform" && info.structLayout) info = {
+				...info,
+				align: alignTo(info.align, 16)
+			};
+		}
+		const align = attributes.align ?? info.align;
+		offset = alignTo(offset, align);
+		members.push({
+			name: memberName,
+			type,
+			offset,
+			size: attributes.size ?? info.size,
+			align,
+			...arrayCount !== void 0 && { arrayCount },
+			...arrayStride !== void 0 && { arrayStride },
+			...info.structLayout && { structLayout: info.structLayout }
+		});
+		offset += attributes.size ?? info.size;
+		structAlign = Math.max(structAlign, align);
+	}
+	const layout = {
+		name,
+		align: structAlign || 4,
+		size: alignTo(offset, structAlign || 4),
+		members
+	};
+	layouts.set(layoutKey(space, name), layout);
+	return layout;
+}
+const TEXTURE_TYPES = {
+	texture_1d: { viewDimension: "1d" },
+	texture_2d: { viewDimension: "2d" },
+	texture_2d_array: { viewDimension: "2d-array" },
+	texture_3d: { viewDimension: "3d" },
+	texture_cube: { viewDimension: "cube" },
+	texture_cube_array: { viewDimension: "cube-array" },
+	texture_multisampled_2d: {
+		viewDimension: "2d",
+		multisampled: true
+	},
+	texture_depth_2d: {
+		viewDimension: "2d",
+		depth: true
+	},
+	texture_depth_2d_array: {
+		viewDimension: "2d-array",
+		depth: true
+	},
+	texture_depth_cube: {
+		viewDimension: "cube",
+		depth: true
+	},
+	texture_depth_cube_array: {
+		viewDimension: "cube-array",
+		depth: true
+	},
+	texture_depth_multisampled_2d: {
+		viewDimension: "2d",
+		depth: true,
+		multisampled: true
+	}
+};
+const SAMPLE_TYPES = {
+	f32: "float",
+	u32: "uint",
+	i32: "sint"
+};
+const STORAGE_TEXTURE_ACCESS = {
+	read: "read-only",
+	write: "write-only",
+	read_write: "read-write"
+};
+function parseBindings(source, structs, rawStructs, visibility) {
+	const bindings = [];
+	const declarations = source.matchAll(/((?:@\w+\s*\([^)]*\)\s*)+)var\s*(?:<([^>]*)>)?\s+(\w+)\s*:\s*([^;=]+)/g);
+	for (const [, attributeText, addressSpace, name, rawType] of declarations) {
+		const { group, binding } = parseAttributes(attributeText);
+		if (group === void 0 || binding === void 0) continue;
+		const type = normalizeType(rawType);
+		const base = {
+			name,
+			group,
+			binding
+		};
+		if (addressSpace?.startsWith("uniform")) {
+			const layout = resolveBufferLayout(type, "uniform", structs, rawStructs);
+			bindings.push({
+				...base,
+				kind: "uniform",
+				visibility,
+				structLayout: layout,
+				minBindingSize: layout.size
+			});
+		} else if (addressSpace?.startsWith("storage")) {
+			const readOnly = !addressSpace.includes("read_write");
+			const kind = readOnly ? "read-only-storage" : "storage";
+			const elementType = /^array<([^,]+)>$/.exec(type)?.[1];
+			const element = elementType && rawStructs.has(elementType) ? computeLayout(elementType, "storage", rawStructs, structs) : void 0;
+			bindings.push({
+				...base,
+				kind,
+				...element && {
+					arrayElementLayout: element,
+					arrayStride: alignTo(element.size, element.align),
+					minBindingSize: alignTo(element.size, element.align)
+				},
+				visibility: readOnly ? visibility : visibility & ~GPUShaderStage.VERTEX
+			});
+		} else if (type === "sampler" || type === "sampler_comparison") bindings.push({
+			...base,
+			kind: type === "sampler" ? "sampler" : "comparison-sampler",
+			visibility
+		});
+		else if (type === "texture_external") bindings.push({
+			...base,
+			kind: "external-texture",
+			visibility
+		});
+		else {
+			const textureMatch = /^(\w+?)(?:<(.+)>)?$/.exec(type);
+			const textureType = textureMatch && TEXTURE_TYPES[textureMatch[1]];
+			if (textureType) bindings.push({
+				...base,
+				kind: "texture",
+				visibility,
+				viewDimension: textureType.viewDimension,
+				sampleType: textureType.depth ? "depth" : SAMPLE_TYPES[textureMatch[2] ?? "f32"] ?? "float",
+				...textureType.multisampled && { multisampled: true }
+			});
+			else if (textureMatch && textureMatch[1].startsWith("texture_storage_")) {
+				const [format, access = "write"] = (textureMatch[2] ?? "").split(",", 2);
+				bindings.push({
+					...base,
+					kind: "storage-texture",
+					visibility: access.trim() === "read" ? visibility : visibility & ~GPUShaderStage.VERTEX,
+					viewDimension: TEXTURE_TYPES[textureMatch[1].replace("_storage", "")]?.viewDimension ?? "2d",
+					storageTextureFormat: format.trim(),
+					storageTextureAccess: STORAGE_TEXTURE_ACCESS[access.trim()] ?? "write-only"
+				});
+			} else throw reflectionError(`unsupported binding type "${type}" for "${name}"`);
+		}
+	}
+	return bindings;
+}
+/** Layout for a buffer binding: struct type, or a single-value synthetic layout. */
+function resolveBufferLayout(type, space, structs, rawStructs) {
+	if (rawStructs.has(type)) return computeLayout(type, space, rawStructs, structs);
+	const array = /^array<(.+?)(?:,\s*(\d+)\s*)?>$/.exec(type);
+	if (array && array[2]) {
+		const elementType = array[1];
+		const count = Number(array[2]);
+		const isStructElement = rawStructs.has(elementType);
+		if (isStructElement) computeLayout(elementType, space, rawStructs, structs);
+		const { stride, align } = arrayInfo(elementType, space, structs);
+		const size = stride * count;
+		return {
+			name: "",
+			size,
+			align,
+			members: [{
+				name: "",
+				type,
+				offset: 0,
+				size,
+				align,
+				arrayCount: count,
+				arrayStride: stride,
+				...isStructElement && { elementLayout: structs.get(layoutKey(space, elementType)) }
+			}]
+		};
+	}
+	const info = typeInfo(type, space, structs);
+	return {
+		name: "",
+		size: alignTo(info.size, info.align),
+		align: info.align,
+		members: [{
+			name: "",
+			type,
+			offset: 0,
+			size: info.size,
+			align: info.align
+		}]
+	};
+}
+function parseEntryPoints(source) {
+	const entryPoints = {};
+	const vertexParams = [];
+	for (const match of source.matchAll(/@(vertex|fragment|compute)\s*(?:@\w+\s*\([^)]*\)\s*)*fn\s+(\w+)\s*\(/g)) {
+		const stage = match[1];
+		entryPoints[stage] ??= match[2];
+		if (stage === "vertex" && entryPoints.vertex === match[2]) {
+			let depth = 1;
+			let i = match.index + match[0].length;
+			const start = i;
+			while (i < source.length && depth > 0) {
+				if (source[i] === "(") depth++;
+				else if (source[i] === ")") depth--;
+				i++;
+			}
+			vertexParams.push(source.slice(start, i - 1));
+		}
+	}
+	return {
+		entryPoints,
+		vertexParams
+	};
+}
+function parseVertexInputs(paramsText, rawStructs) {
+	const inputs = [];
+	const addInput = (name, type, location) => {
+		const info = typeInfo(type, "storage", /* @__PURE__ */ new Map());
+		if (!info.vertexFormat) throw reflectionError(`type "${type}" of vertex input "${name}" has no vertex format`);
+		inputs.push({
+			name,
+			location,
+			type,
+			format: info.vertexFormat,
+			arrayStride: info.size
+		});
+	};
+	for (const param of splitTopLevel(paramsText)) {
+		const match = /^((?:\s*@\w+\s*\([^)]*\)\s*)*)\s*(\w+)\s*:\s*(.+)$/s.exec(param);
+		if (!match) continue;
+		const attributes = parseAttributes(match[1]);
+		if (attributes.builtin !== void 0) continue;
+		const type = normalizeType(match[3]);
+		if (attributes.location === void 0) for (const member of rawStructs.get(type) ?? []) {
+			if (member.attributes.location === void 0) continue;
+			addInput(member.name, member.type, member.attributes.location);
+		}
+		else addInput(match[2], type, attributes.location);
+	}
+	return inputs.sort((a, b) => a.location - b.location);
+}
+/** An override declaration, so its own name doesn't read as a use. */
+const OVERRIDE_DECLARATION = /\boverride\s+[A-Za-z_]\w*[^;]*;/g;
+/** Likewise for a binding: ``@group`(n) `@binding`(n) var<space> name: type;`. */
+const BINDING_DECLARATION = /@group\s*\([^)]*\)\s*@binding\s*\([^)]*\)\s*var(?:<[^>]*>)?\s+[A-Za-z_]\w*\s*:[^;]*;/g;
+function analyzeReachability(code, names, declarations) {
+	if (!names.size) return {
+		names,
+		graph: /* @__PURE__ */ new Map(),
+		moduleScopeUsed: /* @__PURE__ */ new Set()
+	};
+	const bodies = /* @__PURE__ */ new Map();
+	const spans = [];
+	const fnRe = /\bfn\s+([A-Za-z_]\w*)\s*\(/g;
+	let fn;
+	while (fn = fnRe.exec(code)) {
+		const open = code.indexOf("{", fnRe.lastIndex);
+		if (open === -1) continue;
+		let depth = 0;
+		let i = open;
+		for (; i < code.length; i++) if (code[i] === "{") depth++;
+		else if (code[i] === "}" && --depth === 0) break;
+		bodies.set(fn[1], code.slice(open + 1, i).match(/[A-Za-z_]\w*/g) ?? []);
+		spans.push([open, i]);
+		fnRe.lastIndex = i;
+	}
+	const graph = /* @__PURE__ */ new Map();
+	for (const [name, identifiers] of bodies) {
+		const uses = /* @__PURE__ */ new Set();
+		const calls = /* @__PURE__ */ new Set();
+		for (const id of identifiers) if (names.has(id)) uses.add(id);
+		else if (bodies.has(id)) calls.add(id);
+		graph.set(name, {
+			uses,
+			calls
+		});
+	}
+	let moduleScope = "";
+	let cursor = 0;
+	for (const [open, close] of spans) {
+		moduleScope += code.slice(cursor, open);
+		cursor = close + 1;
+	}
+	moduleScope += code.slice(cursor);
+	moduleScope = moduleScope.replace(declarations, "");
+	return {
+		names,
+		graph,
+		moduleScopeUsed: new Set((moduleScope.match(/[A-Za-z_]\w*/g) ?? []).filter((id) => names.has(id)))
+	};
+}
+function reachable({ graph, moduleScopeUsed }, entryPoint) {
+	const used = new Set(moduleScopeUsed);
+	const visited = /* @__PURE__ */ new Set();
+	const stack = [entryPoint];
+	while (stack.length) {
+		const name = stack.pop();
+		if (visited.has(name)) continue;
+		visited.add(name);
+		const node = graph.get(name);
+		if (!node) continue;
+		for (const name of node.uses) used.add(name);
+		for (const callee of node.calls) if (!visited.has(callee)) stack.push(callee);
+	}
+	return used;
+}
+/**
+* Per-entry-point overrides for a (comment-stripped) source. WebKit fails Metal
+* library creation when a stage is handed a constant for an override its entry
+* point never uses — and a combined vertex+fragment source declares both
+* stages' overrides — so per-stage constants are narrowed to these sets (Chrome
+* ignores the extras). Only the small result sets are retained on the
+* reflection; the intermediate call graph is discarded.
+*/
+function overridesByEntryPoint(code, entryPoints) {
+	const analysis = analyzeReachability(code, new Set([...code.matchAll(/\boverride\s+([A-Za-z_]\w*)/g)].map((match) => match[1])), OVERRIDE_DECLARATION);
+	const overrides = /* @__PURE__ */ new Map();
+	for (const entryPoint of Object.values(entryPoints)) if (entryPoint) overrides.set(entryPoint, reachable(analysis, entryPoint));
+	return overrides;
+}
+const STAGE_FLAGS = {
+	vertex: GPUShaderStage.VERTEX,
+	fragment: GPUShaderStage.FRAGMENT,
+	compute: GPUShaderStage.COMPUTE
+};
+/**
+* Narrow storage bindings to the stages whose entry point actually reaches
+* them.
+*
+* One source serving both stages would otherwise claim every binding in both,
+* and storage buffers are the scarce budget: `maxStorageBuffersPerShaderStage`
+* defaults to 8, and compatibility mode allows none at all in the vertex stage.
+* Restricted to storage for that reason — textures and uniforms have room to
+* spare, and a wrong answer here costs a validation error rather than a slot.
+*
+* A binding no entry point reaches keeps its original visibility: that is dead
+* code, not a stage assignment, and zero visibility is a worse thing to hand a
+* layout than a redundant flag.
+*/
+function scopeStorageVisibility(code, entryPoints, bindings) {
+	const isStorage = (binding) => binding.kind === "storage" || binding.kind === "read-only-storage";
+	const names = new Set(bindings.filter(isStorage).map((b) => b.name));
+	if (!names.size) return bindings;
+	const analysis = analyzeReachability(code, names, BINDING_DECLARATION);
+	const stages = /* @__PURE__ */ new Map();
+	for (const [stage, entryPoint] of Object.entries(entryPoints)) {
+		if (!entryPoint) continue;
+		const flag = STAGE_FLAGS[stage];
+		for (const name of reachable(analysis, entryPoint)) stages.set(name, (stages.get(name) ?? 0) | flag);
+	}
+	return bindings.map((binding) => {
+		if (!isStorage(binding)) return binding;
+		const visibility = stages.get(binding.name);
+		return visibility ? {
+			...binding,
+			visibility: visibility & binding.visibility
+		} : binding;
+	});
+}
+/** Contents of every balanced parenthesis group, innermost first. */
+function* parenGroups(source) {
+	const stack = [];
+	for (let i = 0; i < source.length; i++) {
+		const char = source[i];
+		if (char === "(") stack.push(i);
+		else if (char === ")") {
+			const start = stack.pop();
+			if (start !== void 0) yield source.slice(start + 1, i);
+		}
+	}
+}
+function markNonFilteringSamplers(source, bindings) {
+	const depthTextures = new Set(bindings.filter((b) => b.kind === "texture" && b.sampleType === "depth").map((b) => b.name));
+	const samplers = new Set(bindings.filter((b) => b.kind === "sampler").map((b) => b.name));
+	if (!depthTextures.size || !samplers.size) return bindings;
+	const nonFiltering = /* @__PURE__ */ new Set();
+	for (const args of parenGroups(source)) {
+		const idents = splitTopLevel(args, "([", ")]").map((arg) => /[A-Za-z_]\w*/.exec(arg)?.[0]);
+		for (let i = 1; i < idents.length; i++) if (samplers.has(idents[i]) && depthTextures.has(idents[i - 1])) nonFiltering.add(idents[i]);
+	}
+	return nonFiltering.size ? bindings.map((b) => b.kind === "sampler" && nonFiltering.has(b.name) ? {
+		...b,
+		nonFiltering: true
+	} : b) : bindings;
+}
+/** Group bindings by `@group` index, sorted by binding number within each group. */
+function bindingsToGroups(bindings) {
+	const groups = /* @__PURE__ */ new Map();
+	for (const binding of bindings) groups.getOrInsertComputed(binding.group, () => []).push(binding);
+	for (const group of groups.values()) group.sort((a, b) => a.binding - b.binding);
+	return groups;
+}
+const reflectionCache = shared("reflectionCache", () => /* @__PURE__ */ new Map());
+/**
+* Parse a WGSL source string into a {@link ShaderReflection}. Results are cached
+* by source identity: parsing the same string twice is free.
+*/
+function parseWGSL(source) {
+	const cached = reflectionCache.get(source);
+	if (cached) return cached;
+	const stripped = stripComments(source);
+	const rawStructs = parseStructs(stripped);
+	const structs = /* @__PURE__ */ new Map();
+	const { entryPoints, vertexParams } = parseEntryPoints(stripped);
+	let visibility = 0;
+	if (entryPoints.vertex) visibility |= GPUShaderStage.VERTEX;
+	if (entryPoints.fragment) visibility |= GPUShaderStage.FRAGMENT;
+	if (entryPoints.compute) visibility |= GPUShaderStage.COMPUTE;
+	const bindings = scopeStorageVisibility(stripped, entryPoints, markNonFilteringSamplers(stripped, parseBindings(stripped, structs, rawStructs, visibility)));
+	const vertexInputs = vertexParams.length ? parseVertexInputs(vertexParams[0], rawStructs) : [];
+	const reflection = {
+		bindings,
+		groups: bindingsToGroups(bindings),
+		vertexInputs,
+		structs,
+		entryPoints,
+		overrides: overridesByEntryPoint(stripped, entryPoints)
+	};
+	reflectionCache.set(source, reflection);
+	return reflection;
+}
+/**
+* {@link parseWGSL} accounted against a device's `shaderReflections` cache
+* counters — what the package itself calls, so the cost of reflecting a new
+* shader is visible next to compiling one. `parseWGSL` stays device-free:
+* reflection is pure and runs outside a WebGPU host.
+*/
+function reflectWGSL(device, source) {
+	const cached = reflectionCache.get(source);
+	if (cached) {
+		recordCacheAccess(device, "shaderReflections", null);
+		return cached;
+	}
+	debugLog(device, "resources", () => `parseWGSL (${source.length} chars)`);
+	const start = performance.now();
+	const reflection = parseWGSL(source);
+	recordCacheAccess(device, "shaderReflections", performance.now() - start);
+	return reflection;
+}
+/**
+* The reflection for one pipeline's stages: {@link reflectWGSL} per source plus
+* {@link mergeReflections} when they differ, charged to the device's
+* `shaderReflections` counters as a single access. The merge is not cached and
+* runs per pipeline, so it belongs in the same number as the parses it joins.
+*/
+function reflectStages(device, vertex, fragment) {
+	if (!fragment || fragment === vertex) return reflectWGSL(device, vertex);
+	const cachedVertex = reflectionCache.get(vertex);
+	const cachedFragment = reflectionCache.get(fragment);
+	if (cachedVertex && cachedFragment) {
+		recordCacheAccess(device, "shaderReflections", null);
+		return mergeReflections(cachedVertex, cachedFragment);
+	}
+	debugLog(device, "resources", () => `parseWGSL vertex+fragment (${vertex.length}+${fragment.length} chars)`);
+	const start = performance.now();
+	const reflection = mergeReflections(cachedVertex ?? parseWGSL(vertex), cachedFragment ?? parseWGSL(fragment));
+	recordCacheAccess(device, "shaderReflections", performance.now() - start);
+	return reflection;
+}
+/**
+* Merge reflections of separate vertex/fragment sources: bindings sharing a
+* group/binding slot are unified with combined stage visibility.
+*/
+function mergeReflections(a, b) {
+	if (a === b) return a;
+	const bindings = [...a.bindings];
+	for (const binding of b.bindings) {
+		const index = bindings.findIndex((existing) => existing.group === binding.group && existing.binding === binding.binding);
+		if (index === -1) bindings.push(binding);
+		else {
+			const existing = bindings[index];
+			if (existing.kind !== binding.kind) throw reflectionError(`binding "${binding.name}" (@group(${binding.group}) @binding(${binding.binding})) has conflicting types across shader stages`);
+			bindings[index] = {
+				...existing,
+				visibility: existing.visibility | binding.visibility
+			};
+		}
+	}
+	return {
+		bindings,
+		groups: bindingsToGroups(bindings),
+		vertexInputs: a.vertexInputs.length ? a.vertexInputs : b.vertexInputs,
+		structs: new Map([...a.structs, ...b.structs]),
+		entryPoints: {
+			...b.entryPoints,
+			...a.entryPoints
+		},
+		overrides: new Map([...a.overrides, ...b.overrides])
+	};
+}
+
+/**
+* Unfold either shader form into per-stage sources: a combined `shader` becomes
+* the same string on both stages, so the two spellings share cache entries. An
+* undefined fragment means a pipeline with no fragment stage.
+*/
+const resolveShaders = (shaders) => ({
+	vertex: shaders.shader ?? shaders.vertex,
+	fragment: shaders.shader ?? shaders.fragment
 });
-const TEMP_0 = create();
-const TEMP_1 = create();
-const TEMP_2 = create();
-const TEMP_3 = create();
-const TEMP_4 = create();
-const TEMP_5 = create();
-const TEMP_6 = create();
-const TEMP_7 = create();
+
 /**
-* Determines if a ray intersect a plane and set intersection point
+* Per-frame ring buffer. Each draw's structs are packed into CPU staging at
+* aligned offsets, bound through bind groups with dynamic offsets, and flushed
+* with a single writeBuffer before submission.
 *
-* @param {import("./types.js").Ray} ray
-* @param {import("./types.js").Plane} plane
-* @param {import("pex-math").Vec3} out
-* @returns {number}
-* @see {@link https://www.cs.princeton.edu/courses/archive/fall00/cs426/lectures/raycast/sld017.htm}
+* One instance per binding kind: uniform and storage have different usage flags
+* and different minimum offset alignments, and a slice has to satisfy the one
+* it will be bound as.
 */
-function hitTestPlane([origin, direction], [point, normal], out = create()) {
-	set(TEMP_0, origin);
-	set(TEMP_1, direction);
-	const dotDirectionNormal = dot(TEMP_1, normal);
-	if (dotDirectionNormal === 0) return Intersections.SamePlane;
-	set(TEMP_2, point);
-	const t = dot(sub(TEMP_2, TEMP_0), normal) / dotDirectionNormal;
-	if (t < 0) return Intersections.Parallel;
-	set(out, add(TEMP_0, scale(TEMP_1, t)));
-	return Intersections.Intersect;
+var RingAllocator = class {
+	buffer;
+	/** Incremented when the GPU buffer is replaced; part of bind group cache keys. */
+	generation = 0;
+	#device;
+	#kind;
+	#staging;
+	#cursor = 0;
+	#alignment;
+	#retired = [];
+	constructor(device, kind = "uniform", initialSize = 262144) {
+		this.#device = device;
+		this.#kind = kind;
+		this.#alignment = kind === "uniform" ? device.limits.minUniformBufferOffsetAlignment : device.limits.minStorageBufferOffsetAlignment;
+		this.#staging = new ArrayBuffer(initialSize);
+		this.buffer = this.#createBuffer(initialSize);
+	}
+	#createBuffer(size) {
+		const buffer = this.#device.createBuffer({
+			label: `pex-gpu ${this.#kind === "uniform" ? "uniforms" : "storage"}`,
+			size,
+			usage: BUFFER_USAGE_PRESETS[this.#kind]
+		});
+		trackResource(this.#device, "buffers", {
+			id: objectId(buffer),
+			label: buffer.label,
+			usage: buffer.usage,
+			bytes: size
+		});
+		return buffer;
+	}
+	#destroyBuffer(buffer) {
+		untrackResource(this.#device, "buffers", objectId(buffer));
+		buffer.destroy();
+	}
+	get staging() {
+		return this.#staging;
+	}
+	/** Reserve an aligned slice; returns its byte offset. Grows when exhausted. */
+	allocate(size) {
+		const offset = Math.ceil(this.#cursor / this.#alignment) * this.#alignment;
+		if (offset + size > this.#staging.byteLength) {
+			this.#grow(Math.max(this.#staging.byteLength * 2, offset + size));
+			return this.allocate(size);
+		}
+		this.#cursor = offset + size;
+		new Uint8Array(this.#staging, offset, size).fill(0);
+		return offset;
+	}
+	#grow(newSize) {
+		this.flush();
+		this.#retired.push(this.buffer);
+		this.buffer = this.#createBuffer(newSize);
+		this.generation++;
+		debugLog(this.#device, "resources", () => `${this.#kind} ring grown to ${newSize} bytes (generation ${this.generation})`);
+		this.#staging = new ArrayBuffer(newSize);
+		this.#cursor = 0;
+	}
+	/** Upload the staged range. Called before queue submission. */
+	flush() {
+		if (this.#cursor === 0) return;
+		this.#device.queue.writeBuffer(this.buffer, 0, this.#staging, 0, this.#cursor);
+	}
+	/** Start a new frame: reclaim the cursor and destroy retired buffers. */
+	reset() {
+		this.#cursor = 0;
+		for (const buffer of this.#retired) this.#destroyBuffer(buffer);
+		this.#retired.length = 0;
+	}
+	dispose() {
+		this.reset();
+		this.#destroyBuffer(this.buffer);
+	}
+};
+const states = shared("commandsState", () => /* @__PURE__ */ new WeakMap());
+function commandsState(ctx) {
+	return states.getOrInsertComputed(ctx, () => {
+		assertSchema(ctx);
+		const bindGroups = /* @__PURE__ */ new Map();
+		const bindGroupsByResource = /* @__PURE__ */ new Map();
+		const bindGroupFinalizer = new FinalizationRegistry((id) => {
+			const keys = bindGroupsByResource.get(id);
+			if (!keys) return;
+			for (const key of keys) bindGroups.delete(key);
+			bindGroupsByResource.delete(id);
+		});
+		return {
+			allocator: null,
+			storageAllocator: null,
+			bindGroupLayouts: /* @__PURE__ */ new Map(),
+			pipelineLayouts: /* @__PURE__ */ new Map(),
+			bindGroups,
+			bindGroupsByResource,
+			bindGroupFinalizer,
+			renderPipelines: /* @__PURE__ */ new WeakMap(),
+			computePipelines: /* @__PURE__ */ new WeakMap(),
+			failedPipelines: /* @__PURE__ */ new WeakSet(),
+			canvasDepthStencil: null,
+			frame: null
+		};
+	});
+}
+/**
+* Register a bind-group-cacheable resource wrapper (a GpuBuffer/GpuTexture, not
+* the raw GPUBuffer/GPUTextureView the bind group actually retains — a
+* FinalizationRegistry watching the retained object would never fire, since the
+* very cache entry it's meant to prune keeps it alive) so its cache entries are
+* pruned once the wrapper is unreachable. A no-op past the first call for a
+* given id.
+*/
+function trackBindGroupResource(state, id, wrapper, cacheKey) {
+	let keys = state.bindGroupsByResource.get(id);
+	if (!keys) {
+		keys = /* @__PURE__ */ new Set();
+		state.bindGroupsByResource.set(id, keys);
+		state.bindGroupFinalizer.register(wrapper, id);
+	}
+	keys.add(cacheKey);
+}
+function frameState(ctx) {
+	const state = commandsState(ctx).frame;
+	if (!state) throw new Error("pex-gpu: submit() must be called between beginFrame() and endFrame() eg. frame() callback");
+	return state;
+}
+
+const contextState = shared("contextState", () => /* @__PURE__ */ new WeakMap());
+const getState = (ctx) => {
+	const state = contextState.get(ctx);
+	if (!state) {
+		assertSchema(ctx);
+		throw new Error("pex-gpu: unknown or disposed context");
+	}
+	return state;
+};
+/**
+* Open a recording segment: creates a command encoder, acquires the canvas
+* texture and resets the per-frame uniform ring allocator. submit() and other
+* declarative commands are only valid between a beginFrame()/endFrame() pair.
+*
+* Unlike {@link frame}, this doesn't touch requestAnimationFrame — call it from
+* any driving loop (a manual rAF loop, a fixed-timestep export loop, an async
+* pump awaiting backpressure from something else). `frame()` is a thin
+* convenience wrapper implemented on top of this pair for the common
+* display-synced case; reach for beginFrame()/endFrame() directly when a
+* frame's timing isn't display-refresh-driven — eg. rendering for precise video
+* export, where every rendered frame must be captured regardless of vsync.
+*
+* Segments don't nest: call endFrame() before opening another one.
+*
+* ```js
+* const segment = gpu.beginFrame(ctx);
+* gpu.submit(ctx, drawCmd);
+* gpu.endFrame(ctx);
+* ```
+*/
+function beginFrame(ctx, label = "pex-gpu frame") {
+	const state = getState(ctx);
+	const commands = commandsState(ctx);
+	if (commands.frame) throw new Error("pex-gpu: a frame segment is already open — call endFrame() before beginFrame() again");
+	resetFrameCounters(ctx.device);
+	resetFrameTiming(ctx);
+	const encoder = ctx.device.createCommandEncoder({ label });
+	const swapchainTexture = ctx.canvasContext.getCurrentTexture();
+	const canvasTexture = state.backbuffer?.texture ?? swapchainTexture;
+	const canvasView = state.backbuffer?.view ?? swapchainTexture.createView();
+	if (debugGroupsEnabled(ctx.device)) encoder.pushDebugGroup(label);
+	commands.allocator?.reset();
+	commands.storageAllocator?.reset();
+	commands.frame = {
+		encoder,
+		swapchainTexture,
+		canvasView,
+		canvasDepthStencilCleared: false,
+		activePass: null,
+		activeComputePass: null
+	};
+	return {
+		encoder,
+		canvasTexture,
+		canvasView,
+		width: ctx.width,
+		height: ctx.height
+	};
+}
+const uploadUniforms = (commands) => {
+	commands.allocator?.flush();
+	commands.storageAllocator?.flush();
+};
+/**
+* Submit the open segment's commands so far and continue it in a new command
+* buffer. A validation error fails only the command buffer it is in, so work
+* flushed this way survives anything invalid recorded after it.
+*
+* Not valid inside a pass scope. Returns the new encoder: one obtained before
+* the flush, eg. `FrameSegment.encoder`, is finished.
+*/
+function flush(ctx) {
+	const commands = commandsState(ctx);
+	const frame = commands.frame;
+	if (!frame) throw new Error("pex-gpu: flush() called without an open frame segment");
+	if (frame.activePass || frame.activeComputePass) throw new Error("pex-gpu: flush() cannot be called inside a pass scope");
+	uploadUniforms(commands);
+	const { label } = frame.encoder;
+	const debugGroups = debugGroupsEnabled(ctx.device);
+	if (debugGroups) frame.encoder.popDebugGroup();
+	ctx.device.queue.submit([frame.encoder.finish()]);
+	frame.encoder = ctx.device.createCommandEncoder({ label });
+	if (debugGroups) frame.encoder.pushDebugGroup(label);
+	return frame.encoder;
+}
+/**
+* Close the segment opened by {@link beginFrame}: ends any pass left open,
+* flushes the uniform ring allocator, blits the preserveDrawingBuffer
+* backbuffer if enabled, and submits the encoder. Always submits — there's no
+* discard path, so every opened segment's work reaches the GPU.
+*/
+function endFrame(ctx) {
+	const state = getState(ctx);
+	const commands = commandsState(ctx);
+	const frame = commands.frame;
+	if (!frame) throw new Error("pex-gpu: endFrame() called without a matching beginFrame()");
+	commands.frame = null;
+	if (frame.activePass) frame.activePass.encoder.end();
+	if (frame.activeComputePass) frame.activeComputePass.encoder.end();
+	uploadUniforms(commands);
+	if (state.backbuffer) frame.encoder.copyTextureToTexture({ texture: state.backbuffer.texture }, { texture: frame.swapchainTexture }, {
+		width: ctx.width,
+		height: ctx.height
+	});
+	resolveFrameTiming(ctx, frame.encoder);
+	if (debugGroupsEnabled(ctx.device)) frame.encoder.popDebugGroup();
+	ctx.device.queue.submit([frame.encoder.finish()]);
+	completeFrameTiming(ctx);
+}
+
+/** Written straight through; everything else is flattened first. */
+const isScalar = (value) => typeof value === "number" || typeof value === "boolean";
+const toFlatArray = (value) => Array.isArray(value) && Array.isArray(value[0]) ? value.flat() : value;
+const isIntegerType = (type) => /(^|<)[iu]32>?$/.test(type);
+function writeScalar(view, offset, type, value) {
+	if (type.includes("u32")) view.setUint32(offset, value, true);
+	else if (type.includes("i32")) view.setInt32(offset, value, true);
+	else view.setFloat32(offset, value, true);
+}
+/**
+* Write one value at a byte offset, honoring WGSL layout rules. Matrices are
+* written column by column with the column stride of their vector type —
+* mat3x3<f32> columns are 16-byte aligned, not 12.
+*/
+function writeValue(view, offset, type, value) {
+	if (isScalar(value)) {
+		writeScalar(view, offset, type, Number(value));
+		return;
+	}
+	const data = toFlatArray(value);
+	const matrix = /^mat([234])x([234])</.exec(type);
+	if (matrix) {
+		const [cols, rows] = [Number(matrix[1]), Number(matrix[2])];
+		const columnStride = alignTo(rows * 4, rows === 2 ? 8 : 16);
+		for (let col = 0; col < cols; col++) for (let row = 0; row < rows; row++) view.setFloat32(offset + col * columnStride + row * 4, data[col * rows + row], true);
+		return;
+	}
+	const integer = isIntegerType(type);
+	for (let i = 0; i < data.length; i++) if (integer) writeScalar(view, offset + i * 4, type, data[i]);
+	else view.setFloat32(offset + i * 4, data[i], true);
+}
+function writeMember(view, member, value) {
+	if (member.elementLayout && member.arrayCount !== void 0 && member.arrayStride !== void 0) {
+		const elements = value;
+		for (let i = 0; i < member.arrayCount; i++) {
+			if (elements[i] === void 0) continue;
+			packStruct(view.buffer, member.elementLayout, elements[i], view.byteOffset + member.offset + i * member.arrayStride);
+		}
+		return;
+	}
+	if (member.arrayCount !== void 0 && member.arrayStride !== void 0) {
+		const elementType = /^array<(.+?)(?:,\s*\d+\s*)?>$/.exec(member.type)?.[1] ?? "f32";
+		const data = toFlatArray(isScalar(value) ? [Number(value)] : value);
+		const componentsPerElement = data.length / member.arrayCount;
+		for (let i = 0; i < member.arrayCount; i++) {
+			const element = Array.prototype.slice.call(data, i * componentsPerElement, (i + 1) * componentsPerElement);
+			writeValue(view, member.offset + i * member.arrayStride, elementType, element);
+		}
+		return;
+	}
+	if (member.structLayout) {
+		packStruct(view.buffer, member.structLayout, value, view.byteOffset + member.offset);
+		return;
+	}
+	writeValue(view, member.offset, member.type, value);
+}
+/**
+* Values reach here from an object the caller assembled, so a member holding an
+* `undefined` — a default that was never applied, a property read off the wrong
+* object — is the common mistake. Left to the writers it surfaces as a `length`
+* of undefined inside a DataView write, naming neither the struct nor the
+* member; a value of the wrong shape is worse still, writing nothing at all.
+*/
+function assertPackable(layout, member, value) {
+	const label = member.name ? `member "${member.name}" of struct "${layout.name}" (${member.type})` : `binding of type "${member.type}"`;
+	if (value === void 0 || value === null) throw new Error(`pex-gpu: ${label} is ${value}. Omit the key to leave the member unwritten.`);
+	if (member.structLayout) {
+		if (isScalar(value) || Array.isArray(value) || isTypedArray(value)) throw new Error(`pex-gpu: ${label} is a struct, expected an object of its members`);
+		return;
+	}
+	if (!isScalar(value) && !Array.isArray(value) && !isTypedArray(value)) throw new Error(`pex-gpu: ${label} expects a number, boolean, array or typed array, got ${typeof value}`);
+}
+/**
+* Pack values into a struct layout inside `destination`.
+*
+* `values` is either an object keyed by member name, or — when the layout is a
+* synthetic single-value layout for a non-struct binding — the value itself.
+* Throws on unknown member names, and on values that cannot be written, to
+* surface typos and missing defaults early.
+*
+* Known limitation: elements of `array<SomeStruct, N>` members are written
+* tightly packed — structs with internal padding (eg. two vec3f members) need
+* their padding included in the source data.
+*/
+function packStruct(destination, layout, values, byteOffset = 0) {
+	const view = new DataView(destination, byteOffset);
+	if (layout.members.length === 1 && layout.members[0].name === "") {
+		assertPackable(layout, layout.members[0], values);
+		writeMember(view, layout.members[0], values);
+		return;
+	}
+	for (const [name, value] of Object.entries(values)) {
+		const member = layout.members.find((candidate) => candidate.name === name);
+		if (!member) throw new Error(`pex-gpu: unknown member "${name}" in struct "${layout.name}" (members: ${layout.members.map((m) => m.name).join(", ")})`);
+		assertPackable(layout, member, value);
+		writeMember(view, member, value);
+	}
+}
+
+const missingUniform = (binding, detail = "") => /* @__PURE__ */ new Error(`pex-gpu: missing uniform "${binding.name}" (@group(${binding.group}) @binding(${binding.binding}))${detail}`);
+function layoutEntry(binding) {
+	const base = {
+		binding: binding.binding,
+		visibility: binding.visibility
+	};
+	switch (binding.kind) {
+		case "uniform": return {
+			...base,
+			buffer: {
+				type: "uniform",
+				hasDynamicOffset: true,
+				...binding.minBindingSize && { minBindingSize: binding.minBindingSize }
+			}
+		};
+		case "storage":
+		case "read-only-storage": return {
+			...base,
+			buffer: {
+				type: binding.kind,
+				...binding.arrayElementLayout && {
+					hasDynamicOffset: true,
+					minBindingSize: binding.minBindingSize
+				}
+			}
+		};
+		case "sampler": return {
+			...base,
+			sampler: { type: binding.nonFiltering ? "non-filtering" : "filtering" }
+		};
+		case "comparison-sampler": return {
+			...base,
+			sampler: { type: "comparison" }
+		};
+		case "texture": return {
+			...base,
+			texture: {
+				sampleType: binding.sampleType ?? "float",
+				viewDimension: binding.viewDimension ?? "2d",
+				multisampled: binding.multisampled ?? false
+			}
+		};
+		case "storage-texture": return {
+			...base,
+			storageTexture: {
+				format: binding.storageTextureFormat,
+				access: binding.storageTextureAccess ?? "write-only",
+				viewDimension: binding.viewDimension ?? "2d"
+			}
+		};
+		case "external-texture": return {
+			...base,
+			externalTexture: {}
+		};
+	}
+}
+const layoutKeyFor = (bindings) => bindings.map((binding) => `${binding.binding}:${binding.kind}:${binding.visibility}:${binding.sampleType ?? ""}:${binding.viewDimension ?? ""}:${binding.multisampled ?? ""}:${binding.storageTextureFormat ?? ""}:${binding.minBindingSize ?? ""}:${binding.nonFiltering ?? ""}`).join("|");
+function bindGroupLayout(ctx, bindings) {
+	const state = commandsState(ctx);
+	const key = layoutKeyFor(bindings);
+	let created = false;
+	let start = 0;
+	const layout = state.bindGroupLayouts.getOrInsertComputed(key, () => {
+		created = true;
+		start = performance.now();
+		debugLog(ctx.device, "resources", () => `createBindGroupLayout [${key}]`);
+		return ctx.device.createBindGroupLayout({
+			label: "pex-gpu bind group layout",
+			entries: bindings.map(layoutEntry)
+		});
+	});
+	recordCacheAccess(ctx.device, "bindGroupLayouts", created ? performance.now() - start : null);
+	return {
+		layout,
+		key
+	};
+}
+/**
+* Explicit pipeline layout from reflected bindings. Shared across pipelines
+* with matching group layouts, so bind groups are reusable between them (unlike
+* `layout: "auto"`).
+*/
+function pipelineLayout(ctx, reflection) {
+	const state = commandsState(ctx);
+	const groupCount = Math.max(-1, ...reflection.groups.keys()) + 1;
+	const keys = [];
+	const layouts = [];
+	for (let index = 0; index < groupCount; index++) {
+		const { layout, key } = bindGroupLayout(ctx, reflection.groups.get(index) ?? []);
+		keys.push(key);
+		layouts.push(layout);
+	}
+	const key = keys.join("||") || "empty";
+	let created = false;
+	let start = 0;
+	const layout = state.pipelineLayouts.getOrInsertComputed(key, () => {
+		created = true;
+		start = performance.now();
+		debugLog(ctx.device, "resources", () => `createPipelineLayout [${key}]`);
+		return ctx.device.createPipelineLayout({
+			label: "pex-gpu pipeline layout",
+			bindGroupLayouts: layouts
+		});
+	});
+	recordCacheAccess(ctx.device, "pipelineLayouts", created ? performance.now() - start : null);
+	return {
+		layout,
+		key
+	};
+}
+function uniformStructValues(binding, uniforms) {
+	const direct = uniforms[binding.name];
+	if (direct !== void 0) return direct;
+	const layout = binding.structLayout;
+	const values = {};
+	const missing = [];
+	for (const member of layout.members) {
+		const value = uniforms[member.name];
+		if (value === void 0) missing.push(member.name);
+		else values[member.name] = value;
+	}
+	if (missing.length === layout.members.length) throw missingUniform(binding);
+	if (missing.length) throw missingUniform(binding, `: missing members ${missing.join(", ")}`);
+	return values;
+}
+/**
+* Build (or reuse cached) bind groups for every reflected group. Uniform buffer
+* bindings are packed into the per-frame ring allocator and bound with dynamic
+* offsets, so bind groups are stable across draws and frames.
+*/
+function buildBindGroups(ctx, reflection, uniforms, overrides) {
+	const state = commandsState(ctx);
+	const groupCount = Math.max(-1, ...reflection.groups.keys()) + 1;
+	const result = [];
+	for (let index = 0; index < groupCount; index++) {
+		const override = overrides?.[index];
+		if (override) {
+			result.push({
+				index,
+				bindGroup: override,
+				dynamicOffsets: []
+			});
+			continue;
+		}
+		const bindings = reflection.groups.get(index) ?? [];
+		const { layout, key: layoutKey } = bindGroupLayout(ctx, bindings);
+		const entries = [];
+		const dynamicOffsets = [];
+		const keyParts = [layoutKey];
+		const trackedResources = [];
+		let cacheable = true;
+		for (const binding of bindings) {
+			const value = uniforms[binding.name];
+			switch (binding.kind) {
+				case "uniform": {
+					const layout = binding.structLayout;
+					const values = uniformStructValues(binding, uniforms);
+					const allocator = state.allocator ??= new RingAllocator(ctx.device);
+					const offset = allocator.allocate(layout.size);
+					debugCounters(ctx.device).frame.uniformBytes += layout.size;
+					packStruct(allocator.staging, layout, values, offset);
+					entries.push({
+						binding: binding.binding,
+						resource: {
+							buffer: allocator.buffer,
+							size: layout.size
+						}
+					});
+					dynamicOffsets.push(offset);
+					keyParts.push(objectId(allocator.buffer));
+					break;
+				}
+				case "storage":
+				case "read-only-storage":
+					if (binding.arrayElementLayout && !isGpuBuffer(value)) {
+						if (!Array.isArray(value)) throw missingUniform(binding, " — expected an array or a storage GpuBuffer");
+						const element = binding.arrayElementLayout;
+						const stride = binding.arrayStride;
+						const size = stride * Math.max(value.length, 1);
+						const allocator = state.storageAllocator ??= new RingAllocator(ctx.device, "read-only-storage");
+						const offset = allocator.allocate(size);
+						debugCounters(ctx.device).frame.uniformBytes += size;
+						for (let i = 0; i < value.length; i++) packStruct(allocator.staging, element, value[i], offset + i * stride);
+						entries.push({
+							binding: binding.binding,
+							resource: {
+								buffer: allocator.buffer,
+								size
+							}
+						});
+						dynamicOffsets.push(offset);
+						keyParts.push(objectId(allocator.buffer), size);
+						break;
+					}
+					if (!isGpuBuffer(value)) throw missingUniform(binding, " — expected a storage GpuBuffer");
+					if (binding.arrayElementLayout) dynamicOffsets.push(0);
+					entries.push({
+						binding: binding.binding,
+						resource: { buffer: value.buffer }
+					});
+					keyParts.push(value.id);
+					trackedResources.push({
+						id: value.id,
+						wrapper: value
+					});
+					break;
+				case "sampler":
+				case "comparison-sampler":
+					if (!(value instanceof GPUSampler)) throw missingUniform(binding, " — expected a GPUSampler");
+					entries.push({
+						binding: binding.binding,
+						resource: value
+					});
+					keyParts.push(objectId(value));
+					break;
+				case "texture":
+				case "storage-texture": {
+					const view = isGpuTexture(value) ? value.view : value instanceof GPUTextureView ? value : null;
+					if (!view) throw missingUniform(binding, " — expected a GpuTexture or GPUTextureView");
+					entries.push({
+						binding: binding.binding,
+						resource: view
+					});
+					keyParts.push(objectId(view));
+					if (isGpuTexture(value)) trackedResources.push({
+						id: value.id,
+						wrapper: value
+					});
+					break;
+				}
+				case "external-texture":
+					if (!(value instanceof HTMLVideoElement)) throw missingUniform(binding, " — expected an HTMLVideoElement");
+					entries.push({
+						binding: binding.binding,
+						resource: ctx.device.importExternalTexture({ source: value })
+					});
+					cacheable = false;
+			}
+		}
+		let bindGroup;
+		const cacheKey = keyParts.join(",");
+		if (cacheable) bindGroup = state.bindGroups.get(cacheKey);
+		if (bindGroup) recordCacheAccess(ctx.device, "bindGroups", null);
+		else {
+			if (cacheable) debugLog(ctx.device, "resources", () => `createBindGroup [${cacheKey}]`);
+			const start = performance.now();
+			bindGroup = ctx.device.createBindGroup({
+				label: "pex-gpu bind group",
+				layout,
+				entries
+			});
+			recordCacheAccess(ctx.device, "bindGroups", performance.now() - start);
+			if (cacheable) state.bindGroups.set(cacheKey, bindGroup);
+		}
+		if (cacheable) for (const { id, wrapper } of trackedResources) trackBindGroupResource(state, id, wrapper, cacheKey);
+		result.push({
+			index,
+			bindGroup,
+			dynamicOffsets
+		});
+	}
+	return result;
+}
+
+const componentCount = (format) => Number(/x(\d)$/.exec(format)?.[1] ?? 1);
+/**
+* Derive vertex buffer layouts from the shader's reflected inputs and the
+* command's attributes: one buffer slot per attribute, formats and strides
+* inferred from WGSL types unless overridden.
+*/
+function resolveVertexState(vertexInputs, attributes) {
+	const layouts = [];
+	const bindings = [];
+	const keyParts = [];
+	let inferredCount;
+	for (const input of vertexInputs) {
+		const value = attributes[input.name];
+		if (!value) throw new Error(`pex-gpu: missing attribute "${input.name}" (@location(${input.location})); provided: ${Object.keys(attributes).join(", ") || "none"}`);
+		const attribute = isGpuBuffer(value) ? { buffer: value } : value;
+		const format = attribute.format ?? input.format;
+		const arrayStride = attribute.arrayStride ?? input.arrayStride;
+		const stepMode = attribute.stepMode ?? "vertex";
+		layouts.push({
+			arrayStride,
+			stepMode,
+			attributes: [{
+				shaderLocation: input.location,
+				offset: 0,
+				format
+			}]
+		});
+		bindings.push({
+			buffer: attribute.buffer,
+			offset: attribute.offset ?? 0
+		});
+		keyParts.push(`${input.location}:${format}:${arrayStride}:${stepMode}`);
+		if (inferredCount === void 0 && stepMode === "vertex" && attribute.buffer.length !== void 0 && attribute.arrayStride === void 0) inferredCount = attribute.buffer.length / componentCount(format);
+	}
+	return {
+		layouts,
+		bindings,
+		key: keyParts.join("|"),
+		...inferredCount !== void 0 && { inferredCount }
+	};
+}
+
+/**
+* The context-managed canvas-sized depth/stencil texture, recreated on demand
+* when the canvas size changes. Restores the WebGL-era "the canvas has a depth
+* buffer" ergonomics for canvas-targeting passes.
+*/
+function canvasDepthStencilTexture(ctx) {
+	if (!ctx.depthStencilFormat) throw new Error("pex-gpu: the canvas has no depth/stencil buffer — the context was created with depth and stencil disabled");
+	const state = commandsState(ctx);
+	if (state.canvasDepthStencil && (state.canvasDepthStencil.width !== ctx.width || state.canvasDepthStencil.height !== ctx.height)) {
+		state.canvasDepthStencil.dispose();
+		state.canvasDepthStencil = null;
+	}
+	state.canvasDepthStencil ??= createTexture(ctx, {
+		width: ctx.width,
+		height: ctx.height,
+		format: ctx.depthStencilFormat,
+		label: "pex-gpu canvas depth/stencil"
+	});
+	return state.canvasDepthStencil;
+}
+function beginPass(ctx, frame, pass = {}, label) {
+	const colorFormats = [];
+	let sampleCount = 1;
+	const colors = pass.colorAttachments ?? [{}];
+	const colorAttachments = colors.map((attachment, index) => {
+		const clearValue = attachment.clearValue ?? (index === 0 ? pass.clearValue : void 0);
+		const texture = attachment.texture;
+		colorFormats.push(texture?.format ?? ctx.format);
+		sampleCount = Math.max(sampleCount, texture?.sampleCount ?? 1);
+		const resolveTarget = attachment.resolveTarget === "canvas" ? frame.canvasView : attachment.resolveTarget?.view;
+		return {
+			view: attachment.view ?? texture?.view ?? frame.canvasView,
+			...resolveTarget && { resolveTarget },
+			loadOp: attachment.loadOp ?? (clearValue ? "clear" : "load"),
+			storeOp: attachment.storeOp ?? (resolveTarget ? "discard" : "store"),
+			...clearValue && { clearValue }
+		};
+	});
+	const hasClearShorthand = pass.depthClearValue !== void 0 || pass.stencilClearValue !== void 0;
+	const targetsCanvas = colors.every((attachment) => !attachment.texture && !attachment.view);
+	const depthStencilInput = pass.depthStencilAttachment ?? (targetsCanvas && (ctx.depthStencilFormat || hasClearShorthand) ? "canvas" : void 0);
+	if (!depthStencilInput && hasClearShorthand) throw new Error("pex-gpu: depthClearValue/stencilClearValue on an offscreen pass requires an explicit depth/stencil attachment");
+	let depthStencilAttachment;
+	let depthStencilFormat;
+	let depthReadOnly = false;
+	if (depthStencilInput) {
+		const isCanvasDepthStencil = depthStencilInput === "canvas";
+		const resolved = isCanvasDepthStencil ? canvasDepthStencilTexture(ctx) : depthStencilInput;
+		const depthStencil = isGpuTexture(resolved) ? { texture: resolved } : resolved;
+		const depthClearValue = depthStencil.depthClearValue ?? pass.depthClearValue;
+		const stencilClearValue = depthStencil.stencilClearValue ?? pass.stencilClearValue;
+		depthStencilFormat = depthStencil.texture.format;
+		const hasDepth = depthStencilFormat.startsWith("depth");
+		depthReadOnly = hasDepth && (depthStencil.depthReadOnly ?? false);
+		const autoClear = isCanvasDepthStencil && !frame.canvasDepthStencilCleared;
+		frame.canvasDepthStencilCleared ||= isCanvasDepthStencil;
+		sampleCount = Math.max(sampleCount, depthStencil.texture.sampleCount);
+		depthStencilAttachment = {
+			view: depthStencil.view ?? depthStencil.texture.view,
+			...hasDepth && (depthReadOnly ? { depthReadOnly: true } : {
+				depthLoadOp: depthStencil.depthLoadOp ?? (depthClearValue !== void 0 || autoClear ? "clear" : "load"),
+				depthStoreOp: depthStencil.depthStoreOp ?? "store",
+				depthClearValue: depthClearValue ?? 1
+			}),
+			...depthStencilFormat.includes("stencil") && (depthStencil.stencilReadOnly ? { stencilReadOnly: true } : {
+				stencilLoadOp: depthStencil.stencilLoadOp ?? (stencilClearValue !== void 0 || autoClear ? "clear" : "load"),
+				stencilStoreOp: depthStencil.stencilStoreOp ?? "store",
+				stencilClearValue: stencilClearValue ?? 0
+			})
+		};
+	}
+	const key = `${colorFormats.join(",")}|${depthStencilFormat ?? ""}|${sampleCount}${depthReadOnly ? "|r" : ""}`;
+	const passLabel = pass.label ?? label ?? "pex-gpu pass";
+	debugCounters(ctx.device).frame.renderPasses++;
+	debugLog(ctx.device, "commands", () => `beginRenderPass "${passLabel}" [${key}]`);
+	const timestampWrites = trackPassTiming(ctx, passLabel, "render", pass.timestampWrites) ?? pass.timestampWrites;
+	return {
+		encoder: frame.encoder.beginRenderPass({
+			label: passLabel,
+			colorAttachments,
+			...depthStencilAttachment && { depthStencilAttachment },
+			...timestampWrites && { timestampWrites }
+		}),
+		colorFormats,
+		depthStencilFormat,
+		depthReadOnly,
+		sampleCount,
+		key
+	};
+}
+/**
+* Marks `def` failed when `create` throws, so a source reflection can't parse
+* throws once rather than at every submit.
+*/
+function failOnThrow(state, def, create) {
+	try {
+		return create();
+	} catch (error) {
+		state.failedPipelines.add(def);
+		throw error;
+	}
+}
+function draw(ctx, active, cmd) {
+	const { pipeline: def } = cmd;
+	if (!def) throw new Error(`pex-gpu: render command${cmd.label ? ` "${cmd.label}"` : ""} has no pipeline`);
+	const state = commandsState(ctx);
+	if (state.failedPipelines.has(def)) return;
+	let reflectionCreated = false;
+	const cached = state.renderPipelines.getOrInsertComputed(def, () => {
+		reflectionCreated = true;
+		return failOnThrow(state, def, () => {
+			const { vertex: vertexSource, fragment: fragmentSource } = resolveShaders(def);
+			const reflection = reflectStages(ctx.device, vertexSource, fragmentSource);
+			const { layout, key } = pipelineLayout(ctx, reflection);
+			return {
+				vertexSource,
+				fragmentSource,
+				reflection,
+				layout,
+				layoutKey: key,
+				variants: /* @__PURE__ */ new Map()
+			};
+		});
+	});
+	if (!reflectionCreated) recordCacheAccess(ctx.device, "shaderReflections", null);
+	const { reflection, vertexSource, fragmentSource } = cached;
+	const vertexState = resolveVertexState(reflection.vertexInputs, cmd.attributes ?? {});
+	const stripIndexFormat = cmd.indices && def.topology?.endsWith("strip") ? cmd.indices.indexFormat : void 0;
+	const variantKey = `${active.key}|${vertexState.key}|${def.topology ?? ""},${def.cullMode ?? ""},${def.frontFace ?? ""},${stripIndexFormat ?? ""},${def.depthWriteEnabled ?? ""},${def.depthCompare ?? ""},${def.vertexEntryPoint ?? ""},${def.fragmentEntryPoint ?? ""},${def.alphaToCoverage ?? ""}` + (def.constants ? `|c${JSON.stringify(def.constants)}` : "") + (def.blend || def.writeMask !== void 0 || def.stencilFront || def.stencilBack || def.stencilReadMask !== void 0 || def.stencilWriteMask !== void 0 || def.depthBias !== void 0 || def.depthBiasSlopeScale !== void 0 || def.depthBiasClamp !== void 0 ? `|${JSON.stringify([
+		def.blend,
+		def.writeMask,
+		def.stencilFront,
+		def.stencilBack,
+		def.stencilReadMask,
+		def.stencilWriteMask,
+		def.depthBias,
+		def.depthBiasSlopeScale,
+		def.depthBiasClamp
+	])}` : "");
+	let pipelineCreated = false;
+	const pipeline = cached.variants.getOrInsertComputed(variantKey, () => {
+		pipelineCreated = true;
+		const hasDepth = active.depthStencilFormat?.startsWith("depth");
+		const blend = def.blend;
+		const writeMask = def.writeMask;
+		const targets = fragmentSource ? active.colorFormats.map((format, index) => {
+			if (!format) return null;
+			const targetBlend = Array.isArray(blend) ? blend[index] : blend;
+			const targetWriteMask = Array.isArray(writeMask) ? writeMask[index] : writeMask;
+			return {
+				format,
+				...targetBlend && { blend: targetBlend },
+				...targetWriteMask !== void 0 && { writeMask: targetWriteMask }
+			};
+		}) : [];
+		return ctx.pipelineCache.getRenderPipeline({
+			vertex: vertexSource,
+			...fragmentSource && { fragment: fragmentSource },
+			...def.vertexEntryPoint && { vertexEntryPoint: def.vertexEntryPoint },
+			...def.fragmentEntryPoint && { fragmentEntryPoint: def.fragmentEntryPoint },
+			buffers: vertexState.layouts,
+			targets,
+			...def.constants && { constants: def.constants },
+			primitive: {
+				topology: def.topology ?? "triangle-list",
+				cullMode: def.cullMode ?? "none",
+				frontFace: def.frontFace ?? "ccw",
+				...stripIndexFormat && { stripIndexFormat }
+			},
+			...active.depthStencilFormat && { depthStencil: {
+				format: active.depthStencilFormat,
+				depthWriteEnabled: hasDepth && !active.depthReadOnly ? def.depthWriteEnabled ?? false : false,
+				depthCompare: hasDepth ? def.depthCompare ?? (def.depthWriteEnabled ? "less-equal" : "always") : "always",
+				...def.depthBias !== void 0 && { depthBias: def.depthBias },
+				...def.depthBiasSlopeScale !== void 0 && { depthBiasSlopeScale: def.depthBiasSlopeScale },
+				...def.depthBiasClamp !== void 0 && { depthBiasClamp: def.depthBiasClamp },
+				...def.stencilFront && { stencilFront: def.stencilFront },
+				...def.stencilBack && { stencilBack: def.stencilBack },
+				...def.stencilReadMask !== void 0 && { stencilReadMask: def.stencilReadMask },
+				...def.stencilWriteMask !== void 0 && { stencilWriteMask: def.stencilWriteMask }
+			} },
+			...active.sampleCount > 1 && { multisample: {
+				count: active.sampleCount,
+				...def.alphaToCoverage && { alphaToCoverageEnabled: true }
+			} },
+			layout: cached.layout,
+			layoutKey: cached.layoutKey,
+			...def.label && { label: def.label }
+		});
+	});
+	if (!pipelineCreated) recordCacheAccess(ctx.device, "renderPipelines", null);
+	if (ctx.pipelineCache.hasFailed(pipeline)) {
+		state.failedPipelines.add(def);
+		return;
+	}
+	const pass = active.encoder;
+	debugCounters(ctx.device).frame.draws++;
+	const group = debugGroupsEnabled(ctx.device) ? cmd.label ?? def.label : void 0;
+	if (group) pass.pushDebugGroup(group);
+	try {
+		pass.setPipeline(pipeline);
+		if (cmd.viewport) pass.setViewport(...cmd.viewport, 0, 1);
+		if (cmd.scissor) pass.setScissorRect(...cmd.scissor);
+		if (cmd.stencilReference !== void 0) pass.setStencilReference(cmd.stencilReference);
+		for (const { index, bindGroup, dynamicOffsets } of buildBindGroups(ctx, reflection, cmd.uniforms ?? {}, cmd.bindGroups)) pass.setBindGroup(index, bindGroup, dynamicOffsets);
+		for (const [slot, binding] of vertexState.bindings.entries()) pass.setVertexBuffer(slot, binding.buffer.buffer, binding.offset);
+		if (cmd.indices) pass.setIndexBuffer(cmd.indices.buffer, cmd.indices.indexFormat ?? "uint16");
+		if (cmd.indirect) {
+			const indirect = "id" in cmd.indirect ? {
+				buffer: cmd.indirect,
+				offset: 0
+			} : {
+				offset: 0,
+				...cmd.indirect
+			};
+			debugLog(ctx.device, "commands", () => `draw${cmd.indices ? "IndexedIndirect" : "Indirect"}${cmd.label ? ` "${cmd.label}"` : ""}`);
+			if (cmd.indices) pass.drawIndexedIndirect(indirect.buffer.buffer, indirect.offset);
+			else pass.drawIndirect(indirect.buffer.buffer, indirect.offset);
+			return;
+		}
+		const count = cmd.count ?? cmd.indices?.length ?? vertexState.inferredCount;
+		if (count === void 0) throw new Error(`pex-gpu: cannot infer draw count${cmd.label ? ` for "${cmd.label}"` : ""}; set count, indices or indirect`);
+		debugLog(ctx.device, "commands", () => `draw${cmd.indices ? "Indexed" : ""}${cmd.label ? ` "${cmd.label}"` : ""} count=${count} instances=${cmd.instanceCount ?? 1}`);
+		if (cmd.indices) pass.drawIndexed(count, cmd.instanceCount ?? 1, cmd.first ?? 0, cmd.baseVertex ?? 0, cmd.firstInstance ?? 0);
+		else pass.draw(count, cmd.instanceCount ?? 1, cmd.first ?? 0, cmd.firstInstance ?? 0);
+	} finally {
+		if (group) pass.popDebugGroup();
+	}
+}
+/**
+* The compute counterpart of {@link beginPass}. Compute passes carry no
+* descriptor state beyond a label and optional timestamp writes — no
+* attachments, formats or sample count. The command label names the pass when
+* the descriptor doesn't.
+*/
+function beginComputePass(ctx, frame, pass = {}, label) {
+	const passLabel = pass.label ?? label ?? "pex-gpu compute pass";
+	debugCounters(ctx.device).frame.computePasses++;
+	debugLog(ctx.device, "commands", () => `beginComputePass "${passLabel}"`);
+	const timestampWrites = trackPassTiming(ctx, passLabel, "compute", pass.timestampWrites) ?? pass.timestampWrites;
+	return { encoder: frame.encoder.beginComputePass({
+		label: passLabel,
+		...timestampWrites && { timestampWrites }
+	}) };
+}
+function dispatchCompute(ctx, active, cmd) {
+	const { pipeline: def } = cmd;
+	const state = commandsState(ctx);
+	if (state.failedPipelines.has(def)) return;
+	let reflectionCreated = false;
+	const cached = state.computePipelines.getOrInsertComputed(def, () => {
+		reflectionCreated = true;
+		return failOnThrow(state, def, () => {
+			const reflection = reflectWGSL(ctx.device, def.compute);
+			const { layout, key } = pipelineLayout(ctx, reflection);
+			return {
+				reflection,
+				layout,
+				layoutKey: key,
+				variants: /* @__PURE__ */ new Map()
+			};
+		});
+	});
+	if (!reflectionCreated) recordCacheAccess(ctx.device, "shaderReflections", null);
+	const { reflection } = cached;
+	const variantKey = `${def.entryPoint ?? ""}${def.constants ? `|${JSON.stringify(def.constants)}` : ""}`;
+	let pipelineCreated = false;
+	const pipeline = cached.variants.getOrInsertComputed(variantKey, () => {
+		pipelineCreated = true;
+		return ctx.pipelineCache.getComputePipeline({
+			compute: def.compute,
+			...def.entryPoint && { entryPoint: def.entryPoint },
+			...def.constants && { constants: def.constants },
+			layout: cached.layout,
+			layoutKey: cached.layoutKey,
+			...def.label && { label: def.label }
+		});
+	});
+	if (!pipelineCreated) recordCacheAccess(ctx.device, "computePipelines", null);
+	if (ctx.pipelineCache.hasFailed(pipeline)) {
+		state.failedPipelines.add(def);
+		return;
+	}
+	const pass = active.encoder;
+	debugCounters(ctx.device).frame.dispatches++;
+	debugLog(ctx.device, "commands", () => `dispatch${cmd.label ? ` "${cmd.label}"` : ""} ${typeof cmd.dispatch === "object" && !Array.isArray(cmd.dispatch) ? "indirect" : JSON.stringify(cmd.dispatch)}`);
+	const group = debugGroupsEnabled(ctx.device) ? cmd.label ?? def.label : void 0;
+	if (group) pass.pushDebugGroup(group);
+	try {
+		pass.setPipeline(pipeline);
+		for (const { index, bindGroup, dynamicOffsets } of buildBindGroups(ctx, reflection, cmd.uniforms ?? {}, cmd.bindGroups)) pass.setBindGroup(index, bindGroup, dynamicOffsets);
+		if (typeof cmd.dispatch === "number") pass.dispatchWorkgroups(cmd.dispatch);
+		else if (Array.isArray(cmd.dispatch)) pass.dispatchWorkgroups(...cmd.dispatch);
+		else pass.dispatchWorkgroupsIndirect(cmd.dispatch.buffer.buffer, cmd.dispatch.offset ?? 0);
+	} finally {
+		if (group) pass.popDebugGroup();
+	}
+}
+/**
+* Whether a pipeline object failed: its shader couldn't be reflected, or one of
+* its GPU pipelines failed validation. Submits using it are skipped, so a
+* fallback needs a new pipeline object. Validation failures are known
+* asynchronously, after the first submits.
+*/
+function pipelineFailed(ctx, pipeline) {
+	return commandsState(ctx).failedPipelines.has(pipeline);
+}
+const mergeCommand = (base, override) => ({
+	...base,
+	...override,
+	...(base.uniforms || override.uniforms) && { uniforms: {
+		...base.uniforms,
+		...override.uniforms
+	} }
+});
+/** Run a pass scope callback with the frame's active pass slot swapped in. */
+const withPassScope = (frame, slot, active, scope) => {
+	const previous = frame[slot];
+	frame[slot] = active;
+	try {
+		scope();
+	} finally {
+		frame[slot] = previous;
+	}
+};
+function submit(ctx, cmd, passScopeOrBatch) {
+	const ownsFrame = !commandsState(ctx).frame;
+	if (ownsFrame) beginFrame(ctx, cmd.label ? `pex-gpu submit "${cmd.label}"` : "pex-gpu submit");
+	const frame = frameState(ctx);
+	try {
+		if ("dispatch" in cmd) {
+			if (frame.activePass) throw new Error("pex-gpu: cannot dispatch compute inside a render pass scope");
+			if (cmd.pass && frame.activeComputePass) throw new Error("pex-gpu: cannot begin a compute pass inside another compute pass scope");
+			const ownsPass = !frame.activeComputePass;
+			const active = frame.activeComputePass ?? beginComputePass(ctx, frame, cmd.pass, cmd.label);
+			try {
+				if (Array.isArray(passScopeOrBatch)) for (const override of passScopeOrBatch) dispatchCompute(ctx, active, mergeCommand(cmd, override));
+				else dispatchCompute(ctx, active, cmd);
+				if (typeof passScopeOrBatch === "function") withPassScope(frame, "activeComputePass", active, passScopeOrBatch);
+			} finally {
+				if (ownsPass) active.encoder.end();
+			}
+		} else {
+			if (frame.activeComputePass) throw new Error("pex-gpu: cannot begin a render pass inside a compute pass scope");
+			if (cmd.pass && frame.activePass) throw new Error("pex-gpu: cannot begin a render pass inside another render pass scope");
+			const ownsPass = !frame.activePass;
+			const active = frame.activePass ?? beginPass(ctx, frame, cmd.pass, cmd.label);
+			try {
+				if ("bundles" in cmd) {
+					if (Array.isArray(passScopeOrBatch)) throw new TypeError("pex-gpu: bundle commands do not support batch variants");
+					debugCounters(ctx.device).frame.bundles += cmd.bundles.length;
+					debugLog(ctx.device, "commands", () => `executeBundles${cmd.label ? ` "${cmd.label}"` : ""} (${cmd.bundles.length})`);
+					active.encoder.executeBundles(cmd.bundles);
+				} else if (Array.isArray(passScopeOrBatch)) for (const override of passScopeOrBatch) draw(ctx, active, mergeCommand(cmd, override));
+				else if (cmd.pipeline) draw(ctx, active, cmd);
+				if (typeof passScopeOrBatch === "function") withPassScope(frame, "activePass", active, passScopeOrBatch);
+			} finally {
+				if (ownsPass) active.encoder.end();
+			}
+		}
+	} finally {
+		if (ownsFrame) endFrame(ctx);
+	}
+}
+
+/**
+* Create a sampler: a thin alias for `device.createSampler` with filtering and
+* address mode shorthands. Returns a raw GPUSampler — samplers own no GPU
+* memory and need no dispose.
+*
+* ```js
+* const sampler = gpu.createSampler(ctx, {
+*   filter: "linear",
+*   addressMode: "repeat",
+* });
+* ```
+*/
+function createSampler(ctx, options = {}) {
+	const { filter, addressMode, ...descriptor } = options;
+	const sampler = ctx.device.createSampler({
+		...filter && {
+			magFilter: filter,
+			minFilter: filter,
+			mipmapFilter: filter
+		},
+		...addressMode && {
+			addressModeU: addressMode,
+			addressModeV: addressMode,
+			addressModeW: addressMode
+		},
+		...descriptor
+	});
+	trackCollectable(ctx.device, "samplers", sampler, {
+		id: objectId(sampler),
+		...options.label && { label: options.label },
+		bytes: 0
+	});
+	return sampler;
 }
 
 function updateAnimation(animation, deltaTime) {
@@ -148,8 +1811,8 @@ function updateAnimation(animation, deltaTime) {
 		if (prevIndex !== void 0) {
 			switch (channel.interpolation) {
 				case "STEP":
-					if (isRotation) set$1(TEMP_QUAT, outputData[prevIndex]);
-					else set(TEMP_VEC3, outputData[prevIndex]);
+					if (isRotation) set(TEMP_QUAT$8, outputData[prevIndex]);
+					else set$1(TEMP_VEC3$4, outputData[prevIndex]);
 					break;
 				case "CUBICSPLINE": {
 					const vec = isRotation ? vec4_exports : vec3_exports;
@@ -163,29 +1826,29 @@ function updateAnimation(animation, deltaTime) {
 					const m0 = vec.scale(prevOutTangent, ttt - 2 * tt + t);
 					const p1 = vec.scale(nextPos, -2 * ttt + 3 * tt);
 					const m1 = vec.scale(nextInTangent, ttt - tt);
-					if (isRotation) set$1(TEMP_QUAT, normalize([
+					if (isRotation) set(TEMP_QUAT$8, normalize([
 						p0[0] + m0[0] + p1[0] + m1[0],
 						p0[1] + m0[1] + p1[1] + m1[1],
 						p0[2] + m0[2] + p1[2] + m1[2],
 						p0[3] + m0[3] + p1[3] + m1[3]
 					]));
-					else set(TEMP_VEC3, add(add(add(p0, m0), p1), m1));
+					else set$1(TEMP_VEC3$4, add(add(add(p0, m0), p1), m1));
 					break;
 				}
-				default: if (isRotation) slerp(set$1(TEMP_QUAT, outputData[prevIndex]), outputData[nextIndex], t);
-				else lerp(set(TEMP_VEC3, outputData[prevIndex]), outputData[nextIndex], t);
+				default: if (isRotation) slerp(set(TEMP_QUAT$8, outputData[prevIndex]), outputData[nextIndex], t);
+				else lerp(set$1(TEMP_VEC3$4, outputData[prevIndex]), outputData[nextIndex], t);
 			}
 			const transform = channel.target.transform;
 			if (isRotation) {
-				set$1(transform.rotation, TEMP_QUAT);
+				set(transform.rotation, TEMP_QUAT$8);
 				transform.dirty = true;
 			} else switch (channel.path) {
 				case "translation":
-					set(transform.position, TEMP_VEC3);
+					set$1(transform.position, TEMP_VEC3$4);
 					transform.dirty = true;
 					break;
 				case "scale":
-					set(transform.scale, TEMP_VEC3);
+					set$1(transform.scale, TEMP_VEC3$4);
 					transform.dirty = true;
 					break;
 				case "weights": channel.target.morph.weights = outputData[nextIndex].slice();
@@ -206,332 +1869,3359 @@ var animation_default$1 = () => ({
 	}
 });
 
-var require_lerp = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	function lerp(v0, v1, t) {
-		return v0 * (1 - t) + v1 * t;
-	}
-	module.exports = lerp;
-}));
-
-var require_interpolate_angle = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	var lerp = require_lerp();
-	var PI = Math.PI;
-	var TWO_PI = Math.PI * 2;
-	function interpolateAngle(fromAngle, toAngle, t) {
-		fromAngle = (fromAngle + TWO_PI) % TWO_PI;
-		toAngle = (toAngle + TWO_PI) % TWO_PI;
-		if (Math.abs(fromAngle - toAngle) < PI) return lerp(fromAngle, toAngle, t);
-		else if (fromAngle > toAngle) {
-			fromAngle = fromAngle - TWO_PI;
-			return lerp(fromAngle, toAngle, t);
-		} else if (toAngle > fromAngle) {
-			toAngle = toAngle - TWO_PI;
-			return lerp(fromAngle, toAngle, t);
-		}
-	}
-	module.exports = interpolateAngle;
-}));
-
-var require_latlon_to_xyz = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	function latLonToXyz(lat, lon, out) {
-		out = out || [
-			0,
-			0,
-			0
-		];
-		const phi = (lon + 90) / 180 * Math.PI;
-		const theta = (90 - lat) / 180 * Math.PI;
-		out[0] = Math.sin(theta) * Math.sin(phi);
-		out[1] = Math.cos(theta);
-		out[2] = Math.sin(theta) * Math.cos(phi);
-		return out;
-	}
-	module.exports = latLonToXyz;
-}));
-
-var require_xyz_to_latlon = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	function xyzToLatLon(normalizedPosition, out) {
-		out = out || [0, 0];
-		out[0] = 90 - Math.acos(normalizedPosition[1]) / Math.PI * 180;
-		out[1] = -Math.atan2(normalizedPosition[2], normalizedPosition[0]) / Math.PI * 180;
-		return out;
-	}
-	module.exports = xyzToLatLon;
-}));
-
-var require_mouse_event_offset = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	var rootPosition = {
-		left: 0,
-		top: 0
-	};
-	module.exports = mouseEventOffset;
-	function mouseEventOffset(ev, target, out) {
-		target = target || ev.currentTarget || ev.srcElement;
-		if (!Array.isArray(out)) out = [0, 0];
-		var cx = ev.clientX || 0;
-		var cy = ev.clientY || 0;
-		var rect = getBoundingClientOffset(target);
-		out[0] = cx - rect.left;
-		out[1] = cy - rect.top;
-		return out;
-	}
-	function getBoundingClientOffset(element) {
-		if (element === window || element === document || element === document.body) return rootPosition;
-		else return element.getBoundingClientRect();
-	}
-}));
-
-var import_interpolate_angle = /* @__PURE__ */ __toESM(require_interpolate_angle(), 1);
-var import_latlon_to_xyz = /* @__PURE__ */ __toESM(require_latlon_to_xyz(), 1);
-var import_xyz_to_latlon = /* @__PURE__ */ __toESM(require_xyz_to_latlon(), 1);
-var import_mouse_event_offset = /* @__PURE__ */ __toESM(require_mouse_event_offset(), 1);
+const TAU = Math.PI * 2;
+const X_AXIS = [
+	1,
+	0,
+	0
+];
+const Y_AXIS = [
+	0,
+	1,
+	0
+];
+const Z_AXIS = [
+	0,
+	0,
+	1
+];
+const NEG_Z_AXIS = [
+	0,
+	0,
+	-1
+];
+const ZERO$1 = [
+	0,
+	0,
+	0
+];
+const TEMP_VEC3$3 = create$2();
+const TEMP_QUAT$7 = create$3();
+/** `numerator / denominator`, or `fallback` unless the denominator is positive. */
+function safeDivide(numerator, denominator, fallback = 0) {
+	return denominator > 0 ? numerator / denominator : fallback;
+}
+/** Wrap an angle to (-π, π]. */
+function normalizeAngle(angle) {
+	const wrapped = (angle % TAU + TAU) % TAU;
+	return wrapped > Math.PI ? wrapped - TAU : wrapped;
+}
 /**
-* Camera controls to orbit around a target
+* Shift `current` by whole turns so that interpolating towards `target` takes
+* the shortest path.
+*
+* @see https://docs.godotengine.org/en/stable/classes/class_%40globalscope.html#class-globalscope-method-angle-difference
+* @see https://docs.unity3d.com/ScriptReference/Mathf.DeltaAngle.html
 */
-var OrbiterControls = class OrbiterControls {
-	static get DEFAULT_OPTIONS() {
-		return {
-			element: document,
-			easing: .1,
-			zoom: true,
-			pan: true,
-			drag: true,
-			minDistance: .01,
-			maxDistance: Infinity,
-			minLat: -89.5,
-			maxLat: 89.5,
-			minLon: -Infinity,
-			maxLon: Infinity,
-			panSlowdown: 4,
-			zoomSlowdown: 400,
-			dragSlowdown: 4,
-			autoUpdate: true
-		};
+function shortestAngle(current, target) {
+	return current + TAU * Math.round((target - current) / TAU);
+}
+/**
+* Set a quaternion to the shortest rotation from one unit vector to another.
+*
+* @param out Updated in place.
+* @param from Normalized vector.
+* @param to Normalized vector.
+*/
+function quatFromUnitVectors(out, from, to) {
+	let w = dot(from, to) + 1;
+	if (w < 1e-6) {
+		w = 0;
+		set$1(TEMP_VEC3$3, Math.abs(from[0]) > Math.abs(from[2]) ? [
+			-from[1],
+			from[0],
+			0
+		] : [
+			0,
+			-from[2],
+			from[1]
+		]);
+	} else cross(set$1(TEMP_VEC3$3, from), to);
+	out[0] = TEMP_VEC3$3[0];
+	out[1] = TEMP_VEC3$3[1];
+	out[2] = TEMP_VEC3$3[2];
+	out[3] = w;
+	return normalize(out);
+}
+/**
+* Set a quaternion orienting -Z from `eye` towards `target`.
+*
+* @param out Updated in place.
+* @param eye Eye position.
+* @param target Point to look at.
+* @param [up=[0, 1, 0]]
+*/
+function quatLookAt(out, eye, target, up = Y_UP$1) {
+	return distanceSq(eye, target) < 1e-6 * 1e-6 ? out : fromPointToPoint(out, target, eye, up);
+}
+/** Create spherical coordinates at radius 1 on the horizon facing +Z. */
+function sphericalCreate() {
+	return [
+		1,
+		0,
+		0
+	];
+}
+/**
+* Set spherical coordinates from a cartesian vector.
+*
+* The azimuth is in (-π, π]: use {@link shortestAngle} to keep continuity with a
+* previous value. The origin maps to [0, 0, 0].
+*
+* @param out Updated in place.
+* @param v Cartesian vector.
+*/
+function sphericalFromVec3(out, v) {
+	const x = v[0];
+	const y = v[1];
+	const z = v[2];
+	out[0] = Math.sqrt(x * x + y * y + z * z);
+	out[1] = Math.atan2(y, Math.sqrt(x * x + z * z));
+	out[2] = Math.atan2(x, z);
+	return out;
+}
+/**
+* Scale `target` around `anchor` in place: the anchor keeps its screen position
+* when the view scales by `ratio`.
+*/
+function scaleAround(target, anchor, ratio) {
+	sub(target, anchor);
+	return add(scale(target, ratio), anchor);
+}
+
+function copy$1(value) {
+	if (Array.isArray(value)) return value.map(copy$1);
+	if (ArrayBuffer.isView(value)) return value.slice();
+	if (value && Object.getPrototypeOf(value) === Object.prototype) {
+		const out = {};
+		for (const [key, entry] of Object.entries(value)) out[key] = copy$1(entry);
+		return out;
 	}
-	get domElement() {
-		return this.element === document ? this.element.body : this.element;
+	return value;
+}
+/**
+* Assign defined options without aliasing: arrays are written into existing
+* ones, other values copied. `lens`, functions and class instances are kept by
+* reference.
+*/
+function assignOptions(target, options) {
+	const self = target;
+	for (const [key, value] of Object.entries(options)) {
+		if (value === void 0) continue;
+		const current = Object.getOwnPropertyDescriptor(target, key)?.value;
+		if (Array.isArray(current) && (Array.isArray(value) || ArrayBuffer.isView(value))) current.splice(0, current.length, ...Array.from(value, copy$1));
+		else self[key] = key === "lens" ? value : copy$1(value);
+	}
+	return target;
+}
+
+function reverseDepth(out, depthRange) {
+	const zeroToOne = depthRange === "zero-to-one";
+	for (let column = 0; column < 4; column++) {
+		const i = column * 4;
+		out[i + 2] = (zeroToOne ? out[i + 3] : 0) - out[i + 2];
+	}
+	return out;
+}
+/**
+* Set an off-axis perspective projection. `far` can be `Infinity`.
+*
+* @param out Updated in place.
+* @param bounds Frustum bounds on the near plane.
+* @param near Near plane distance.
+* @param far Far plane distance.
+* @param options Depth convention.
+* @see https://developer.nvidia.com/content/depth-precision-visualized
+*/
+function frustum(out, bounds, near, far, options) {
+	const { depthRange, reversedZ } = options;
+	const zeroToOne = depthRange === "zero-to-one";
+	const infinite = far === Infinity;
+	(zeroToOne ? frustumZO : frustum$1)(out, bounds[0], bounds[1], bounds[2], bounds[3], near, infinite ? near * 2 : far);
+	if (infinite) {
+		out[10] = -1;
+		out[14] = (zeroToOne ? -1 : -2) * near;
+	}
+	return reversedZ ? reverseDepth(out, depthRange) : out;
+}
+/** Set an orthographic projection. `far` must be finite. */
+function orthographic(out, bounds, near, far, { depthRange, reversedZ }) {
+	(depthRange === "zero-to-one" ? orthoZO : ortho)(out, bounds[0], bounds[1], bounds[2], bounds[3], near, far);
+	return reversedZ ? reverseDepth(out, depthRange) : out;
+}
+function centeredBounds(out, halfHeight, aspect) {
+	const halfWidth = halfHeight * aspect;
+	out[0] = -halfWidth;
+	out[1] = halfWidth;
+	out[2] = -halfHeight;
+	out[3] = halfHeight;
+	return out;
+}
+/**
+* Frustum bounds on the near plane of a perspective projection.
+*
+* @param out Updated in place.
+* @param fov Vertical field of view.
+* @param aspect Width over height.
+* @param near Near plane distance.
+* @param [zoom=1] Magnification: values above 1 zoom in.
+* @returns Bounds
+*/
+function perspectiveBounds(out, fov, aspect, near, zoom = 1) {
+	return centeredBounds(out, halfHeightAtDistance(fov, near) / zoom, aspect);
+}
+/**
+* Frustum bounds of an orthographic projection centered on the view axis.
+*
+* @param out Updated in place.
+* @param size Half of the vertical extent at zoom 1.
+* @param aspect Width over height.
+* @param [zoom=1] Magnification: values above 1 zoom in.
+* @returns Bounds
+*/
+function orthographicBounds(out, size, aspect, zoom = 1) {
+	return centeredBounds(out, size / zoom, aspect);
+}
+/**
+* Scale frustum bounds around their center.
+*
+* @param out Updated in place.
+* @param bounds Bounds at zoom 1.
+* @param zoom Magnification: values above 1 zoom in.
+* @returns Bounds
+*/
+function zoomBounds(out, bounds, zoom) {
+	const x = (bounds[0] + bounds[1]) / 2;
+	const y = (bounds[2] + bounds[3]) / 2;
+	out[0] = x + (bounds[0] - x) / zoom;
+	out[1] = x + (bounds[1] - x) / zoom;
+	out[2] = y + (bounds[2] - y) / zoom;
+	out[3] = y + (bounds[3] - y) / zoom;
+	return out;
+}
+/**
+* Restrict frustum bounds to a sub-rectangle of the full view.
+*
+* @param bounds Updated in place.
+* @returns Bounds
+*/
+function applyViewOffset(bounds, { totalSize, size, offset }) {
+	const width = bounds[1] - bounds[0];
+	const height = bounds[3] - bounds[2];
+	bounds[0] += width * offset[0] / totalSize[0];
+	bounds[1] = bounds[0] + width * size[0] / totalSize[0];
+	bounds[3] -= height * offset[1] / totalSize[1];
+	bounds[2] = bounds[3] - height * size[1] / totalSize[1];
+	return bounds;
+}
+/**
+* Half height of a perspective frustum at a distance. Equal to the orthographic
+* `size` that preserves framing at that distance.
+*
+* @param fov Vertical field of view.
+*/
+function halfHeightAtDistance(fov, distance) {
+	return distance * Math.tan(fov / 2);
+}
+
+const CameraType = {
+	Camera: "Camera",
+	Perspective: "Perspective",
+	Orthographic: "Orthographic"
+};
+
+/** Full frame 35mm. */
+const FULL_FRAME = [36, 24];
+/** Vertical field of view when a lens doesn't set one. */
+const DEFAULT_FOV = Math.PI / 4;
+/** Field of view covering a sensor dimension. */
+function fovFromFocalLength(focalLength, sensor) {
+	return 2 * Math.atan(sensor / (2 * focalLength));
+}
+/** Focal length for a field of view over a sensor dimension. */
+function focalLengthFromFov(fov, sensor) {
+	return sensor / (2 * Math.tan(fov / 2));
+}
+function fitSensor(vertical, fromHorizontal, fit) {
+	switch (fit) {
+		case "vertical": return vertical;
+		case "horizontal": return fromHorizontal;
+		case "fill": return Math.min(vertical, fromHorizontal);
+		case "overscan": return Math.max(vertical, fromHorizontal);
+	}
+}
+/**
+* Sensor height spanning the viewport height for a viewport aspect ratio: the
+* sensor's own height, or the height its width covers.
+*/
+function fittedSensorHeight([width, height], aspect, fit = "vertical") {
+	return fitSensor(height, width / aspect, fit);
+}
+/**
+* Exposure value at ISO 100.
+*
+* @see Lagarde, S. & de Rousiers, C. (2014). Moving Frostbite to physically based rendering. SIGGRAPH course.
+*/
+function ev100(fStop, shutterSpeed, iso) {
+	return Math.log2(fStop * fStop / shutterSpeed * (100 / iso));
+}
+/**
+* Scale applied to scene luminance from an EV100, with the 1.2 saturation based
+* sensitivity factor.
+*
+* @see Lagarde, S. & de Rousiers, C. (2014). Moving Frostbite to physically based rendering. SIGGRAPH course.
+*/
+function exposureFromEV100(ev) {
+	return 1 / (1.2 * Math.pow(2, ev));
+}
+const isOrthographic = (lens) => lens?.type === CameraType.Orthographic;
+/** Half of the visible height at a distance, including zoom. */
+function halfHeight(lens, distance, zoom) {
+	return (isOrthographic(lens) ? lens.size ?? 1 : halfHeightAtDistance(lens?.fov ?? DEFAULT_FOV, distance)) / zoom;
+}
+/**
+* Closest visible distance, scaling a screen angle into a length: the near
+* plane in perspective, the half height in orthographic, 1 without a lens.
+*/
+function nearDistance(lens) {
+	return (isOrthographic(lens) ? lens.size : lens?.near) ?? 1;
+}
+/**
+* Vertical angle the view spans seen from `distance`, after zoom: the zoomed
+* field of view in perspective, the angle the orthographic height covers
+* otherwise.
+*/
+function effectiveFov(lens, distance, zoom) {
+	return 2 * Math.atan(halfHeight(lens, distance, zoom) / distance);
+}
+/**
+* Visible half height fitting the width and height of a view space box:
+* containing it, or covering the view with it.
+*/
+function boxFitHalfHeight(lens, [width, height], cover = false) {
+	return (cover ? Math.min : Math.max)(height / 2, width / 2 / (lens?.aspect ?? 1));
+}
+/** Perspective distance at which a sphere fits the view, at a zoom. */
+function sphereFitDistance(lens, radius, zoom) {
+	const tanHalf = halfHeight(lens, 1, zoom);
+	const halfFov = Math.min(Math.atan(tanHalf), Math.atan(tanHalf * (lens?.aspect ?? 1)));
+	return radius / Math.sin(halfFov);
+}
+/** Orthographic zoom at which a sphere fits the view. */
+function sphereFitZoom(lens, radius) {
+	const size = lens.size ?? 1;
+	return Math.min(size, size * lens.aspect) / radius;
+}
+
+/** Minimal typed event emitter. */
+var Emitter = class {
+	#listeners = {};
+	/**
+	* Add a listener. Remove it with the returned function or an `AbortSignal`.
+	*
+	* @returns A function removing the listener.
+	*/
+	on(type, listener, { once, signal } = {}) {
+		if (signal?.aborted) return () => {};
+		const listeners = this.#listeners[type] ||= /* @__PURE__ */ new Set();
+		const off = () => {
+			listeners.delete(wrapped);
+			signal?.removeEventListener("abort", off);
+		};
+		const wrapped = once ? (event) => {
+			off();
+			listener(event);
+		} : listener;
+		listeners.add(wrapped);
+		signal?.addEventListener("abort", off, { once: true });
+		return off;
+	}
+	emit(type, event) {
+		this.#listeners[type]?.forEach((listener) => listener(event));
+	}
+	removeAllListeners() {
+		this.#listeners = {};
+	}
+};
+
+const MIN_SMOOTH_TIME = 1e-4;
+/**
+* Spring from mass, stiffness and damping.
+*
+* @param {object} options
+* @param {number} [options.mass=1]
+* @param {number} options.stiffness Greater than 0.
+* @param {number} options.damping
+* @returns {import("../types.js").SpringConfig}
+* @see https://en.wikipedia.org/wiki/Harmonic_oscillator#Damped_harmonic_oscillator
+*/
+function fromPhysical({ mass = 1, stiffness, damping }) {
+	return {
+		omega: Math.sqrt(stiffness / mass),
+		zeta: damping / (2 * Math.sqrt(stiffness * mass))
+	};
+}
+/**
+* Spring from Apple's perceptual duration and bounce, as in SwiftUI.
+*
+* @param {object} options
+* @param {number} options.duration Period of the undamped spring in seconds.
+* @param {number} [options.bounce=0] In (−1, 1]: 0 is critical, > 0 bounces, <
+*   0 creeps.
+* @returns {import("../types.js").SpringConfig}
+* @see https://developer.apple.com/videos/play/wwdc2023/10158/
+* @see https://www.kvin.me/posts/effortless-ui-spring-animations
+*/
+function fromPerceptual({ duration, bounce = 0 }) {
+	return {
+		omega: 2 * Math.PI / duration,
+		zeta: bounce >= 0 ? 1 - bounce : 1 / (1 + bounce)
+	};
+}
+/**
+* @ignore
+* @param {number} smoothTime In seconds.
+* @returns {number}
+*/
+function smoothTimeOmega(smoothTime) {
+	return 2 / Math.max(MIN_SMOOTH_TIME, smoothTime);
+}
+/**
+* Critically damped spring from Lowe's and Unity's smooth time.
+*
+* From rest, it covers 59% of the distance in `smoothTime` and 95% in 2.37 ×
+* `smoothTime`.
+*
+* @param {number} smoothTime In seconds.
+* @returns {import("../types.js").SpringConfig}
+* @see Lowe, T. (2004). Critically damped ease-in/ease-out smoothing. Game Programming Gems 4, §1.10. ISBN 978-1584502951.
+*/
+function fromSmoothTime(smoothTime) {
+	return {
+		omega: smoothTimeOmega(smoothTime),
+		zeta: 1
+	};
+}
+
+const CRITICAL_BAND = 1e-4;
+/**
+* Identity transition, to be filled by `transition`.
+*
+* @returns {import("../types.js").SpringTransition}
+*/
+function createTransition() {
+	return {
+		dt: 0,
+		pp: 1,
+		pv: 0,
+		vp: 0,
+		vv: 1
+	};
+}
+const createRoots = () => ({
+	regime: "drift",
+	alpha: 0,
+	beta: 0,
+	z1: 0,
+	z2: 0
+});
+const ROOTS = createRoots();
+/**
+* Writes the regime of a spring and the roots of `s² + 2ζω·s + ω² = 0`: `−α ±
+* iβ` when underdamped, `z₁ < z₂` when overdamped.
+*
+* @ignore
+* @param {object} out
+* @param {import("../types.js").SpringConfig} config
+* @returns {object} `out`.
+*/
+function roots(out, { omega, zeta }) {
+	if (!(omega > 0)) out.regime = "drift";
+	else if (Math.abs(zeta - 1) < 1e-4) out.regime = "critical";
+	else if (zeta < 1) {
+		out.regime = "underdamped";
+		out.alpha = zeta * omega;
+		out.beta = omega * Math.sqrt(1 - zeta * zeta);
+	} else {
+		out.regime = "overdamped";
+		const root = omega * Math.sqrt(zeta * zeta - 1);
+		out.z1 = -zeta * omega - root;
+		out.z2 = omega * omega / out.z1;
+	}
+	return out;
+}
+/**
+* Exact transition of a spring over `dt`, for any damping ratio.
+*
+* @param {import("../types.js").SpringTransition} out
+* @param {import("../types.js").SpringConfig} config
+* @param {number} dt Step in seconds. 0 or less leaves the state unchanged.
+* @returns {import("../types.js").SpringTransition}
+* @see https://www.ryanjuckett.com/damped-springs/
+*/
+function transition(out, config, dt) {
+	dt = Math.max(0, dt);
+	out.dt = dt;
+	const { omega } = config;
+	const { regime, alpha, beta, z1, z2 } = roots(ROOTS, config);
+	switch (regime) {
+		case "drift":
+			out.pp = 1;
+			out.pv = dt;
+			out.vp = 0;
+			out.vv = 1;
+			break;
+		case "critical": {
+			const decay = Math.exp(-omega * dt);
+			out.pp = decay * (1 + omega * dt);
+			out.pv = dt * decay;
+			out.vp = -omega * omega * dt * decay;
+			out.vv = decay * (1 - omega * dt);
+			break;
+		}
+		case "underdamped": {
+			const decay = Math.exp(-alpha * dt);
+			const cos = Math.cos(beta * dt);
+			const sin = Math.sin(beta * dt);
+			out.pp = decay * (cos + alpha / beta * sin);
+			out.pv = decay * sin / beta;
+			out.vp = -decay * omega * omega * sin / beta;
+			out.vv = decay * (cos - alpha / beta * sin);
+			break;
+		}
+		default: {
+			const e1 = Math.exp(z1 * dt);
+			const e2 = Math.exp(z2 * dt);
+			const separation = z2 - z1;
+			out.pp = (z2 * e1 - z1 * e2) / separation;
+			out.pv = (e2 - e1) / separation;
+			out.vp = z1 * z2 * (e1 - e2) / separation;
+			out.vv = (z2 * e2 - z1 * e1) / separation;
+		}
+	}
+	return out;
+}
+
+const ZERO = [
+	0,
+	0,
+	0
+];
+/**
+* Steps a value towards `goal` with a spring.
+*
+* @param {number} current
+* @param {number} goal Goal at the start of the step. The caller advances a
+*   moving goal by `goalVelocity * dt`.
+* @param {import("../types.js").SpringState} state Updated in place.
+* @param {import("../types.js").SpringTransition} step
+* @param {number} [goalVelocity=0] Goal velocity over the step.
+* @returns {number} The new value.
+* @see https://theorangeduck.com/page/spring-roll-call#springdamper
+*/
+function advance(current, goal, state, step, goalVelocity = 0) {
+	const displacement = current - goal;
+	const relativeVelocity = state.velocity - goalVelocity;
+	state.velocity = goalVelocity + step.vp * displacement + step.vv * relativeVelocity;
+	return goal + goalVelocity * step.dt + step.pp * displacement + step.pv * relativeVelocity;
+}
+const TEMP_STATE = { velocity: 0 };
+function advanceAxes(size, current, goal, velocity, step, goalVelocity) {
+	for (let i = 0; i < size; i++) {
+		TEMP_STATE.velocity = velocity[i];
+		current[i] = advance(current[i], goal[i], TEMP_STATE, step, goalVelocity[i]);
+		velocity[i] = TEMP_STATE.velocity;
+	}
+	return current;
+}
+/**
+* 2D vector `advance`.
+*
+* @param {import("pex-math").Vec2} current Updated in place.
+* @param {import("pex-math").Vec2} goal Goal at the start of the step.
+* @param {import("pex-math").Vec2} velocity Updated in place.
+* @param {import("../types.js").SpringTransition} step
+* @param {import("pex-math").Vec2} [goalVelocity=[0, 0]]
+* @returns {import("pex-math").Vec2} `current`.
+*/
+function advanceVec2(current, goal, velocity, step, goalVelocity = ZERO) {
+	return advanceAxes(2, current, goal, velocity, step, goalVelocity);
+}
+/**
+* Vector `advance`.
+*
+* @param {import("pex-math").Vec3} current Updated in place.
+* @param {import("pex-math").Vec3} goal Goal at the start of the step.
+* @param {import("pex-math").Vec3} velocity Updated in place.
+* @param {import("../types.js").SpringTransition} step
+* @param {import("pex-math").Vec3} [goalVelocity=[0, 0, 0]]
+* @returns {import("pex-math").Vec3} `current`.
+*/
+function advanceVec3(current, goal, velocity, step, goalVelocity = ZERO) {
+	return advanceAxes(3, current, goal, velocity, step, goalVelocity);
+}
+const TEMP_QUAT$6 = create$3();
+const TEMP_INVERSE = create$3();
+const TEMP_AXIS = create$2();
+/**
+* Writes the rotation from `goal` to `current`, in world space, as a scaled
+* angle-axis vector along the shortest path.
+*
+* @private
+* @param {import("pex-math").Vec3} out
+* @param {import("pex-math").Quat} current
+* @param {import("pex-math").Quat} goal
+* @returns {number} The angle in radians.
+*/
+function quatDisplacement(out, current, goal) {
+	const q = mult(set(TEMP_QUAT$6, current), conjugate(set(TEMP_INVERSE, goal)));
+	const x = q[0];
+	const y = q[1];
+	const z = q[2];
+	const w = q[3];
+	const sign = w < 0 ? -1 : 1;
+	const sin = Math.sqrt(x * x + y * y + z * z);
+	const angle = 2 * Math.atan2(sin, sign * w);
+	const scale = sin > 0 ? sign * angle / sin : 2;
+	out[0] = x * scale;
+	out[1] = y * scale;
+	out[2] = z * scale;
+	return angle;
+}
+/**
+* Sets `current` to `goal` rotated by the scaled angle-axis `displacement`.
+*
+* @private
+* @param {import("pex-math").Quat} current Updated in place.
+* @param {import("pex-math").Quat} goal
+* @param {import("pex-math").Vec3} displacement
+* @returns {number} The remaining angle in radians.
+*/
+function applyQuatDisplacement(current, goal, displacement) {
+	const angle = length(displacement);
+	if (angle === 0) set(current, goal);
+	else {
+		const axis = scale(set$1(TEMP_AXIS, displacement), 1 / angle);
+		normalize(mult(fromAxisAngle(current, axis, angle), goal));
+	}
+	return angle;
+}
+const TEMP_DISPLACEMENT$1 = create$2();
+
+const TEMP_STEP$2 = createTransition();
+const TEMP_CONFIG = fromSmoothTime(1);
+const criticalStep = (smoothTime, dt) => {
+	TEMP_CONFIG.omega = smoothTimeOmega(smoothTime);
+	return transition(TEMP_STEP$2, TEMP_CONFIG, dt);
+};
+/**
+* Critically damped spring towards `target` that never overshoots it, with
+* Unity's signature.
+*
+* @param {number} current
+* @param {number} target
+* @param {import("../types.js").SpringState} state Updated in place.
+* @param {number} smoothTime In seconds. See `fromSmoothTime`.
+* @param {number} dt In seconds.
+* @param {number} [maxSpeed=Infinity] In units per second.
+* @returns {number} The new value.
+* @see Lowe, T. (2004). Critically damped ease-in/ease-out smoothing. Game Programming Gems 4, §1.10. ISBN 978-1584502951.
+* @see https://github.com/Unity-Technologies/UnityCsReference/blob/225b0fbdb57cc17d094e8056b71f8314aba56f73/Runtime/Export/Math/Mathf.cs#L276-L307
+* @see https://theorangeduck.com/page/spring-roll-call#critical
+*/
+function smoothDamp(current, target, state, smoothTime, dt, maxSpeed = Infinity) {
+	if (dt <= 0) return current;
+	const maxChange = maxSpeed * Math.max(MIN_SMOOTH_TIME, smoothTime);
+	const change = Math.max(-maxChange, Math.min(current - target, maxChange));
+	let output = advance(current, current - change, state, criticalStep(smoothTime, dt));
+	if ((target - current) * (output - target) > 0) {
+		output = target;
+		state.velocity = 0;
+	}
+	return output;
+}
+const VEC2 = {
+	vec: vec2_exports,
+	advanceVec: advanceVec2,
+	direction: create$4(),
+	goal: create$4()
+};
+const VEC3 = {
+	vec: vec3_exports,
+	advanceVec: advanceVec3,
+	direction: create$2(),
+	goal: create$2()
+};
+function smoothDampAxes({ vec, advanceVec, direction, goal }, current, target, velocity, smoothTime, dt, maxSpeed) {
+	if (dt <= 0) return current;
+	vec.sub(vec.set(direction, target), current);
+	const change = vec.sub(vec.set(goal, current), target);
+	const maxChange = maxSpeed * Math.max(MIN_SMOOTH_TIME, smoothTime);
+	const length = vec.length(change);
+	if (length > maxChange) vec.scale(change, maxChange / length);
+	vec.add(vec.scale(change, -1), current);
+	advanceVec(current, goal, velocity, criticalStep(smoothTime, dt));
+	if (vec.dot(vec.sub(vec.set(goal, current), target), direction) > 0) {
+		vec.set(current, target);
+		vec.set(velocity, ZERO);
+	}
+	return current;
+}
+/**
+* Vector `smoothDamp`: `maxSpeed` limits the magnitude of the velocity.
+*
+* @param {import("pex-math").Vec3} current Updated in place.
+* @param {import("pex-math").Vec3} target
+* @param {import("pex-math").Vec3} velocity Updated in place.
+* @param {number} smoothTime In seconds. See `fromSmoothTime`.
+* @param {number} dt In seconds.
+* @param {number} [maxSpeed=Infinity] In units per second.
+* @returns {import("pex-math").Vec3} `current`.
+* @see https://github.com/Unity-Technologies/UnityCsReference/blob/225b0fbdb57cc17d094e8056b71f8314aba56f73/Runtime/Export/Math/Vector3.cs#L231-L301
+*/
+function smoothDampVec3(current, target, velocity, smoothTime, dt, maxSpeed = Infinity) {
+	return smoothDampAxes(VEC3, current, target, velocity, smoothTime, dt, maxSpeed);
+}
+const TEMP_DISPLACEMENT = create$2();
+/**
+* Quaternion `smoothDamp`: damps the scaled angle-axis rotation from `target`
+* to `current`.
+*
+* @param {import("pex-math").Quat} current Updated in place.
+* @param {import("pex-math").Quat} target
+* @param {import("pex-math").Vec3} angularVelocity Scaled axis in radians per
+*   second, updated in place.
+* @param {number} smoothTime In seconds. See `fromSmoothTime`.
+* @param {number} dt In seconds.
+* @param {number} [maxSpeed=Infinity] In radians per second.
+* @returns {number} The remaining angle in radians.
+* @see https://theorangeduck.com/page/spring-roll-call#quaternionspring
+*/
+function smoothDampQuat(current, target, angularVelocity, smoothTime, dt, maxSpeed = Infinity) {
+	const angle = quatDisplacement(TEMP_DISPLACEMENT, current, target);
+	if (dt <= 0) return angle;
+	smoothDampVec3(TEMP_DISPLACEMENT, ZERO, angularVelocity, smoothTime, dt, maxSpeed);
+	return applyQuatDisplacement(current, target, TEMP_DISPLACEMENT);
+}
+
+/**
+* Fraction of the distance left after `dt` with exponential damping.
+*
+* @param {number} halfLife Time to cover half the remaining distance, in
+*   seconds. 0 or less leaves nothing.
+* @param {number} dt In seconds. 0 or less leaves everything, whatever the
+*   half-life.
+* @returns {number}
+* @see https://theorangeduck.com/page/spring-roll-call#exactdamper
+*/
+function halfLifeDecay(halfLife, dt) {
+	if (!(dt > 0)) return 1;
+	return halfLife > 0 ? 2 ** (-dt / halfLife) : 0;
+}
+/**
+* Exponential damping towards `target`: no velocity, no overshoot.
+*
+* @param {number} current
+* @param {number} target
+* @param {number} halfLife Time to cover half the remaining distance, in
+*   seconds.
+* @param {number} dt In seconds.
+* @returns {number} The new value.
+* @see https://theorangeduck.com/page/spring-roll-call#exactdamper
+* @see https://www.rorydriscoll.com/2016/03/07/frame-rate-independent-damping-using-lerp/
+*/
+function damp(current, target, halfLife, dt) {
+	const decay = halfLifeDecay(halfLife, dt);
+	return decay === 1 ? current : target + (current - target) * decay;
+}
+
+/** Create a pose at +Z looking at the origin. */
+function create() {
+	return {
+		position: [
+			0,
+			0,
+			1
+		],
+		target: [
+			0,
+			0,
+			0
+		],
+		up: [
+			0,
+			1,
+			0
+		],
+		orientation: [
+			0,
+			0,
+			0,
+			1
+		]
+	};
+}
+const TEMP_FORWARD$2 = create$2();
+const TEMP_OFFSET = create$2();
+/**
+* Default adapter: copies vectors into existing arrays and lens values when
+* both sides define them.
+*/
+function defaultAdapter(pose, object) {
+	if (object.position) set$1(object.position, pose.position);
+	if (object.target) set$1(object.target, pose.target);
+	if (object.up) set$1(object.up, pose.up);
+	if (object.orientation) set(object.orientation, pose.orientation);
+	if (pose.fov !== void 0 && "fov" in object) object.fov = pose.fov;
+	if (pose.zoom !== void 0 && "zoom" in object) object.zoom = pose.zoom;
+	if (pose.focusDistance !== void 0 && "focusDistance" in object) object.focusDistance = pose.focusDistance;
+}
+/**
+* Apply a pose to an object through an adapter.
+*
+* @param pose Source pose.
+* @param object Updated by the adapter.
+* @param [adapter=defaultAdapter]
+* @returns Object
+*/
+function applyTo(pose, object, adapter = defaultAdapter) {
+	adapter(pose, object);
+	return object;
+}
+
+/**
+* SwiftUI's default spring, critically damped with a 0.5 s perceptual duration,
+* as a smooth time.
+*
+* @see https://developer.apple.com/documentation/swiftui/animation/spring(duration:bounce:blendduration:)
+*/
+const SPRING_SMOOTH_TIME = 2 / fromPerceptual({ duration: .5 }).omega;
+const WAKE = Object.freeze({ type: "wake" });
+const UPDATE = Object.freeze({ type: "update" });
+const REST = Object.freeze({ type: "rest" });
+/**
+* Anything producing a camera pose over time: controllers, rigs, sequences.
+*
+* Subclasses implement `step` and `writePose`, and call `set` after `super`
+* once their fields exist.
+*/
+var PoseSource = class extends Emitter {
+	/** Output, updated by `update`. */
+	pose = create();
+	#awake = false;
+	#dirty = true;
+	/** Update settings without aliasing the given arrays and objects. */
+	set(options) {
+		assignOptions(this, options);
+		this.invalidate();
+		return this;
 	}
 	/**
-	* Create an instance of OrbiterControls
-	* @param {import("./types.js").OrbiterControlsOptions} opts
+	* Advance state by dt and update the pose.
+	*
+	* @returns Whether the pose changed and needs rendering.
 	*/
-	constructor(opts) {
-		this.lat = null;
-		this.lon = null;
-		this.currentLat = null;
-		this.currentLon = null;
-		this.distance = null;
-		this.currentDistance = null;
-		this.panning = false;
-		this.dragging = false;
-		this.zooming = false;
-		this.width = 0;
-		this.height = 0;
-		this.zoomTouchDistance = null;
-		this.panPlane = null;
-		this.clickTarget = [
-			0,
-			0,
-			0
-		];
-		this.clickPosWorld = [
-			0,
-			0,
-			0
-		];
-		this.clickPosPlane = [
-			0,
-			0,
-			0
-		];
-		this.dragPos = [
-			0,
-			0,
-			0
-		];
-		this.dragPosWorld = [
-			0,
-			0,
-			0
-		];
-		this.dragPosPlane = [
-			0,
-			0,
-			0
-		];
-		this.set({
-			...OrbiterControls.DEFAULT_OPTIONS,
-			...opts
+	update(dt) {
+		const moving = this.step(dt);
+		const changed = moving || this.#dirty;
+		this.#dirty = false;
+		if (changed) {
+			this.writePose(this.pose);
+			if (!this.#awake) {
+				this.#awake = true;
+				this.emit("wake", WAKE);
+			}
+			this.emit("update", UPDATE);
+		}
+		if (!moving && this.#awake) {
+			this.#awake = false;
+			this.emit("rest", REST);
+		}
+		return changed;
+	}
+	/**
+	* Write the pose into an object, by default its `position`, `target`, `up`,
+	* `orientation`, `zoom`, `fov` and `focusDistance` when present.
+	*
+	* @returns Object
+	*/
+	applyTo(object, adapter) {
+		return applyTo(this.pose, object, adapter);
+	}
+	/** Request a pose update on the next `update` even if nothing moves. */
+	invalidate() {
+		this.#dirty = true;
+	}
+};
+
+/** Set `out` to the mean of points. */
+function centroid(out, points) {
+	out[0] = out[1] = 0;
+	for (const [x, y] of points) {
+		out[0] += x;
+		out[1] += y;
+	}
+	if (points.length) {
+		out[0] /= points.length;
+		out[1] /= points.length;
+	}
+	return out;
+}
+/**
+* Mean distance of points to their centroid. With two points it is half the
+* distance between them.
+*/
+function spread(points, center) {
+	if (points.length < 2) return 0;
+	let sum = 0;
+	for (const point of points) sum += distance(point, center);
+	return sum / points.length;
+}
+/** Screen angle from `a` to `b`, counter-clockwise on screen (y down). */
+function angle(a, b) {
+	return Math.atan2(a[1] - b[1], b[0] - a[0]);
+}
+
+/** Modifier flags, in binding suffix order. */
+const MODIFIER_NAMES = [
+	"shift",
+	"ctrl",
+	"alt",
+	"meta"
+];
+/** Modifier flags of an event, all false without one. */
+const getModifiers = (event) => ({
+	shift: !!event?.shiftKey,
+	ctrl: !!event?.ctrlKey,
+	alt: !!event?.altKey,
+	meta: !!event?.metaKey
+});
+
+/**
+* One Firefox wheel notch (3 lines) matches one Chrome notch (100 px).
+*
+* @see https://source.chromium.org/chromium/chromium/src/+/main:ui/events/blink/web_input_event_builders_win.cc
+*/
+const DEFAULT_LINE_HEIGHT = 100 / 3;
+/**
+* Chromium's PDF viewer pinch: `Math.exp(-event.deltaY / 100)`, clamped to a
+* 1.25 ratio so a mouse notch doesn't zoom as much as a full pinch. The clamp
+* is symmetric in log space.
+*
+* @see https://chromium.googlesource.com/chromium/src/+/lkgr/chrome/browser/resources/pdf/gesture_detector.ts
+*/
+const PINCH_SENSITIVITY = .01;
+const MAX_PINCH_DELTA = Math.log(1.25) / PINCH_SENSITIVITY;
+/**
+* Wheel events closer than this, in milliseconds, belong to the same stream:
+* Chromium's wheel latching transaction. Firefox's
+* `mousewheel.transaction.timeout` is 1500 ms.
+*
+* @see https://chromium.googlesource.com/chromium/src.git/+/refs/heads/main/content/browser/renderer_host/input/mouse_wheel_phase_handler.h
+*/
+const STREAM_GAP = 500;
+/**
+* Convert wheel deltas to CSS pixels whatever the `deltaMode`.
+*
+* @see https://bugzilla.mozilla.org/show_bug.cgi?id=1392460
+*/
+function normalizeDelta(out, { deltaMode, deltaX, deltaY }, lineHeight, pageHeight) {
+	let factor = 1;
+	if (deltaMode === 1) factor = lineHeight;
+	else if (deltaMode === 2) factor = pageHeight;
+	out[0] = deltaX * factor;
+	out[1] = deltaY * factor;
+	return out;
+}
+/**
+* Scale ratio of a ctrlKey wheel event: trackpad pinch in Chrome, Firefox and
+* Edge, or ctrl+wheel.
+*
+* @param deltaY Pixel delta.
+* @see https://bugzilla.mozilla.org/show_bug.cgi?id=1052253
+*/
+function pinchScale(deltaY) {
+	return Math.exp(-Math.max(-MAX_PINCH_DELTA, Math.min(deltaY, MAX_PINCH_DELTA)) * PINCH_SENSITIVITY);
+}
+/**
+* Best effort guess of the wheel device. Browsers expose no reliable signal, so
+* ambiguous events return "unknown".
+*
+* @param event Wheel event.
+* @param [previousDeltaY] Delta of the previous event in the same stream.
+* @see https://github.com/w3c/pointerevents/issues/596
+*/
+function classifyDevice(event, previousDeltaY) {
+	const { deltaMode, deltaX, deltaY, shiftKey } = event;
+	if (deltaMode !== 0) return "mouse";
+	if (deltaX !== 0 && !shiftKey) return "trackpad";
+	return Math.abs(deltaY) >= 50 && deltaY === previousDeltaY ? "mouse" : "unknown";
+}
+/** Consecutive wheel events, sharing one device guess. */
+var WheelStream = class {
+	/** First conclusive guess of the stream. */
+	device = "unknown";
+	#lastTime = -Infinity;
+	#lastDeltaY = 0;
+	/** The event would start a new stream. */
+	isNew({ timeStamp }) {
+		return timeStamp - this.#lastTime > 500;
+	}
+	/** Add an accepted event. Pinches extend the stream without a guess. */
+	add(event) {
+		const isNew = this.isNew(event);
+		this.#lastTime = event.timeStamp;
+		if (event.ctrlKey) return this.device;
+		const device = classifyDevice(event, isNew ? void 0 : this.#lastDeltaY);
+		if (isNew || this.device === "unknown") this.device = device;
+		this.#lastDeltaY = event.deltaY;
+		return this.device;
+	}
+};
+
+const DEFAULT_STYLES = {
+	"touch-action": "none",
+	"user-select": "none",
+	"-webkit-user-select": "none",
+	"-webkit-touch-callout": "none"
+};
+/**
+* Same mean sample age as the 100 ms `HORIZON` of Android's velocity tracker.
+*
+* @see https://android.googlesource.com/platform/frameworks/native/+/refs/heads/main/include/input/VelocityTracker.h
+*/
+const VELOCITY_HALF_LIFE = Math.LN2 * .1 / 2;
+/**
+* Android `ASSUME_POINTER_STOPPED_TIME`.
+*
+* @see https://android.googlesource.com/platform/frameworks/native/+/refs/heads/main/libs/input/VelocityTracker.cpp
+*/
+const POINTER_STOPPED_TIME = .04;
+/**
+* Normalizes pointer, wheel and trackpad input of an element into gestures.
+*
+* Knows nothing about cameras: consumers map gestures to actions.
+*/
+var PointerManager = class extends Emitter {
+	element;
+	wheel = true;
+	preventContextMenu = true;
+	interactiveArea = [
+		0,
+		0,
+		1,
+		1
+	];
+	/** Half-life of the velocity estimate. */
+	velocitySmoothing = VELOCITY_HALF_LIFE;
+	/** Pause before release after which the pointer counts as stopped. */
+	restThreshold = POINTER_STOPPED_TIME;
+	lineHeight = DEFAULT_LINE_HEIGHT;
+	styles = DEFAULT_STYLES;
+	filter = (event) => event.target === this.element;
+	#abortController = null;
+	#styles = /* @__PURE__ */ new Map();
+	#pointers = /* @__PURE__ */ new Map();
+	#pointerType = "mouse";
+	#buttons = 0;
+	#active = false;
+	#locked = false;
+	#rect = null;
+	#resizeObserver = null;
+	#area = [
+		0,
+		0,
+		1,
+		1
+	];
+	#centroid = [0, 0];
+	#spread = 0;
+	#angle = 0;
+	#velocity = [0, 0];
+	#lastTime = 0;
+	#lastMoveTime = 0;
+	#wheelStream = new WheelStream();
+	#safariGesture = null;
+	constructor(element, options = {}) {
+		super();
+		this.element = element;
+		for (const [key, value] of Object.entries(options)) if (value !== void 0) Object.assign(this, { [key]: value });
+		this.interactiveArea = [...this.interactiveArea];
+		this.styles = { ...this.styles };
+	}
+	/** Listening to input. */
+	get enabled() {
+		return this.#abortController !== null;
+	}
+	/** Pointer lock is active on the element. */
+	get locked() {
+		return this.#locked;
+	}
+	/** A drag gesture is in progress. */
+	get active() {
+		return this.#active;
+	}
+	/** Start listening. */
+	enable() {
+		if (this.#abortController) return this;
+		this.#abortController = new AbortController();
+		const { signal } = this.#abortController;
+		const element = this.element;
+		const document = element.ownerDocument;
+		const view = document?.defaultView;
+		for (const [property, value] of Object.entries(this.styles)) {
+			this.#styles.set(property, element.style.getPropertyValue(property));
+			element.style.setProperty(property, value);
+		}
+		const options = { signal };
+		element.addEventListener("pointerdown", this.#onPointerDown, options);
+		element.addEventListener("pointermove", this.#onPointerMove, options);
+		element.addEventListener("pointerup", this.#onPointerUp, options);
+		element.addEventListener("pointercancel", this.#onPointerUp, options);
+		element.addEventListener("lostpointercapture", this.#onLostPointerCapture, options);
+		element.addEventListener("contextmenu", this.#onContextMenu, options);
+		if (this.wheel) {
+			const active = {
+				signal,
+				passive: false
+			};
+			element.addEventListener("wheel", this.#onWheel, active);
+			element.addEventListener("gesturestart", this.#onGestureStart, active);
+			element.addEventListener("gesturechange", this.#onGestureChange, active);
+			element.addEventListener("gestureend", this.#onGestureEnd, active);
+		}
+		document?.addEventListener("pointerlockchange", this.#onPointerLockChange, options);
+		document?.addEventListener("visibilitychange", this.#onVisibilityChange, options);
+		view?.addEventListener("blur", this.cancel, options);
+		view?.addEventListener("scroll", this.#invalidateRect, {
+			signal,
+			capture: true,
+			passive: true
 		});
-		this.setup();
+		view?.addEventListener("resize", this.#invalidateRect, options);
+		if (view?.ResizeObserver) {
+			this.#resizeObserver = new view.ResizeObserver(this.#invalidateRect);
+			this.#resizeObserver.observe(element);
+		}
+		this.#onPointerLockChange(new Event("pointerlockchange"));
+		return this;
 	}
 	/**
-	* Update the control
-	* @param {import("./types.js").OrbiterOptions} opts
+	* Stop listening, end the current gesture, exit pointer lock and restore
+	* element styles.
 	*/
-	set(opts) {
-		Object.assign(this, opts);
-		if (opts.camera) {
-			const latLon = (0, import_xyz_to_latlon.default)(normalize$1(sub(copy(opts.camera.position), opts.camera.target)));
-			const distance$2 = opts.distance || distance(opts.camera.position, opts.camera.target);
-			this.lat = latLon[0];
-			this.lon = latLon[1];
-			this.currentLat = this.lat;
-			this.currentLon = this.lon;
-			this.distance = distance$2;
-			this.currentDistance = this.distance;
-		}
-		if (Object.getOwnPropertyDescriptor(opts, "autoUpdate")) {
-			if (this.autoUpdate) {
-				const self = this;
-				this.rafHandle = requestAnimationFrame(function tick() {
-					self.updateCamera();
-					if (self.autoUpdate) self.rafHandle = requestAnimationFrame(tick);
-				});
-			} else if (this.rafHandle) cancelAnimationFrame(this.rafHandle);
-		}
+	disable() {
+		if (!this.#abortController) return this;
+		this.cancel();
+		this.exitPointerLock();
+		this.#locked = false;
+		this.#abortController.abort();
+		this.#abortController = null;
+		this.#resizeObserver?.disconnect();
+		this.#resizeObserver = null;
+		this.#rect = null;
+		for (const [property, value] of this.#styles) if (value) this.element.style.setProperty(property, value);
+		else this.element.style.removeProperty(property);
+		this.#styles.clear();
+		return this;
 	}
-	updateCamera() {
-		if (!this.camera) return;
-		const position = this.camera.position;
-		const target = this.camera.target;
-		this.lat = clamp(this.lat, this.minLat, this.maxLat);
-		if (this.minLon !== -Infinity && this.maxLon !== Infinity) this.lon = clamp(this.lon, this.minLon, this.maxLon) % 360;
-		this.currentLat = toDegrees((0, import_interpolate_angle.default)((toRadians(this.currentLat) + 2 * Math.PI) % (2 * Math.PI), (toRadians(this.lat) + 2 * Math.PI) % (2 * Math.PI), this.easing));
-		this.currentLon += (this.lon - this.currentLon) * this.easing;
-		this.currentDistance = lerp$1(this.currentDistance, this.distance, this.easing);
-		(0, import_latlon_to_xyz.default)(this.currentLat, this.currentLon, position);
-		scale(position, this.currentDistance);
-		add(position, target);
-		if (this.camera.zoom !== void 0) this.camera.set({ zoom: length(position) });
-		this.camera.set({ position });
-	}
-	updateWindowSize() {
-		const width = this.domElement.clientWidth || this.domElement.innerWidth;
-		const height = this.domElement.clientHeight || this.domElement.innerHeight;
-		if (width !== this.width) this.width = width;
-		if (height !== this.height) this.height = height;
-	}
-	handleDragStart(position) {
-		this.dragging = true;
-		this.dragPos = position;
-	}
-	handlePanZoomStart(touch0, touch1) {
-		this.dragging = false;
-		if (this.zoom && touch1) {
-			this.zooming = true;
-			this.zoomTouchDistance = distance$1(touch1, touch0);
-		}
-		const camera = this.camera;
-		if (this.pan && camera) {
-			this.panning = true;
-			this.updateWindowSize();
-			const clickPosWindow = touch1 ? [(touch0[0] + touch1[0]) * .5, (touch0[1] + touch1[1]) * .5] : touch0;
-			set(this.clickTarget, camera.target);
-			const targetInViewSpace = multMat4(copy(this.clickTarget), camera.viewMatrix);
-			this.panPlane = [targetInViewSpace, [
-				0,
-				0,
-				1
-			]];
-			hitTestPlane(camera.getViewRay(clickPosWindow[0], clickPosWindow[1], this.width, this.height), this.panPlane, this.clickPosPlane);
-		}
-	}
-	handleDragMove(position) {
-		const dx = position[0] - this.dragPos[0];
-		const dy = position[1] - this.dragPos[1];
-		this.lat += dy / this.dragSlowdown;
-		this.lon -= dx / this.dragSlowdown;
-		this.dragPos = position;
-	}
-	handlePanZoomMove(touch0, touch1) {
-		if (this.zoom && touch1) {
-			const distance = distance$1(touch1, touch0);
-			this.handleZoom(this.zoomTouchDistance - distance);
-			this.zoomTouchDistance = distance;
-		}
-		const camera = this.camera;
-		if (this.pan && camera && this.panPlane) {
-			const dragPosWindow = touch1 ? [(touch0[0] + touch1[0]) * .5, (touch0[1] + touch1[1]) * .5] : touch0;
-			hitTestPlane(camera.getViewRay(dragPosWindow[0], dragPosWindow[1], this.width, this.height), this.panPlane, this.dragPosPlane);
-			multMat4(set(this.clickPosWorld, this.clickPosPlane), camera.invViewMatrix);
-			multMat4(set(this.dragPosWorld, this.dragPosPlane), camera.invViewMatrix);
-			const diffWorld = sub(copy(this.dragPosWorld), this.clickPosWorld);
-			camera.set({
-				distance: this.distance,
-				target: sub(copy(this.clickTarget), diffWorld)
-			});
-		}
-	}
-	handleZoom(dy) {
-		this.distance *= 1 + dy / this.zoomSlowdown;
-		this.distance = clamp(this.distance, this.minDistance, this.maxDistance);
-	}
-	handleEnd() {
-		this.dragging = false;
-		this.panning = false;
-		this.zooming = false;
-		this.panPlane = null;
-	}
-	setup() {
-		this.onPointerDown = (event) => {
-			const pan = event.ctrlKey || event.metaKey || event.shiftKey || event.touches && event.touches.length === 2;
-			const touch0 = (0, import_mouse_event_offset.default)(event.touches ? event.touches[0] : event, this.domElement);
-			if (this.drag && !pan) this.handleDragStart(touch0);
-			else if ((this.pan || this.zoom) && pan) {
-				const touch1 = event.touches && (0, import_mouse_event_offset.default)(event.touches[1], this.domElement);
-				this.handlePanZoomStart(touch0, touch1);
-			}
-		};
-		this.onPointerMove = (event) => {
-			const touch0 = (0, import_mouse_event_offset.default)(event.touches ? event.touches[0] : event, this.domElement);
-			if (this.dragging) this.handleDragMove(touch0);
-			else if (this.panning || this.zooming) {
-				if (event.touches && !event.touches[1]) return;
-				const touch1 = event.touches && (0, import_mouse_event_offset.default)(event.touches[1], this.domElement);
-				this.handlePanZoomMove(touch0, touch1);
-			}
-		};
-		this.onPointerUp = () => {
-			this.handleEnd();
-		};
-		this.onTouchStart = (event) => {
-			event.preventDefault();
-			if (event.touches.length <= 2) this.onPointerDown(event);
-		};
-		this.onTouchMove = (event) => {
-			event.cancelable && event.preventDefault();
-			if (event.touches.length <= 2) this.onPointerMove(event);
-		};
-		this.onWheel = (event) => {
-			if (!this.zoom) return;
-			event.preventDefault();
-			this.handleZoom(event.deltaY);
-		};
-		this.element.addEventListener("pointerdown", this.onPointerDown);
-		this.element.addEventListener("wheel", this.onWheel, { passive: false });
-		document.addEventListener("pointermove", this.onPointerMove);
-		document.addEventListener("pointerup", this.onPointerUp);
-		this.domElement.style.touchAction = "none";
-	}
-	/**
-	* Remove all event listeners
-	*/
+	/** Disable and remove all listeners. */
 	dispose() {
-		if (this.rafHandle) cancelAnimationFrame(this.rafHandle);
-		this.element.removeEventListener("pointerdown", this.onPointerDown);
-		this.element.removeEventListener("wheel", this.onWheel);
-		document.removeEventListener("pointermove", this.onPointerMove);
-		document.removeEventListener("pointerup", this.onPointerUp);
+		this.disable();
+		this.removeAllListeners();
+	}
+	/** End the current gesture and forget active pointers. */
+	cancel = () => {
+		for (const pointerId of this.#pointers.keys()) this.#releaseCapture(pointerId);
+		this.#pointers.clear();
+		this.#velocity[0] = this.#velocity[1] = 0;
+		if (this.#active) this.#end();
+		this.#safariGesture = null;
+	};
+	/**
+	* Request pointer lock, with raw unaccelerated deltas where supported.
+	*
+	* @param [unadjustedMovement=true]
+	* @see https://www.w3.org/TR/pointerlock-2/
+	*/
+	async requestPointerLock(unadjustedMovement = true) {
+		try {
+			await this.element.requestPointerLock({ unadjustedMovement });
+		} catch (error) {
+			if (error.name !== "NotSupportedError") throw error;
+			await this.element.requestPointerLock();
+		}
+	}
+	exitPointerLock() {
+		if (this.#locked) this.element.ownerDocument.exitPointerLock();
+	}
+	#invalidateRect = () => {
+		this.#rect = null;
+	};
+	#updateArea(fresh = false) {
+		if (fresh) this.#rect = null;
+		this.#rect ??= this.element.getBoundingClientRect();
+		const { left, top, width, height } = this.#rect;
+		const [x, y, w, h] = this.interactiveArea;
+		this.#area[0] = left + x * width;
+		this.#area[1] = top + y * height;
+		this.#area[2] = w * width;
+		this.#area[3] = h * height;
+	}
+	#isInArea(clientX, clientY) {
+		const [left, top, width, height] = this.#area;
+		return clientX >= left && clientX <= left + width && clientY >= top && clientY <= top + height;
+	}
+	#locate(clientX, clientY, event) {
+		const [left, top, width, height] = this.#area;
+		const x = clientX - left;
+		const y = clientY - top;
+		return {
+			position: [x, y],
+			ndc: [safeDivide(x, width) * 2 - 1, 1 - safeDivide(y, height) * 2],
+			aspect: safeDivide(width, height, 1),
+			modifiers: getModifiers(event),
+			timeStamp: event?.timeStamp ?? this.#lastTime
+		};
+	}
+	#normalize([x, y]) {
+		const height = this.#area[3];
+		return [safeDivide(x, height), safeDivide(y, height)];
+	}
+	#measure() {
+		const points = [...this.#pointers.values()];
+		centroid(this.#centroid, points);
+		this.#spread = spread(points, this.#centroid);
+		this.#angle = points.length >= 2 ? angle(points[0], points[1]) : 0;
+	}
+	#gesture(type, event, delta = [0, 0], scale = 1, rotation = 0) {
+		this.#updateArea();
+		const [left, top, width, height] = this.#area;
+		const [x, y] = this.#locked ? [left + width / 2, top + height / 2] : this.#centroid;
+		return {
+			type,
+			...this.#locate(x, y, event),
+			pointerType: this.#pointerType,
+			pointerCount: this.#locked ? 0 : this.#pointers.size,
+			buttons: this.#buttons,
+			delta,
+			deltaNormalized: this.#normalize(delta),
+			scale,
+			rotation,
+			velocity: [...this.#velocity],
+			velocityNormalized: this.#normalize(this.#velocity),
+			locked: this.#locked,
+			originalEvent: event
+		};
+	}
+	#start(event) {
+		this.#measure();
+		this.#velocity[0] = this.#velocity[1] = 0;
+		this.#lastTime = this.#lastMoveTime = event.timeStamp;
+		this.#active = true;
+		this.emit("start", this.#gesture("start", event));
+	}
+	#end(event) {
+		if (((event?.timeStamp ?? this.#lastTime) - this.#lastMoveTime) / 1e3 > this.restThreshold) this.#velocity[0] = this.#velocity[1] = 0;
+		this.#active = false;
+		this.emit("end", this.#gesture("end", event));
+	}
+	#restart(event) {
+		if (this.#active) this.#end(event);
+		this.#start(event);
+	}
+	#move(event, delta, scale, rotation) {
+		const dt = (event.timeStamp - this.#lastTime) / 1e3;
+		if (dt > 0) for (let i = 0; i < 2; i++) this.#velocity[i] = damp(this.#velocity[i], delta[i] / dt, this.velocitySmoothing, dt);
+		this.#lastTime = event.timeStamp;
+		if (delta[0] || delta[1] || scale !== 1 || rotation) this.#lastMoveTime = event.timeStamp;
+		this.emit("move", this.#gesture("move", event, delta, scale, rotation));
+	}
+	#releaseCapture(pointerId) {
+		try {
+			this.element.releasePointerCapture?.(pointerId);
+		} catch {}
+	}
+	#onPointerDown = (event) => {
+		if (this.#locked) {
+			this.#onLockedButtons(event);
+			return;
+		}
+		if (!this.filter(event)) return;
+		const pointerType = event.pointerType;
+		if (this.#pointers.size === 0) {
+			this.#updateArea(true);
+			if (!this.#isInArea(event.clientX, event.clientY)) return;
+			this.#pointerType = pointerType;
+		} else if (pointerType !== this.#pointerType) return;
+		try {
+			this.element.setPointerCapture?.(event.pointerId);
+		} catch {}
+		this.#pointers.delete(event.pointerId);
+		this.#pointers.set(event.pointerId, [event.clientX, event.clientY]);
+		this.#buttons = pointerType === "touch" ? 0 : event.buttons;
+		this.#restart(event);
+	};
+	#onPointerMove = (event) => {
+		if (this.#locked) {
+			if (!this.#active || event.buttons !== this.#buttons) this.#onLockedButtons(event);
+			this.#move(event, [event.movementX, event.movementY], 1, 0);
+			return;
+		}
+		const pointer = this.#pointers.get(event.pointerId);
+		if (!pointer) return;
+		if (event.pointerType !== "touch" && event.buttons !== this.#buttons) {
+			if (event.buttons === 0) {
+				this.#onPointerUp(event);
+				return;
+			}
+			pointer[0] = event.clientX;
+			pointer[1] = event.clientY;
+			this.#buttons = event.buttons;
+			this.#restart(event);
+			return;
+		}
+		const previousCentroid = [...this.#centroid];
+		const previousSpread = this.#spread;
+		const previousAngle = this.#angle;
+		pointer[0] = event.clientX;
+		pointer[1] = event.clientY;
+		this.#measure();
+		this.#move(event, [this.#centroid[0] - previousCentroid[0], this.#centroid[1] - previousCentroid[1]], previousSpread > 0 && this.#spread > 0 ? this.#spread / previousSpread : 1, this.#pointers.size >= 2 ? normalizeAngle(this.#angle - previousAngle) : 0);
+	};
+	#onPointerUp = (event) => {
+		if (this.#locked) {
+			if (event.type === "pointerup") this.#onLockedButtons(event);
+			return;
+		}
+		if (!this.#pointers.delete(event.pointerId)) return;
+		this.#releaseCapture(event.pointerId);
+		if (this.#pointers.size) this.#restart(event);
+		else {
+			this.#buttons = 0;
+			this.#end(event);
+		}
+	};
+	#onLostPointerCapture = (event) => {
+		if (event.target === this.element) this.#onPointerUp(event);
+	};
+	#onLockedButtons(event) {
+		this.#buttons = event.buttons;
+		this.#restart(event);
+	}
+	#onPointerLockChange = (event) => {
+		const locked = this.element.ownerDocument.pointerLockElement === this.element;
+		if (locked === this.#locked) return;
+		this.cancel();
+		this.#locked = locked;
+		if (!locked) return;
+		this.#updateArea(true);
+		this.#pointerType = "mouse";
+		this.#buttons = 0;
+		this.#start(event);
+	};
+	#onVisibilityChange = () => {
+		if (this.element.ownerDocument.visibilityState === "hidden") this.cancel();
+	};
+	#onContextMenu = (event) => {
+		if (this.preventContextMenu && this.filter(event)) event.preventDefault();
+	};
+	#onWheel = (event) => {
+		if (!this.filter(event)) return;
+		this.#updateArea(this.#wheelStream.isNew(event));
+		if (!this.#isInArea(event.clientX, event.clientY)) return;
+		event.preventDefault();
+		const located = this.#locate(event.clientX, event.clientY, event);
+		const delta = normalizeDelta([0, 0], event, this.lineHeight, this.#area[3]);
+		const device = this.#wheelStream.add(event);
+		if (event.ctrlKey) {
+			if (this.#safariGesture) return;
+			this.emit("pinch", {
+				type: "pinch",
+				...located,
+				scale: pinchScale(delta[1]),
+				rotation: 0,
+				originalEvent: event
+			});
+			return;
+		}
+		this.emit("wheel", {
+			type: "wheel",
+			...located,
+			delta,
+			deltaNormalized: this.#normalize(delta),
+			device,
+			originalEvent: event
+		});
+	};
+	#onGestureStart = (event) => {
+		if (this.#pointers.size || !this.filter(event)) return;
+		const { clientX, clientY } = event;
+		this.#updateArea(true);
+		if (!this.#isInArea(clientX, clientY)) return;
+		event.preventDefault();
+		this.#safariGesture = {
+			scale: 1,
+			rotation: 0
+		};
+	};
+	#onGestureChange = (event) => {
+		const previous = this.#safariGesture;
+		if (!previous) return;
+		event.preventDefault();
+		const gesture = event;
+		this.#updateArea();
+		this.emit("pinch", {
+			type: "pinch",
+			...this.#locate(gesture.clientX, gesture.clientY, gesture),
+			scale: gesture.scale / previous.scale,
+			rotation: -(gesture.rotation - previous.rotation) * Math.PI / 180,
+			originalEvent: gesture
+		});
+		previous.scale = gesture.scale;
+		previous.rotation = gesture.rotation;
+	};
+	#onGestureEnd = (event) => {
+		if (!this.#safariGesture) return;
+		event.preventDefault();
+		this.#safariGesture = null;
+	};
+};
+
+const MODIFIERS = /* @__PURE__ */ new Map([
+	["ShiftLeft", "shift"],
+	["ShiftRight", "shift"],
+	["ControlLeft", "ctrl"],
+	["ControlRight", "ctrl"],
+	["AltLeft", "alt"],
+	["AltRight", "alt"],
+	["MetaLeft", "meta"],
+	["MetaRight", "meta"]
+]);
+const CONTROLS = "input, textarea, select, button, a[href], summary, [tabindex]";
+/**
+* Tracks pressed keys by physical code, for continuous controls like first
+* person or fly.
+*/
+var KeyboardManager = class extends Emitter {
+	target;
+	/** Codes whose default action is prevented, unless Ctrl, Alt or Meta is held. */
+	preventDefault;
+	filter = (event) => {
+		const origin = event.composedPath()[0];
+		return origin === this.target || !(origin.isContentEditable || origin.matches?.(CONTROLS));
+	};
+	#abortController = null;
+	#pressed = /* @__PURE__ */ new Map();
+	/** @param target Usually `window`, or a focusable element. */
+	constructor(target, options = {}) {
+		super();
+		this.target = target;
+		this.preventDefault = new Set(options.preventDefault);
+		this.filter = options.filter ?? this.filter;
+	}
+	/** Listening to input. */
+	get enabled() {
+		return this.#abortController !== null;
+	}
+	/** Pressed codes and their key. */
+	get pressed() {
+		return this.#pressed;
+	}
+	/** Any of the codes is pressed. */
+	isPressed(codes) {
+		return this.#any(codes);
+	}
+	/**
+	* -1, 0 or 1 from two sets of keys, e.g. `axis(["KeyS", "ArrowDown"],
+	* ["KeyW", "ArrowUp"])`.
+	*/
+	axis(negative, positive) {
+		return (this.#any(positive) ? 1 : 0) - (this.#any(negative) ? 1 : 0);
+	}
+	#any(codes) {
+		if (typeof codes === "string") return this.#pressed.has(codes);
+		for (const code of codes) if (this.#pressed.has(code)) return true;
+		return false;
+	}
+	/** Start listening. */
+	enable() {
+		if (this.#abortController) return this;
+		this.#abortController = new AbortController();
+		const options = { signal: this.#abortController.signal };
+		const target = this.target;
+		target.addEventListener("keydown", this.#onKeyDown, options);
+		target.addEventListener("keyup", this.#onKeyUp, options);
+		(target.window ?? target.defaultView ?? target.ownerDocument?.defaultView)?.addEventListener("blur", this.releaseAll, options);
+		if (target.ownerDocument) target.addEventListener("focusout", this.#onFocusOut, options);
+		return this;
+	}
+	/** Stop listening and release pressed keys. */
+	disable() {
+		if (!this.#abortController) return this;
+		this.releaseAll();
+		this.#abortController.abort();
+		this.#abortController = null;
+		return this;
+	}
+	/** Disable and remove all listeners. */
+	dispose() {
+		this.disable();
+		this.removeAllListeners();
+	}
+	/**
+	* Release every pressed key, emitting `up` for each. Prevents stuck keys when
+	* focus is lost.
+	*/
+	releaseAll = () => {
+		this.#release(() => true);
+	};
+	#release(predicate) {
+		for (const [code, key] of this.#pressed) {
+			if (!predicate(code)) continue;
+			this.#pressed.delete(code);
+			this.emit("up", this.#detail("up", code, key, false));
+		}
+	}
+	#releaseStaleModifiers(event) {
+		const held = getModifiers(event);
+		this.#release((code) => {
+			const flag = MODIFIERS.get(code);
+			return flag !== void 0 && !held[flag];
+		});
+	}
+	#detail(type, code, key, repeat, event) {
+		return {
+			type,
+			code,
+			key,
+			repeat,
+			modifiers: getModifiers(event),
+			originalEvent: event
+		};
+	}
+	#prevent(event) {
+		if (this.preventDefault.has(event.code) && !(event.ctrlKey || event.altKey || event.metaKey)) event.preventDefault();
+	}
+	#onKeyDown = (event) => {
+		this.#releaseStaleModifiers(event);
+		const { code, key } = event;
+		if (code === "CapsLock" || !this.filter(event)) return;
+		if ((event.ctrlKey || event.metaKey) && !MODIFIERS.has(code)) return;
+		this.#prevent(event);
+		this.#pressed.set(code, key);
+		this.emit("down", this.#detail("down", code, key, event.repeat, event));
+	};
+	#onKeyUp = (event) => {
+		const { code, key } = event;
+		if (this.#pressed.delete(code)) {
+			this.#prevent(event);
+			this.emit("up", this.#detail("up", code, key, event.repeat, event));
+		}
+		this.#releaseStaleModifiers(event);
+		if (MODIFIERS.get(code) === "meta") this.#release((pressed) => !MODIFIERS.has(pressed));
+	};
+	#onFocusOut = (event) => {
+		if (!this.target.contains(event.relatedTarget)) this.releaseAll();
+	};
+};
+
+/** `PointerEvent.buttons` flags. */
+const MouseButton = {
+	Primary: 1,
+	Secondary: 2,
+	Auxiliary: 4,
+	Back: 8,
+	Forward: 16,
+	/** Pen eraser. */
+	Eraser: 32
+};
+
+const BUTTONS = Object.entries(MouseButton).map(([name, flag]) => [name.toLowerCase(), flag]);
+const modifierSuffix = (modifiers) => MODIFIER_NAMES.filter((name) => modifiers[name]).map((name) => `+${name}`).join("");
+/** Binding keys of a gesture, most specific first. */
+function gestureKeys(gesture) {
+	const bases = [];
+	if (gesture.type === "wheel") bases.push(`wheel:${gesture.device}`, "wheel");
+	else if (gesture.type === "pinch") bases.push("pinch");
+	else if (gesture.locked) bases.push("locked");
+	else if (gesture.pointerType === "touch") bases.push(`touch:${gesture.pointerCount}`);
+	else {
+		const buttons = BUTTONS.filter(([, flag]) => gesture.buttons & flag).map(([name]) => name).join("+");
+		if (gesture.pointerType === "pen") bases.push(`pen:${buttons}`);
+		bases.push(`mouse:${buttons}`);
+	}
+	const suffix = modifierSuffix(gesture.modifiers);
+	return suffix ? [...bases.map((base) => base + suffix), ...bases] : bases;
+}
+/**
+* Actions bound to a gesture.
+*
+* @returns An empty array when unbound or disabled.
+*/
+function resolve$2(bindings, gesture) {
+	for (const key of gestureKeys(gesture)) {
+		if (!Object.hasOwn(bindings, key)) continue;
+		const actions = bindings[key];
+		if (actions === null) return [];
+		return typeof actions === "string" ? [actions] : actions;
+	}
+	return [];
+}
+
+const CONTROL_START = Object.freeze({ type: "controlstart" });
+const CONTROL = Object.freeze({ type: "control" });
+const CONTROL_END = Object.freeze({ type: "controlend" });
+const TRANSITION_START = Object.freeze({ type: "transitionstart" });
+
+const FLING_REST = 5e-5;
+/**
+* Android `MINIMUM_FLING_VELOCITY`, in dips per second.
+*
+* @see https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/core/java/android/view/ViewConfiguration.java
+*/
+const MIN_FLING_SPEED = 50;
+/**
+* Base controller: maps input gestures to actions and produces a pose.
+*
+* Subclasses implement `applyAction` and `step`. Input is optional: every
+* action is also a method.
+*/
+var Controls = class extends PoseSource {
+	bindings;
+	lens;
+	/**
+	* Half-life of the coasting velocity after a drag is released. 0 disables
+	* fling.
+	*/
+	inertia = 0;
+	/** Release speed in CSS pixels per second below which a drag doesn't fling. */
+	minFlingSpeed = MIN_FLING_SPEED;
+	#enabled = true;
+	#saved;
+	#fling = null;
+	#flingGesture = null;
+	#gestureActions = null;
+	#input = null;
+	#keyboard = null;
+	#abortController = null;
+	constructor(bindings) {
+		super();
+		this.bindings = { ...bindings };
+	}
+	/** Ignore input when false. Programmatic methods still apply. */
+	get enabled() {
+		return this.#enabled;
+	}
+	set enabled(value) {
+		this.#enabled = value;
+		if (!value) this.#endGesture();
+	}
+	/** A user gesture, or the fling following it, is in progress. */
+	get userControlling() {
+		return this.#gestureActions !== null || this.#fling !== null;
+	}
+	get input() {
+		return this.#input;
+	}
+	get keyboard() {
+		return this.#keyboard;
+	}
+	/** Listen to input managers. The managers stay owned by the caller. */
+	attach(input, keyboard = null) {
+		this.detach();
+		this.#abortController = new AbortController();
+		const options = { signal: this.#abortController.signal };
+		if (input) {
+			this.#input = input;
+			input.on("start", this.#onStart, options);
+			input.on("move", this.#onGesture, options);
+			input.on("end", this.#onEnd, options);
+			input.on("wheel", this.#onGesture, options);
+			input.on("pinch", this.#onGesture, options);
+		}
+		this.#keyboard = keyboard;
+		return this;
+	}
+	/** Stop listening to input. */
+	detach() {
+		this.#endGesture();
+		this.#abortController?.abort();
+		this.#abortController = null;
+		this.#input = this.#keyboard = null;
+		return this;
+	}
+	/** Remember the end state for `reset`. */
+	saveState() {
+		this.#saved = this.getState();
+		return this;
+	}
+	/** Go back to the state remembered by `saveState`, by default the initial one. */
+	reset(transition = true) {
+		return this.#saved === void 0 ? this : this.setState(this.#saved, transition);
+	}
+	/** Coast with the released drag velocity, then advance and update the pose. */
+	update(dt) {
+		this.#stepFling(dt);
+		return super.update(dt);
+	}
+	/** Detach and remove all listeners. */
+	dispose() {
+		this.detach();
+		this.removeAllListeners();
+	}
+	/** Animate towards a programmatic change, or jump to it. */
+	commit(transition) {
+		if (transition) this.emit("transitionstart", TRANSITION_START);
+		else this.stop();
+		this.invalidate();
+		return this;
+	}
+	#onStart = (gesture) => {
+		this.#endGesture();
+		if (!this.#enabled) return;
+		const actions = resolve$2(this.bindings, gesture);
+		if (!actions.length) return;
+		this.#gestureActions = actions;
+		for (const action of actions) this.startAction?.(action, gesture);
+		this.emit("controlstart", CONTROL_START);
+	};
+	#onGesture = (gesture) => {
+		if (!this.#enabled) return;
+		const actions = gesture.type === "move" ? this.#gestureActions : resolve$2(this.bindings, gesture);
+		if (!actions?.length) return;
+		for (const action of actions) this.applyAction(action, gesture);
+		this.emit("control", CONTROL);
+	};
+	#onEnd = (gesture) => {
+		const actions = this.#gestureActions;
+		if (!actions) return;
+		this.#gestureActions = null;
+		for (const action of actions) this.endAction?.(action);
+		if (gesture.type === "end" && gesture.pointerCount === 0 && !gesture.locked && this.inertia > 0 && length$1(gesture.velocity) > this.minFlingSpeed) {
+			this.#fling = {
+				actions,
+				velocity: [...gesture.velocity],
+				velocityNormalized: [...gesture.velocityNormalized]
+			};
+			this.#flingGesture = {
+				...gesture,
+				type: "move",
+				delta: [0, 0],
+				deltaNormalized: [0, 0],
+				scale: 1,
+				rotation: 0
+			};
+			return;
+		}
+		this.emit("controlend", CONTROL_END);
+	};
+	#endGesture = () => {
+		if (!this.#gestureActions && !this.#fling) return;
+		for (const action of this.#gestureActions ?? []) this.endAction?.(action);
+		this.#gestureActions = this.#fling = null;
+		this.emit("controlend", CONTROL_END);
+	};
+	#stepFling(dt) {
+		const fling = this.#fling;
+		if (!fling || dt <= 0) return;
+		if (this.inertia <= 0) {
+			this.#endGesture();
+			return;
+		}
+		const rate = Math.LN2 / this.inertia;
+		const decay = halfLifeDecay(this.inertia, dt);
+		const travel = rate > 0 ? (1 - decay) / rate : dt;
+		const { velocity, velocityNormalized } = fling;
+		const ending = length$1(velocityNormalized) * decay / rate < FLING_REST;
+		this.#coast(fling, ending ? 1 / rate : travel);
+		if (ending) {
+			this.#endGesture();
+			return;
+		}
+		for (const v of [velocity, velocityNormalized]) {
+			v[0] *= decay;
+			v[1] *= decay;
+		}
+	}
+	#coast(fling, travel) {
+		const gesture = this.#flingGesture;
+		for (let i = 0; i < 2; i++) {
+			gesture.delta[i] = fling.velocity[i] * travel;
+			gesture.deltaNormalized[i] = fling.velocityNormalized[i] * travel;
+		}
+		for (const action of fling.actions) this.applyAction(action, gesture);
+		this.emit("control", CONTROL);
 	}
 };
 
 /**
-* Factory function for orbiter controls
-* @param {import("./types.js").OrbiterControlsOptions} opts
-* @returns {OrbiterControls}
+* Dolly log-scale per CSS pixel, for wheels and drags alike: d3-zoom doubles
+* the scale every 500 px of `deltaY`.
+*
+* @see https://github.com/d3/d3-zoom/blob/main/src/zoom.js
 */
-const orbiter = (opts) => new OrbiterControls(opts);
+const PIXEL_DOLLY = .002 * Math.LN2;
+/** Half-life of a decay scaling by `rate`, `hz` times per second. */
+const decayHalfLife = (rate, hz) => Math.LN2 / (-hz * Math.log(rate));
+/**
+* IOS scroll views, for gestures moving content 1:1 with the pointer.
+* `UIScrollView.DecelerationRate` scales the velocity every millisecond.
+*/
+const SCROLL_HALF_LIFE = decayHalfLife(.998, 1e3);
+/**
+* IOS web views, for gestures amplifying the pointer motion: an arc turns a
+* viewport height into a full turn, about 7 times more on-screen motion.
+*/
+const FAST_SCROLL_HALF_LIFE = decayHalfLife(.99, 1e3);
+/**
+* Lag behind the pointer while a gesture is active.
+*
+* @see MacKenzie, I. S. & Ware, C. (1993). Lag as a determinant of human performance in interactive systems. https://doi.org/10.1145/169059.169431
+*/
+const POINTER_LAG = .05;
+/**
+* Quake `cl_yawspeed` default of 140°/s: keyboard turn rate.
+*
+* @see https://github.com/id-Software/Quake/blob/master/WinQuake/cl_input.c
+*/
+const KEY_TURN_SPEED = 140 * Math.PI / 180;
+/**
+* Average preferred walking speed in m/s.
+*
+* @see https://en.wikipedia.org/wiki/Preferred_walking_speed
+*/
+const WALK_SPEED = 1.4;
+/**
+* Lower end of preferred walking speeds in m/s.
+*
+* @see https://en.wikipedia.org/wiki/Preferred_walking_speed
+*/
+const SLOW_WALK_SPEED = 1.1;
+const ZERO_2 = [0, 0];
+/** Log of the distance ratio a gesture asks for: positive moves away. */
+function logScale(gesture) {
+	if (gesture.type === "pinch") return -Math.log(gesture.scale);
+	if (gesture.type === "wheel") return gesture.delta[1] * PIXEL_DOLLY;
+	return gesture.pointerCount >= 2 ? -Math.log(gesture.scale) : gesture.delta[1] * PIXEL_DOLLY;
+}
+/** Direction factor of deltas that move the view rather than grab the content. */
+const VIEW_SIGN = -1;
+/**
+* Direction factor of positional deltas: dragging grabs the content, scrolling
+* and pointer lock move the view.
+*/
+function grabSign(gesture) {
+	return gesture.type === "wheel" || gesture.type !== "pinch" && gesture.locked ? -1 : 1;
+}
+/** Normalized delta of a gesture, zero for pinches. Read only. */
+function deltaOf(gesture) {
+	return gesture.type === "pinch" ? ZERO_2 : gesture.deltaNormalized;
+}
+/**
+* Rotation a gesture asks for, counter-clockwise on screen: the twist of two
+* fingers or a trackpad, else a half turn per viewport height of horizontal
+* motion, grabbing the content unless `sign` moves the view. Fingers panning
+* together don't twist.
+*/
+function twistOf(gesture, sign = grabSign(gesture)) {
+	return gesture.type === "pinch" || gesture.type !== "wheel" && gesture.pointerCount >= 2 ? gesture.rotation : -deltaOf(gesture)[0] * sign * Math.PI;
+}
+const TEMP_RIGHT$1 = create$2();
+const TEMP_UP$2 = create$2();
+/**
+* Point under the cursor on the plane through the target facing the camera.
+*
+* @param out Point on the plane.
+* @param target Point the plane goes through.
+* @param orientation Camera orientation.
+* @param offset Focal offset in camera space.
+* @param halfHeight Half height of the view at the target.
+* @param aspect Viewport aspect ratio.
+* @param ndc Cursor position in NDC.
+*/
+function cursorPoint(out, target, orientation, offset, halfHeight, aspect, ndc) {
+	multQuat(set$1(TEMP_RIGHT$1, X_AXIS), orientation);
+	multQuat(set$1(TEMP_UP$2, Y_AXIS), orientation);
+	set$1(out, target);
+	addScaled(out, TEMP_RIGHT$1, offset[0] + ndc[0] * halfHeight * aspect);
+	return addScaled(out, TEMP_UP$2, offset[1] + ndc[1] * halfHeight);
+}
+const DEFAULT_MOVEMENT_KEYS = {
+	forward: ["KeyW", "ArrowUp"],
+	backward: ["KeyS", "ArrowDown"],
+	left: ["KeyA", "ArrowLeft"],
+	right: ["KeyD", "ArrowRight"],
+	up: ["KeyE", "Space"],
+	down: ["KeyQ", "KeyC"],
+	sprint: ["ShiftLeft", "ShiftRight"],
+	slow: ["AltLeft", "AltRight"]
+};
+/** Local movement direction from pressed keys: x right, y up, z forward. */
+function movementAxes(out, keyboard, keys) {
+	if (!keyboard) return set$1(out, ZERO$1);
+	out[0] = keyboard.axis(keys.left, keys.right);
+	out[1] = keyboard.axis(keys.down, keys.up);
+	out[2] = keyboard.axis(keys.backward, keys.forward);
+	return out;
+}
+
+/**
+* A 2× teleconverter, one of the two most common, doubles the focal length.
+*
+* @see https://en.wikipedia.org/wiki/Teleconverter
+*/
+const AIM_ZOOM = 2;
+const DRAG_MOVE = 2;
+const TEMP_AXES = create$2();
+const TEMP_RIGHT = create$2();
+const TEMP_UP$1 = create$2();
+const TEMP_FORWARD$1 = create$2();
+const TEMP_MOVE = create$2();
+const TEMP_QUAT$5 = create$3();
+const TEMP_STEP$1 = createTransition();
+/**
+* Base of steering controllers, which continuously direct the camera's own
+* motion: position, keyboard movement and zoom. Subclasses own the orientation
+* and call `set` after `super`, once their fields exist.
+*
+* @see Bowman, D. A., Kruijff, E., LaViola, J. J. & Poupyrev, I. (2004). 3D User Interfaces: Theory and Practice, ch. 6 Travel. https://people.cs.vt.edu/~bowman/3dui.org/Chapter_6.html
+*/
+var SteeringControls = class extends Controls {
+	speed = WALK_SPEED;
+	sprintMultiplier = 5;
+	slowMultiplier = SLOW_WALK_SPEED / WALK_SPEED;
+	moveSmoothTime = SPRING_SMOOTH_TIME;
+	lookSpeed = 1;
+	zoomSpeed = 1;
+	zoomSmoothTime = SPRING_SMOOTH_TIME;
+	zoomBounds = [.1, 20];
+	aimZoom = AIM_ZOOM;
+	restThreshold = 1e-4;
+	constrain = null;
+	upVector = [
+		0,
+		1,
+		0
+	];
+	upSpace = create$3();
+	upSpaceInverse = create$3();
+	position = [
+		0,
+		0,
+		0
+	];
+	positionEnd = [
+		0,
+		0,
+		0
+	];
+	zoomValue = 1;
+	zoomEnd = 1;
+	#defaultKeys;
+	#keys;
+	#positionVelocity = [
+		0,
+		0,
+		0
+	];
+	#goalVelocity = [
+		0,
+		0,
+		0
+	];
+	#zoomSpring = { velocity: 0 };
+	#keyboardMoving = false;
+	#zoomBeforeAim = 1;
+	constructor(bindings, defaultKeys = DEFAULT_MOVEMENT_KEYS) {
+		super(bindings);
+		this.#defaultKeys = defaultKeys;
+		this.#keys = structuredClone(defaultKeys);
+	}
+	get keys() {
+		return this.#keys;
+	}
+	set keys(keys) {
+		this.#keys = {
+			...structuredClone(this.#defaultKeys),
+			...keys
+		};
+	}
+	/** Fixed up axis of the world. */
+	get up() {
+		return [...this.upVector];
+	}
+	set up(value) {
+		normalize$1(set$1(this.upVector, value));
+		quatFromUnitVectors(this.upSpace, this.upVector, Y_UP$1);
+		conjugate(set(this.upSpaceInverse, this.upSpace));
+		this.invalidate();
+	}
+	getPosition(out = create$2(), end = false) {
+		return set$1(out, end ? this.positionEnd : this.position);
+	}
+	/** Teleport, or travel with a transition. */
+	setPosition(position, transition = true) {
+		this.setEnd(position, this.zoomEnd);
+		return this.commit(transition);
+	}
+	/**
+	* Place the camera at a position, looking along an orientation, as closely as
+	* the controller represents it. The zoom is kept.
+	*/
+	setPose(position, orientation, transition = true) {
+		this.setEnd(position, this.zoomEnd);
+		this.setOrientationEnd(orientation);
+		return this.commit(transition);
+	}
+	/**
+	* Move in the camera frame: x right, y up, z forward. Walking controllers
+	* keep z on the ground.
+	*/
+	move(x, y, z, transition = true) {
+		this.#move(x, y, z);
+		return this.commit(transition);
+	}
+	getZoom(end = false) {
+		return end ? this.zoomEnd : this.zoomValue;
+	}
+	/** Without a transition, only the zoom jumps: other motion carries on. */
+	zoomTo(zoom, transition = true) {
+		this.zoomEnd = clamp(zoom, this.zoomBounds[0], this.zoomBounds[1]);
+		if (transition) return this.commit(transition);
+		this.zoomValue = this.zoomEnd;
+		this.#zoomSpring.velocity = 0;
+		this.invalidate();
+		return this;
+	}
+	/** Jump to the end of the current motion. */
+	stop() {
+		set$1(this.position, this.positionEnd);
+		set$1(this.#positionVelocity, ZERO$1);
+		this.zoomValue = this.zoomEnd;
+		this.#zoomSpring.velocity = 0;
+		this.stopRotation();
+		this.invalidate();
+		return this;
+	}
+	applyAction(action, gesture) {
+		const delta = deltaOf(gesture);
+		const dx = delta[0];
+		const dy = delta[1];
+		const sign = grabSign(gesture);
+		const amount = this.speed * DRAG_MOVE * sign;
+		switch (action) {
+			case "truck-dolly":
+				this.#move(-dx * amount, 0, dy * amount);
+				break;
+			case "truck-pedestal":
+				this.#move(-dx * amount, dy * amount, 0);
+				break;
+			case "pedestal":
+				addScaled(this.positionEnd, this.upVector, dy * amount);
+				this.constrain?.(this.positionEnd);
+				break;
+			case "dolly":
+				this.#move(0, 0, -logScale(gesture) * this.speed * DRAG_MOVE);
+				break;
+			case "zoom": this.zoomEnd = clamp(this.zoomEnd * Math.exp(-logScale(gesture) * this.zoomSpeed), this.zoomBounds[0], this.zoomBounds[1]);
+		}
+		this.invalidate();
+	}
+	startAction(action) {
+		if (action !== "aim") return;
+		this.#zoomBeforeAim = this.zoomEnd;
+		this.zoomTo(this.zoomEnd * this.aimZoom);
+	}
+	endAction(action) {
+		if (action === "aim") this.zoomTo(this.#zoomBeforeAim);
+	}
+	step(dt) {
+		const keyboardMoving = this.#keyboardVelocity(this.#goalVelocity);
+		const rotating = this.stepRotation(dt);
+		this.zoomValue = smoothDamp(this.zoomValue, this.zoomEnd, this.#zoomSpring, this.zoomSmoothTime, dt);
+		advanceVec3(this.position, this.positionEnd, this.#positionVelocity, transition(TEMP_STEP$1, fromSmoothTime(this.moveSmoothTime), dt), this.#goalVelocity);
+		if (keyboardMoving) {
+			addScaled(this.positionEnd, this.#goalVelocity, dt);
+			this.constrain?.(this.positionEnd);
+		}
+		if (!(!keyboardMoving && !rotating && distance$1(this.position, this.positionEnd) < this.restAngle * nearDistance(this.lens) && Math.abs(this.zoomValue - this.zoomEnd) < this.restThreshold * this.zoomEnd)) return true;
+		if (!equals(this.position, this.positionEnd) || this.zoomValue !== this.zoomEnd) this.stop();
+		return false;
+	}
+	writePose(out) {
+		this.orientation(out.orientation);
+		set$1(out.position, this.position);
+		this.applyPoseOffset?.(out.position);
+		multQuat(set$1(out.target, NEG_Z_AXIS), out.orientation);
+		add(out.target, out.position);
+		multQuat(set$1(out.up, Y_AXIS), out.orientation);
+		out.zoom = this.zoomValue;
+	}
+	/** Right, up and forward unit vectors for movement. */
+	moveBasis(right, up, forward) {
+		const orientation = this.orientation(TEMP_QUAT$5);
+		multQuat(set$1(right, X_AXIS), orientation);
+		multQuat(set$1(up, Y_AXIS), orientation);
+		multQuat(set$1(forward, NEG_Z_AXIS), orientation);
+	}
+	/** Set the end position and zoom within the constraints. */
+	setEnd(position, zoom) {
+		set$1(this.positionEnd, position);
+		this.constrain?.(this.positionEnd);
+		this.zoomEnd = clamp(zoom, this.zoomBounds[0], this.zoomBounds[1]);
+	}
+	get restAngle() {
+		return this.restThreshold / this.zoomEnd;
+	}
+	lookAngle() {
+		return -1 * effectiveFov(this.lens, 1, this.zoomValue) * this.lookSpeed;
+	}
+	#move(x, y, z) {
+		this.moveBasis(TEMP_RIGHT, TEMP_UP$1, TEMP_FORWARD$1);
+		scale(set$1(TEMP_MOVE, TEMP_RIGHT), x);
+		addScaled(TEMP_MOVE, TEMP_UP$1, y);
+		addScaled(TEMP_MOVE, TEMP_FORWARD$1, z);
+		add(this.positionEnd, TEMP_MOVE);
+		this.constrain?.(this.positionEnd);
+	}
+	#keyboardVelocity(out) {
+		const axes = movementAxes(TEMP_AXES, this.enabled ? this.keyboard : null, this.#keys);
+		const moving = axes[0] !== 0 || axes[1] !== 0 || axes[2] !== 0;
+		if (moving !== this.#keyboardMoving) {
+			this.#keyboardMoving = moving;
+			if (moving) this.emit("controlstart", CONTROL_START);
+			else this.emit("controlend", CONTROL_END);
+		}
+		if (!moving) {
+			set$1(out, ZERO$1);
+			return false;
+		}
+		const length$2 = length(axes);
+		const sprint = this.keyboard?.isPressed(this.#keys.sprint) ? this.sprintMultiplier : 1;
+		const slow = this.keyboard?.isPressed(this.#keys.slow) ? this.slowMultiplier : 1;
+		const speed = this.speed * sprint * slow / Math.max(length$2, EPSILON);
+		this.moveBasis(TEMP_RIGHT, TEMP_UP$1, TEMP_FORWARD$1);
+		scale(set$1(out, TEMP_RIGHT), axes[0] * speed);
+		addScaled(out, TEMP_UP$1, axes[1] * speed);
+		addScaled(out, TEMP_FORWARD$1, axes[2] * speed);
+		this.emit("control", CONTROL);
+		return true;
+	}
+};
+
+/** @module eerp */
+/**
+* Logarithmic/exponential interpolation
+*
+* @alias module:eerp
+* @param {number} a Start
+* @param {number} b End
+* @param {number} t Interpolant
+* @returns {number}
+*/
+const eerp = (a, b, t) => a * (b / a) ** t;
+
+const TEMP_QUAT$4 = create$3();
+const TEMP_QUAT_2$3 = create$3();
+const TEMP_VEC3$2 = create$2();
+const TEMP_VEC3_2$1 = create$2();
+const TEMP_VEC3_3 = create$2();
+const TEMP_CORNERS = Array.from({ length: 8 }, () => create$2());
+const TEMP_VIEW_BOX = create$1();
+const TEMP_RAY = [create$2(), create$2()];
+const clampBounds$1 = (value, bounds) => clamp(value, bounds[0], bounds[1]);
+/**
+* Base of target controllers, which orbit or spin the camera around a target:
+* target, distance, zoom, focal offset, boundary and collisions. Subclasses own
+* the orientation and call `set` after `super`, once their fields exist.
+*/
+var TargetControls = class extends Controls {
+	inertia = FAST_SCROLL_HALF_LIFE;
+	/** Transitions look settled after about twice this. */
+	smoothTime = SPRING_SMOOTH_TIME;
+	/** Lag behind the pointer while a gesture is active. */
+	draggingSmoothTime = POINTER_LAG;
+	/** Speed limit of distance, target and offset changes. */
+	maxSpeed = Infinity;
+	restThreshold = 1e-4;
+	dollySpeed = 1;
+	zoomSpeed = 1;
+	truckSpeed = 1;
+	panTiltSpeed = 1;
+	/**
+	* Dolly and zoom towards the point under the cursor.
+	*
+	* @see Mackinlay, J. D., Card, S. K. & Robertson, G. G. (1990). Rapid controlled movement through a virtual 3D workspace. https://doi.org/10.1145/97880.97898
+	* @see Fitzmaurice, G., Matejka, J., Mordatch, I., Khan, A. & Kurtenbach, G. (2008). Safe 3D navigation. https://doi.org/10.1145/1342250.1342252
+	*/
+	dollyToCursor = false;
+	/** Keep moving forward past the minimum distance, pushing the target. */
+	infinityDolly = false;
+	distanceBounds = [EPSILON, Infinity];
+	zoomBounds = [.01, Infinity];
+	/** Bounds the target stays in, as [min, max]. */
+	boundary = null;
+	/**
+	* Fraction in [0, 1] of the motion along the boundary lost once in contact: 0
+	* slides freely, 1 sticks.
+	*
+	* @see Fauerby, K. (2003). Improved collision detection and response. http://www.peroxide.dk/papers/collision/collision.pdf
+	* @see Müller, M., Heidelberger, B., Hennix, M. & Ratcliff, J. (2007). Position based dynamics, §3.4. https://doi.org/10.1016/j.jvcir.2007.01.005
+	*/
+	boundaryFriction = 0;
+	/** Keep the camera in front of geometry. */
+	collide = null;
+	target = [
+		0,
+		0,
+		0
+	];
+	targetEnd = [
+		0,
+		0,
+		0
+	];
+	offset = [
+		0,
+		0,
+		0
+	];
+	offsetEnd = [
+		0,
+		0,
+		0
+	];
+	distance = 1;
+	distanceEnd = 1;
+	zoomValue = 1;
+	zoomEnd = 1;
+	#targetVelocity = [
+		0,
+		0,
+		0
+	];
+	#offsetVelocity = [
+		0,
+		0,
+		0
+	];
+	#distanceSpring = { velocity: 0 };
+	#zoomSpring = { velocity: 0 };
+	getTarget(out = create$2(), end = false) {
+		return set$1(out, end ? this.targetEnd : this.target);
+	}
+	/** Camera position including the focal offset. */
+	getPosition(out = create$2(), end = false) {
+		const orientation = this.orientation(TEMP_QUAT$4, end);
+		return end ? this.#position(out, this.targetEnd, orientation, this.offsetEnd, this.distanceEnd) : this.#position(out, this.target, orientation, this.offset, this.distance);
+	}
+	getFocalOffset(out = create$2(), end = false) {
+		return set$1(out, end ? this.offsetEnd : this.offset);
+	}
+	getDistance(end = false) {
+		return end ? this.distanceEnd : this.distance;
+	}
+	getZoom(end = false) {
+		return end ? this.zoomEnd : this.zoomValue;
+	}
+	/** Move towards (negative) or away from the target. */
+	dolly(distance, transition = true) {
+		return this.dollyTo(this.distanceEnd + distance, transition);
+	}
+	dollyTo(distance, transition = true) {
+		this.distanceEnd = clampBounds$1(distance, this.distanceBounds);
+		return this.commit(transition);
+	}
+	/** Change magnification by a relative amount. */
+	zoom(delta, transition = true) {
+		return this.zoomTo(this.zoomEnd + delta, transition);
+	}
+	/** Without a transition, only the zoom jumps: other motion carries on. */
+	zoomTo(zoom, transition = true) {
+		this.zoomEnd = clampBounds$1(zoom, this.zoomBounds);
+		if (transition) return this.commit(transition);
+		this.zoomValue = this.zoomEnd;
+		this.#zoomSpring.velocity = 0;
+		this.invalidate();
+		return this;
+	}
+	/** Translate in the screen plane: x to the right, y up. */
+	truck(x, y = 0, transition = true) {
+		this.translate(x, y, true);
+		return this.commit(transition);
+	}
+	/** Move the target, keeping the orientation and distance. */
+	moveTo(target, transition = true) {
+		this.setTargetEnd(target);
+		return this.commit(transition);
+	}
+	/** Rotate around the camera position, counter-clockwise (to the left). */
+	pan(angle, transition = true) {
+		return this.panTilt(angle, 0, transition);
+	}
+	/** Rotate around the camera position, upwards. */
+	tilt(angle, transition = true) {
+		return this.panTilt(0, angle, transition);
+	}
+	panTilt(pan, tilt, transition = true) {
+		this.#panTilt(pan, tilt);
+		return this.commit(transition);
+	}
+	/** Move the camera, keeping the target. */
+	setPosition(position, transition = true) {
+		this.lookAtEnd(position, this.targetEnd);
+		return this.commit(transition);
+	}
+	/** Change the target, keeping the camera position. */
+	setTarget(target, transition = true) {
+		this.lookAtEnd(this.getPosition(TEMP_VEC3_3, true), target);
+		return this.commit(transition);
+	}
+	/**
+	* Place the camera at a position, looking along an orientation. The distance,
+	* focal offset and zoom are kept: the target follows.
+	*/
+	setPose(position, orientation, transition = true) {
+		const target = multQuat(set$1(TEMP_VEC3_2$1, NEG_Z_AXIS), orientation);
+		add(scale(target, this.distanceEnd), position);
+		const up = multQuat(set$1(TEMP_VEC3_3, Y_AXIS), orientation);
+		this.lookAtEnd(position, target, up);
+		this.#targetBehind(position);
+		return this.commit(transition);
+	}
+	/** Keep the distance and look from the opposite side of a point. */
+	lookInDirectionOf(point, transition = true) {
+		const direction = sub(set$1(TEMP_VEC3_2$1, this.targetEnd), point);
+		if (lengthSq(direction) === 0) return this;
+		normalize$1(direction);
+		const position = addScaled(set$1(TEMP_VEC3_3, this.targetEnd), direction, this.distanceEnd);
+		return this.setPosition(position, transition);
+	}
+	/**
+	* Shift the camera in its own space (x right, y up, z back) without changing
+	* the target.
+	*/
+	setFocalOffset(offset, transition = true) {
+		set$1(this.offsetEnd, offset);
+		return this.commit(transition);
+	}
+	/**
+	* Orbit around another point without moving the camera: the difference goes
+	* into the focal offset.
+	*/
+	setOrbitPoint(point) {
+		const position = this.getPosition(TEMP_VEC3_3, true);
+		const orientation = this.orientation(TEMP_QUAT$4, true);
+		const distance = distance$1(position, point);
+		sub(set$1(this.offsetEnd, position), point);
+		multQuat(this.offsetEnd, invert(orientation));
+		this.offsetEnd[2] -= distance;
+		this.distanceEnd = distance;
+		set$1(this.targetEnd, point);
+		return this.stop();
+	}
+	/** Frame a box from the current orientation. */
+	fitToBox(box, { cover = false, padding = [
+		0,
+		0,
+		0,
+		0
+	] } = {}, transition = true) {
+		const center$1 = center(box, TEMP_VEC3_2$1);
+		const orientation = this.orientation(TEMP_QUAT$4, true);
+		const inverse = invert(set(TEMP_QUAT_2$3, orientation));
+		for (const corner of getCorners(box, TEMP_CORNERS)) multQuat(sub(corner, center$1), inverse);
+		const view = fromPoints(TEMP_VIEW_BOX, TEMP_CORNERS);
+		const [min, max] = view;
+		const [top, right, bottom, left] = padding;
+		min[0] -= left;
+		max[0] += right;
+		min[1] -= bottom;
+		max[1] += top;
+		const size$2 = size(view, TEMP_VEC3$2);
+		const fit = boxFitHalfHeight(this.lens, size$2, cover);
+		if (isOrthographic(this.lens)) this.zoomEnd = clampBounds$1((this.lens.size ?? 1) / fit, this.zoomBounds);
+		else this.distanceEnd = clampBounds$1(fit / halfHeight(this.lens, 1, this.zoomEnd) + size$2[2] / 2, this.distanceBounds);
+		center(view, TEMP_VEC3$2);
+		add(multQuat(TEMP_VEC3$2, orientation), center$1);
+		this.setTargetEnd(TEMP_VEC3$2);
+		set$1(this.offsetEnd, ZERO$1);
+		return this.commit(transition);
+	}
+	/** Frame a sphere from the current orientation. */
+	fitToSphere(center, radius, transition = true) {
+		if (isOrthographic(this.lens)) this.zoomEnd = clampBounds$1(sphereFitZoom(this.lens, radius), this.zoomBounds);
+		else this.distanceEnd = clampBounds$1(sphereFitDistance(this.lens, radius, this.zoomEnd), this.distanceBounds);
+		this.setTargetEnd(center);
+		set$1(this.offsetEnd, ZERO$1);
+		return this.commit(transition);
+	}
+	/** Jump to the end of the current motion. */
+	stop() {
+		set$1(this.target, this.targetEnd);
+		set$1(this.offset, this.offsetEnd);
+		this.distance = this.distanceEnd;
+		this.zoomValue = this.zoomEnd;
+		set$1(this.#targetVelocity, ZERO$1);
+		set$1(this.#offsetVelocity, ZERO$1);
+		this.#distanceSpring.velocity = 0;
+		this.#zoomSpring.velocity = 0;
+		this.stopRotation();
+		this.invalidate();
+		return this;
+	}
+	applyAction(action, gesture) {
+		const delta = deltaOf(gesture);
+		const dx = delta[0];
+		const dy = delta[1];
+		const sign = grabSign(gesture);
+		switch (action) {
+			case "dolly":
+				this.#dollyScale(Math.exp(logScale(gesture) * this.dollySpeed), gesture.ndc);
+				break;
+			case "zoom":
+				this.#zoomScale(Math.exp(-logScale(gesture) * this.zoomSpeed), gesture.ndc);
+				break;
+			case "truck-pedestal": {
+				const height = this.dragHeight();
+				this.translate(-dx * sign * height, dy * sign * height);
+				break;
+			}
+			case "pan-tilt": {
+				const angle = sign * effectiveFov(this.lens, this.distance, this.zoomValue) * this.panTiltSpeed;
+				this.#panTilt(dx * angle, dy * angle);
+				break;
+			}
+			case "focal-offset": {
+				const height = this.dragHeight();
+				this.offsetEnd[0] -= dx * sign * height;
+				this.offsetEnd[1] += dy * sign * height;
+				break;
+			}
+		}
+		this.invalidate();
+	}
+	step(dt) {
+		const smoothTime = this.userControlling ? this.draggingSmoothTime : this.smoothTime;
+		const angle = this.stepRotation(dt, smoothTime);
+		this.distance = smoothDamp(this.distance, this.distanceEnd, this.#distanceSpring, smoothTime, dt, this.maxSpeed);
+		this.zoomValue = 1 / smoothDamp(1 / this.zoomValue, 1 / this.zoomEnd, this.#zoomSpring, smoothTime, dt);
+		smoothDampVec3(this.target, this.targetEnd, this.#targetVelocity, smoothTime, dt, this.maxSpeed);
+		smoothDampVec3(this.offset, this.offsetEnd, this.#offsetVelocity, smoothTime, dt, this.maxSpeed);
+		const restAngle = this.restThreshold / this.zoomEnd;
+		const length = isOrthographic(this.lens) ? this.restThreshold * halfHeight(this.lens, this.distanceEnd, this.zoomEnd) : restAngle * Math.max(this.distanceEnd, EPSILON);
+		if (!(angle < restAngle && Math.abs(this.distance - this.distanceEnd) < length && Math.abs(this.zoomValue - this.zoomEnd) < this.restThreshold * this.zoomEnd && distance$1(this.target, this.targetEnd) < length && distance$1(this.offset, this.offsetEnd) < length)) return true;
+		if (!(angle === 0 && this.distance === this.distanceEnd && this.zoomValue === this.zoomEnd && equals(this.target, this.targetEnd) && equals(this.offset, this.offsetEnd))) this.stop();
+		return false;
+	}
+	writePose(out) {
+		const orientation = this.orientation(out.orientation);
+		let distance = this.distance;
+		if (this.collide) {
+			const [origin, direction] = TEMP_RAY;
+			set$1(origin, this.target);
+			this.#position(direction, this.target, orientation, this.offset, distance);
+			const length = distance$1(direction, origin);
+			normalize$1(sub(direction, origin));
+			const hit = this.collide(TEMP_RAY, length);
+			if (hit != null) distance = Math.min(distance, hit);
+		}
+		this.#position(out.position, this.target, orientation, this.offset, distance);
+		set$1(out.target, this.target);
+		multQuat(set$1(out.up, Y_AXIS), orientation);
+		out.zoom = this.zoomValue;
+	}
+	/** World height a drag over the viewport height trucks by. */
+	dragHeight() {
+		return 2 * this.#halfHeight() * this.truckSpeed;
+	}
+	/** Set the end state shared by all target controllers, within bounds. */
+	setEnd(target, distance, offset, zoom) {
+		this.setTargetEnd(target);
+		this.distanceEnd = clampBounds$1(distance, this.distanceBounds);
+		set$1(this.offsetEnd, offset);
+		this.zoomEnd = clampBounds$1(zoom, this.zoomBounds);
+	}
+	/** Interpolate the end target and distance between two states. */
+	lerpEnd(fromTarget, toTarget, fromDistance, toDistance, t) {
+		this.setTargetEnd(lerp(set$1(TEMP_VEC3$2, fromTarget), toTarget, t));
+		this.distanceEnd = eerp(clampBounds$1(fromDistance, this.distanceBounds), clampBounds$1(toDistance, this.distanceBounds), t);
+	}
+	setTargetEnd(target) {
+		this.#clampToBoundary(set$1(this.targetEnd, target));
+	}
+	/**
+	* Translate the end target in the screen plane: of the current view for
+	* gestures, matching what is on screen, of the end view for methods.
+	*/
+	translate(x, y, end = false) {
+		const orientation = this.orientation(TEMP_QUAT$4, end);
+		scale(multQuat(set$1(TEMP_VEC3$2, X_AXIS), orientation), x);
+		addScaled(TEMP_VEC3$2, multQuat(set$1(TEMP_VEC3_2$1, Y_AXIS), orientation), y);
+		this.moveTargetEnd(TEMP_VEC3$2);
+	}
+	moveTargetEnd(offset) {
+		const target = this.targetEnd;
+		let contact = 1;
+		if (this.boundary) {
+			const [min, max] = this.boundary;
+			for (let axis = 0; axis < 3; axis++) {
+				const from = target[axis];
+				const to = from + offset[axis];
+				const face = clamp(to, min[axis], max[axis]);
+				if (face === to) continue;
+				const inside = from >= min[axis] && from <= max[axis];
+				contact = Math.min(contact, inside ? (face - from) / offset[axis] : 0);
+			}
+		}
+		addScaled(target, offset, contact + (1 - contact) * (1 - this.boundaryFriction));
+		this.#clampToBoundary(target);
+	}
+	get #aspect() {
+		return this.lens?.aspect ?? 1;
+	}
+	#halfHeight() {
+		return halfHeight(this.lens, this.distance, this.zoomValue);
+	}
+	#position(out, target, orientation, offset, distance) {
+		set$1(out, offset);
+		out[2] += distance;
+		return add(multQuat(out, orientation), target);
+	}
+	#panTilt(pan, tilt) {
+		const position = this.getPosition(TEMP_VEC3_3, true);
+		this.turnEnd(pan, tilt);
+		this.#targetBehind(position);
+	}
+	#targetBehind(position) {
+		const back = this.#position(TEMP_VEC3$2, ZERO$1, this.orientation(TEMP_QUAT$4, true), this.offsetEnd, this.distanceEnd);
+		sub(set$1(this.targetEnd, position), back);
+	}
+	#scaleAroundCursor(ndc, ratio) {
+		if (!this.dollyToCursor || ratio === 1) return;
+		const point = cursorPoint(TEMP_VEC3_3, this.target, this.orientation(TEMP_QUAT$4), this.offset, this.#halfHeight(), this.#aspect, ndc);
+		this.#clampToBoundary(scaleAround(this.targetEnd, point, ratio));
+	}
+	#dollyScale(scale$3, ndc) {
+		if (isOrthographic(this.lens)) {
+			this.#zoomScale(1 / scale$3, ndc);
+			return;
+		}
+		const distance = this.distanceEnd;
+		const unclamped = distance * scale$3;
+		const next = clampBounds$1(unclamped, this.distanceBounds);
+		this.#scaleAroundCursor(ndc, next / distance);
+		this.distanceEnd = next;
+		const overflow = this.distanceBounds[0] - unclamped;
+		if (!this.infinityDolly || overflow <= 0) return;
+		const orientation = this.orientation(TEMP_QUAT$4, true);
+		this.moveTargetEnd(scale(multQuat(set$1(TEMP_VEC3$2, NEG_Z_AXIS), orientation), overflow));
+	}
+	#zoomScale(scale, ndc) {
+		const zoom = this.zoomEnd;
+		this.zoomEnd = clampBounds$1(zoom * scale, this.zoomBounds);
+		this.#scaleAroundCursor(ndc, zoom / this.zoomEnd);
+	}
+	#clampToBoundary(target) {
+		if (!this.boundary) return;
+		const [min, max] = this.boundary;
+		for (let axis = 0; axis < 3; axis++) target[axis] = clamp(target[axis], min[axis], max[axis]);
+	}
+};
+
+const DEFAULT_BINDINGS$4 = {
+	"mouse:primary": "arc",
+	"mouse:primary+shift": "truck-pedestal",
+	"mouse:auxiliary": "dolly",
+	"mouse:secondary": "truck-pedestal",
+	"touch:1": "arc",
+	"touch:2": ["dolly", "truck-pedestal"],
+	"touch:3": "truck-pedestal",
+	wheel: "dolly",
+	pinch: "dolly"
+};
+const TEMP_QUAT$3 = create$3();
+const TEMP_QUAT_2$2 = create$3();
+const TEMP_VEC3$1 = create$2();
+const TEMP_VEC3_2 = create$2();
+const TEMP_SPHERICAL = sphericalCreate();
+const clampBounds = (value, bounds) => clamp(value, bounds[0], bounds[1]);
+/**
+* Orbit, dolly, zoom, truck, pedestal and pan around a target, with damping,
+* limits and dolly to cursor.
+*/
+var OrbitControls = class extends TargetControls {
+	static DEFAULT_BINDINGS = DEFAULT_BINDINGS$4;
+	azimuthSpeed = 1;
+	elevationSpeed = 1;
+	elevationBounds = [-Math.PI / 2, Math.PI / 2];
+	azimuthBounds = [-Infinity, Infinity];
+	#up = [
+		0,
+		1,
+		0
+	];
+	#upSpace = create$3();
+	#upSpaceInverse = create$3();
+	#elevation = 0;
+	#elevationEnd = 0;
+	#azimuth = 0;
+	#azimuthEnd = 0;
+	#elevationSpring = { velocity: 0 };
+	#azimuthSpring = { velocity: 0 };
+	constructor({ bindings, up, position, target, ...options } = {}) {
+		super({
+			...DEFAULT_BINDINGS$4,
+			...bindings
+		});
+		this.set(options);
+		this.up = up ?? Y_AXIS;
+		this.setLookAt(position ?? [
+			0,
+			0,
+			1
+		], target ?? [
+			0,
+			0,
+			0
+		], false);
+		this.saveState();
+	}
+	/** Up axis of the orbit. Changing it keeps the camera in place. */
+	get up() {
+		return [...this.#up];
+	}
+	set up(value) {
+		const position = this.getPosition(TEMP_VEC3_2, true);
+		normalize$1(set$1(this.#up, value));
+		quatFromUnitVectors(this.#upSpace, this.#up, Y_UP$1);
+		conjugate(set(this.#upSpaceInverse, this.#upSpace));
+		this.setPosition(position, false);
+	}
+	getSpherical(out = sphericalCreate(), end = false) {
+		out[0] = this.getDistance(end);
+		out[1] = end ? this.#elevationEnd : this.#elevation;
+		out[2] = end ? this.#azimuthEnd : this.#azimuth;
+		return out;
+	}
+	/** Orbit around the target by relative angles. */
+	arc(azimuth, elevation, transition = true) {
+		return this.arcTo(this.#azimuthEnd + azimuth, this.#elevationEnd + elevation, transition);
+	}
+	/**
+	* Orbit around the target to absolute angles: azimuth around up from +Z,
+	* elevation from the horizon.
+	*/
+	arcTo(azimuth, elevation, transition = true) {
+		this.#setAngles(azimuth, elevation);
+		return this.commit(transition);
+	}
+	/** Translate along the up axis. */
+	pedestal(y, transition = true) {
+		this.moveTargetEnd(scale(set$1(TEMP_VEC3$1, this.#up), y));
+		return this.commit(transition);
+	}
+	/** Translate forward on the ground plane, perpendicular to the up axis. */
+	forward(distance, transition = true) {
+		this.#forward(distance, true);
+		return this.commit(transition);
+	}
+	/** Place the camera and target. The focal offset is kept. */
+	setLookAt(position, target, transition = true) {
+		this.lookAtEnd(position, target);
+		return this.commit(transition);
+	}
+	/**
+	* Interpolate between two states. Spherical states avoid the azimuth
+	* ambiguity of positions.
+	*/
+	lerp(from, to, t, transition = true) {
+		const a = this.#toSpherical(sphericalCreate(), from);
+		const b = this.#toSpherical(sphericalCreate(), to);
+		if ("position" in from || "position" in to) b[2] = shortestAngle(b[2], a[2]);
+		this.lerpEnd(from.target, to.target, a[0], b[0], t);
+		this.#setAngles(lerp$1(a[2], b[2], t), lerp$1(a[1], b[1], t));
+		return this.commit(transition);
+	}
+	/**
+	* Wrap the azimuth to [-π, π] so later transitions take the short way. Call
+	* before setting distant angles.
+	*/
+	normalizeRotations() {
+		this.#azimuthEnd = normalizeAngle(this.#azimuthEnd);
+		this.#azimuth = shortestAngle(this.#azimuth, this.#azimuthEnd);
+		return this;
+	}
+	/** Snapshot of the end state. */
+	getState() {
+		return {
+			target: [...this.targetEnd],
+			spherical: this.getSpherical(sphericalCreate(), true),
+			focalOffset: [...this.offsetEnd],
+			zoom: this.zoomEnd
+		};
+	}
+	setState(state, transition = true) {
+		const [distance, elevation, azimuth] = state.spherical;
+		this.setEnd(state.target, distance, state.focalOffset, state.zoom);
+		this.#setAngles(azimuth, elevation);
+		return this.commit(transition);
+	}
+	applyAction(action, gesture) {
+		const delta = deltaOf(gesture);
+		const dx = delta[0];
+		const dy = delta[1];
+		const sign = grabSign(gesture);
+		switch (action) {
+			case "arc":
+				this.#setAngles(this.#azimuthEnd - TAU * dx * sign * this.azimuthSpeed, this.#elevationEnd + TAU * dy * sign * this.elevationSpeed);
+				break;
+			case "arc-azimuth":
+				this.#setAngles(this.#azimuthEnd - TAU * dx * sign * this.azimuthSpeed, this.#elevationEnd);
+				break;
+			case "arc-elevation":
+				this.#setAngles(this.#azimuthEnd, this.#elevationEnd + TAU * dy * sign * this.elevationSpeed);
+				break;
+			case "truck-dolly": {
+				const height = this.dragHeight();
+				this.translate(-dx * sign * height, 0);
+				this.#forward(dy * sign * height);
+				break;
+			}
+			case "twist":
+				this.#setAngles(this.#azimuthEnd - twistOf(gesture) * this.azimuthSpeed, this.#elevationEnd);
+				break;
+			default: return super.applyAction(action, gesture);
+		}
+		this.invalidate();
+	}
+	orientation(out, end = false) {
+		const elevation = end ? this.#elevationEnd : this.#elevation;
+		const azimuth = end ? this.#azimuthEnd : this.#azimuth;
+		fromAxisAngle(TEMP_QUAT_2$2, Y_AXIS, azimuth);
+		mult(TEMP_QUAT_2$2, fromAxisAngle(out, X_AXIS, -elevation));
+		return mult(set(out, this.#upSpaceInverse), TEMP_QUAT_2$2);
+	}
+	lookAtEnd(position, target) {
+		multQuat(sub(set$1(TEMP_VEC3$1, position), target), this.#upSpace);
+		const [distance, elevation, azimuth] = sphericalFromVec3(TEMP_SPHERICAL, TEMP_VEC3$1);
+		if (distance > 0) this.#setAngles(Math.cos(elevation) < 1e-6 ? this.#azimuthEnd : azimuth, elevation, true);
+		this.setEnd(target, distance, this.offsetEnd, this.zoomEnd);
+	}
+	turnEnd(pan, tilt) {
+		this.#setAngles(this.#azimuthEnd + pan, this.#elevationEnd - tilt);
+	}
+	stepRotation(dt, smoothTime) {
+		this.#elevation = smoothDamp(this.#elevation, this.#elevationEnd, this.#elevationSpring, smoothTime, dt);
+		this.#azimuth = smoothDamp(this.#azimuth, this.#azimuthEnd, this.#azimuthSpring, smoothTime, dt);
+		return Math.max(Math.abs(this.#elevation - this.#elevationEnd), Math.abs(this.#azimuth - this.#azimuthEnd));
+	}
+	stopRotation() {
+		this.#elevation = this.#elevationEnd;
+		this.#azimuth = this.#azimuthEnd;
+		this.#elevationSpring.velocity = 0;
+		this.#azimuthSpring.velocity = 0;
+	}
+	#toSpherical(out, state) {
+		if ("spherical" in state) {
+			out[0] = state.spherical[0];
+			out[1] = state.spherical[1];
+			out[2] = state.spherical[2];
+			return out;
+		}
+		multQuat(sub(set$1(TEMP_VEC3$1, state.position), state.target), this.#upSpace);
+		return sphericalFromVec3(out, TEMP_VEC3$1);
+	}
+	#setAngles(azimuth, elevation, nearestTurn = false) {
+		if (nearestTurn) azimuth = shortestAngle(azimuth, this.#azimuthEnd);
+		this.#azimuthEnd = clampBounds(azimuth, this.azimuthBounds);
+		this.#elevationEnd = clamp(clampBounds(elevation, this.elevationBounds), EPSILON - Math.PI / 2, Math.PI / 2 - EPSILON);
+	}
+	#forward(distance, end = false) {
+		const orientation = this.orientation(TEMP_QUAT$3, end);
+		const forward = multQuat(set$1(TEMP_VEC3$1, NEG_Z_AXIS), orientation);
+		addScaled(forward, this.#up, -dot(forward, this.#up));
+		if (lengthSq(forward) < 1e-6) {
+			multQuat(set$1(forward, Y_AXIS), orientation);
+			addScaled(forward, this.#up, -dot(forward, this.#up));
+		}
+		this.moveTargetEnd(scale(normalize$1(forward), distance));
+	}
+};
+
+const DEFAULT_BINDINGS$3 = {
+	"mouse:primary": "truck-dolly",
+	"mouse:primary+shift": "arc",
+	"mouse:secondary": "arc",
+	"mouse:auxiliary": "dolly",
+	"touch:1": "truck-dolly",
+	"touch:2": [
+		"dolly",
+		"truck-dolly",
+		"twist"
+	],
+	"touch:3": "arc-elevation",
+	wheel: "dolly",
+	pinch: ["dolly", "twist"]
+};
+/**
+* Orbit preset for maps and top-down scenes: drag moves on the ground, the
+* secondary button orbits, dolly targets the cursor and the camera stays above
+* the horizon.
+*/
+var MapControls = class extends OrbitControls {
+	static DEFAULT_BINDINGS = DEFAULT_BINDINGS$3;
+	constructor({ bindings, ...options } = {}) {
+		super({
+			inertia: SCROLL_HALF_LIFE,
+			dollyToCursor: true,
+			elevationBounds: [0, Math.PI / 2],
+			...options,
+			bindings: {
+				...DEFAULT_BINDINGS$3,
+				...bindings
+			}
+		});
+	}
+};
+
+const DEFAULT_BINDINGS$2 = {
+	locked: "pan-tilt",
+	"mouse:primary": "pan-tilt",
+	"mouse:secondary": ["pan-tilt", "aim"],
+	"touch:1": "pan-tilt",
+	"touch:2": ["truck-dolly", "zoom"],
+	wheel: "dolly",
+	pinch: "zoom"
+};
+const TEMP_QUAT$2 = create$3();
+const TEMP_QUAT_2$1 = create$3();
+const TEMP_DIRECTION = create$2();
+/**
+* Walk and look around: pan around the fixed up axis, tilt within limits, move
+* on the ground plane.
+*
+* Use with `PointerManager.requestPointerLock` for mouse look.
+*/
+var FirstPersonControls = class extends SteeringControls {
+	static DEFAULT_BINDINGS = DEFAULT_BINDINGS$2;
+	lookSmoothTime = POINTER_LAG;
+	tiltBounds = [-Math.PI / 2, Math.PI / 2];
+	headBobAmplitude = 0;
+	headBobFrequency = 2;
+	#pan = 0;
+	#panEnd = 0;
+	#tilt = 0;
+	#tiltEnd = 0;
+	#panSpring = { velocity: 0 };
+	#tiltSpring = { velocity: 0 };
+	#bobPhase = 0;
+	#bobWeight = 0;
+	#previousPosition = [
+		0,
+		0,
+		0
+	];
+	constructor({ bindings, up, position, target, ...options } = {}) {
+		super({
+			...DEFAULT_BINDINGS$2,
+			...bindings
+		});
+		this.set(options);
+		this.up = up ?? Y_AXIS;
+		this.setPosition(position ?? [
+			0,
+			0,
+			0
+		], false);
+		if (target) this.lookAt(target, false);
+		this.saveState();
+	}
+	getPanTilt(end = false) {
+		return end ? [this.#panEnd, this.#tiltEnd] : [this.#pan, this.#tilt];
+	}
+	/** Rotate by relative angles: pan counter-clockwise (left), tilt up. */
+	panTilt(pan, tilt, transition = true) {
+		return this.panTiltTo(this.#panEnd + pan, this.#tiltEnd + tilt, transition);
+	}
+	panTiltTo(pan, tilt, transition = true) {
+		this.#panEnd = pan;
+		this.#tiltEnd = clamp(tilt, this.tiltBounds[0], this.tiltBounds[1]);
+		return this.commit(transition);
+	}
+	lookAt(target, transition = true) {
+		sub(set$1(TEMP_DIRECTION, target), this.positionEnd);
+		if (lengthSq(TEMP_DIRECTION) < 1e-6 * 1e-6) return this;
+		this.#lookAlong(TEMP_DIRECTION);
+		return this.commit(transition);
+	}
+	getState() {
+		return {
+			position: this.getPosition(create$2(), true),
+			pan: this.#panEnd,
+			tilt: this.#tiltEnd,
+			zoom: this.zoomEnd
+		};
+	}
+	setState(state, transition = true) {
+		this.setEnd(state.position, state.zoom);
+		return this.panTiltTo(state.pan, state.tilt, transition);
+	}
+	applyAction(action, gesture) {
+		if (action !== "pan-tilt") return super.applyAction(action, gesture);
+		const delta = deltaOf(gesture);
+		const dx = delta[0];
+		const dy = delta[1];
+		const angle = this.lookAngle();
+		this.#panEnd += dx * angle;
+		this.#tiltEnd = clamp(this.#tiltEnd + dy * angle, this.tiltBounds[0], this.tiltBounds[1]);
+		this.invalidate();
+	}
+	setOrientationEnd(orientation) {
+		this.#lookAlong(multQuat(set$1(TEMP_DIRECTION, NEG_Z_AXIS), orientation));
+	}
+	orientation(out) {
+		fromAxisAngle(TEMP_QUAT$2, Y_AXIS, this.#pan);
+		mult(TEMP_QUAT$2, fromAxisAngle(out, X_AXIS, this.#tilt));
+		return mult(set(out, this.upSpaceInverse), TEMP_QUAT$2);
+	}
+	moveBasis(right, up, forward) {
+		fromAxisAngle(TEMP_QUAT$2, Y_AXIS, this.#pan);
+		const orientation = mult(set(TEMP_QUAT_2$1, this.upSpaceInverse), TEMP_QUAT$2);
+		multQuat(set$1(forward, NEG_Z_AXIS), orientation);
+		multQuat(set$1(right, X_AXIS), orientation);
+		set$1(up, this.upVector);
+	}
+	stepRotation(dt) {
+		this.#pan = smoothDamp(this.#pan, this.#panEnd, this.#panSpring, this.lookSmoothTime, dt);
+		this.#tilt = smoothDamp(this.#tilt, this.#tiltEnd, this.#tiltSpring, this.lookSmoothTime, dt);
+		if (this.#stepHeadBob(dt) || Math.abs(this.#pan - this.#panEnd) > this.restAngle || Math.abs(this.#tilt - this.#tiltEnd) > this.restAngle) return true;
+		if (this.#pan !== this.#panEnd || this.#tilt !== this.#tiltEnd) {
+			this.stopRotation();
+			this.invalidate();
+		}
+		return false;
+	}
+	stopRotation() {
+		this.#pan = this.#panEnd;
+		this.#tilt = this.#tiltEnd;
+		this.#panSpring.velocity = this.#tiltSpring.velocity = 0;
+		set$1(this.#previousPosition, this.position);
+	}
+	applyPoseOffset(position) {
+		if (this.#bobWeight > 0) addScaled(position, this.upVector, this.headBobAmplitude * this.#bobWeight * Math.sin(this.#bobPhase));
+	}
+	#stepHeadBob(dt) {
+		if (!this.headBobAmplitude || dt <= 0) {
+			this.#bobWeight = 0;
+			set$1(this.#previousPosition, this.position);
+			return false;
+		}
+		sub(this.#previousPosition, this.position);
+		addScaled(this.#previousPosition, this.upVector, -dot(this.#previousPosition, this.upVector));
+		const groundSpeed = length(this.#previousPosition) / dt;
+		set$1(this.#previousPosition, this.position);
+		const weight = this.speed > 0 ? Math.min(groundSpeed / this.speed, 1) : 0;
+		this.#bobPhase += 2 * Math.PI * this.headBobFrequency * weight * dt;
+		this.#bobWeight += (weight - this.#bobWeight) * Math.min(1, dt * 10);
+		if (this.#bobWeight < .001 && weight === 0) {
+			this.#bobWeight = 0;
+			this.#bobPhase = 0;
+			return false;
+		}
+		return true;
+	}
+	#lookAlong(direction) {
+		normalize$1(multQuat(direction, this.upSpace));
+		const pan = Math.hypot(direction[0], direction[2]) < 1e-6 ? this.#panEnd : Math.atan2(-direction[0], -direction[2]);
+		this.#panEnd = shortestAngle(pan, this.#panEnd);
+		this.#tiltEnd = clamp(Math.asin(clamp(direction[1], -1, 1)), ...this.tiltBounds);
+	}
+};
+
+const DEFAULT_BINDINGS$1 = {
+	locked: "pan-tilt",
+	"mouse:primary": "pan-tilt",
+	"mouse:secondary": "pan-tilt",
+	"mouse:auxiliary": "truck-pedestal",
+	"touch:1": "pan-tilt",
+	"touch:2": [
+		"dolly",
+		"truck-pedestal",
+		"roll"
+	],
+	wheel: "dolly",
+	pinch: ["dolly", "roll"]
+};
+const DEFAULT_KEYS = {
+	...DEFAULT_MOVEMENT_KEYS,
+	up: ["Space"],
+	down: ["KeyC"]
+};
+const TILT_BOUND = Math.asin(.999);
+/**
+* Complete elliptic integral K(1/√2): an undamped pendulum released at 90°
+* swings to the bottom in K(sin 45°) / ω.
+*
+* @see https://en.wikipedia.org/wiki/Pendulum_(mechanics)#Arbitrary-amplitude_period
+*/
+const DROP_FROM_HORIZONTAL = 1.8540746773013719;
+/**
+* Lower end of the 1.5 to 3 s Steadicam operators pick.
+*
+* @see https://www.dvinfo.net/forum/archive/index.php/t-30014.html
+*/
+const DROP_TIME = 1.5;
+const TEMP_QUAT$1 = create$3();
+const TEMP_UP = create$2();
+const TEMP_FORWARD = create$2();
+const TEMP_LEVEL = create$3();
+const TEMP_SPRING = { velocity: 0 };
+const TEMP_STEP = createTransition();
+/**
+* Six degrees of freedom: pan, tilt and roll around the camera's own axes, move
+* along them.
+*/
+var FlyControls = class extends SteeringControls {
+	static DEFAULT_BINDINGS = DEFAULT_BINDINGS$1;
+	rollSpeed = 1;
+	lookSmoothTime = POINTER_LAG;
+	rollKeys = {
+		rollLeft: ["KeyQ"],
+		rollRight: ["KeyE"]
+	};
+	autoLevel = true;
+	dropTime = DROP_TIME;
+	levelKeys = ["KeyZ"];
+	#orientation = create$3();
+	#orientationEnd = create$3();
+	#angularVelocity = [
+		0,
+		0,
+		0
+	];
+	#levelKeyDown = false;
+	#rollVelocity = 0;
+	constructor({ bindings, up, position, target, ...options } = {}) {
+		super({
+			...DEFAULT_BINDINGS$1,
+			...bindings
+		}, DEFAULT_KEYS);
+		this.set(options);
+		this.up = up ?? Y_AXIS;
+		this.setPosition(position ?? [
+			0,
+			0,
+			0
+		], false);
+		if (target) this.lookAt(target, false);
+		else this.setOrientation(this.upSpaceInverse, false);
+		this.saveState();
+	}
+	getOrientation(out = create$3(), end = false) {
+		return set(out, end ? this.#orientationEnd : this.#orientation);
+	}
+	setOrientation(orientation, transition = true) {
+		this.setOrientationEnd(orientation);
+		return this.commit(transition);
+	}
+	/**
+	* Rotate around the camera's own up (pan, counter-clockwise), right (tilt,
+	* upwards) and back (roll, counter-clockwise) axes.
+	*/
+	rotate(pan, tilt, roll, transition = true) {
+		this.#rotate(pan, tilt, roll);
+		return this.commit(transition);
+	}
+	/** Look at a point, keeping the current roll as much as possible. */
+	lookAt(target, transition = true) {
+		multQuat(set$1(TEMP_UP, Y_AXIS), this.#orientationEnd);
+		quatLookAt(this.#orientationEnd, this.positionEnd, target, TEMP_UP);
+		return this.commit(transition);
+	}
+	/** Bring the camera's up back to the world up, keeping the view direction. */
+	level(transition = true) {
+		this.#levelOrientation(this.#orientationEnd);
+		return this.commit(transition);
+	}
+	getState() {
+		return {
+			position: this.getPosition(create$2(), true),
+			orientation: this.getOrientation(create$3(), true),
+			zoom: this.zoomEnd
+		};
+	}
+	setState(state, transition = true) {
+		this.setEnd(state.position, state.zoom);
+		return this.setOrientation(state.orientation, transition);
+	}
+	applyAction(action, gesture) {
+		if (action !== "pan-tilt" && action !== "roll") return super.applyAction(action, gesture);
+		if (action === "pan-tilt") {
+			const delta = deltaOf(gesture);
+			const dx = delta[0];
+			const dy = delta[1];
+			const angle = this.lookAngle();
+			if (this.autoLevel) this.#levelledLook(dx * angle, dy * angle);
+			else this.#rotate(dx * angle, dy * angle, 0);
+		} else this.#rotate(0, 0, -twistOf(gesture, -1) * this.rollSpeed);
+		this.invalidate();
+	}
+	setOrientationEnd(orientation) {
+		normalize(set(this.#orientationEnd, orientation));
+	}
+	orientation(out) {
+		return set(out, this.#orientation);
+	}
+	stepRotation(dt) {
+		const keyboard = this.enabled ? this.keyboard : null;
+		const roll = keyboard ? keyboard.axis(this.rollKeys.rollRight, this.rollKeys.rollLeft) : 0;
+		if (roll) this.#rotate(0, 0, roll * this.rollSpeed * KEY_TURN_SPEED * dt);
+		const levelKeyDown = keyboard?.isPressed(this.levelKeys) ?? false;
+		if (levelKeyDown && !this.#levelKeyDown) this.autoLevel = !this.autoLevel;
+		this.#levelKeyDown = levelKeyDown;
+		if (roll || !this.autoLevel) this.#rollVelocity = 0;
+		const levelling = this.autoLevel && !roll && this.#stepLevel(dt);
+		const remaining = smoothDampQuat(this.#orientation, this.#orientationEnd, this.#angularVelocity, this.lookSmoothTime, dt);
+		if (roll !== 0 || levelling || remaining > this.restAngle) return true;
+		if (remaining > 0) {
+			this.stopRotation();
+			this.invalidate();
+		}
+		return false;
+	}
+	stopRotation() {
+		set(this.#orientation, this.#orientationEnd);
+		set$1(this.#angularVelocity, ZERO$1);
+		this.#rollVelocity = 0;
+	}
+	#stepLevel(dt) {
+		const level = set(TEMP_LEVEL, this.#orientationEnd);
+		if (!this.#levelOrientation(level)) {
+			this.#rollVelocity = 0;
+			return false;
+		}
+		const offset = mult(conjugate(level), this.#orientationEnd);
+		const roll = normalizeAngle(2 * Math.atan2(offset[2], offset[3]));
+		if (Math.abs(roll) <= this.restAngle) {
+			this.#rollVelocity = 0;
+			return false;
+		}
+		const omega = DROP_FROM_HORIZONTAL / this.dropTime;
+		const spring = fromPhysical({
+			stiffness: omega * omega * Math.sin(roll) / roll,
+			damping: 2 * omega
+		});
+		TEMP_SPRING.velocity = this.#rollVelocity;
+		const next = advance(roll, 0, TEMP_SPRING, transition(TEMP_STEP, spring, dt));
+		this.#rollVelocity = TEMP_SPRING.velocity;
+		this.#rotate(0, 0, next - roll);
+		return true;
+	}
+	#levelOrientation(out) {
+		multQuat(set$1(TEMP_UP, NEG_Z_AXIS), this.#orientationEnd);
+		if (Math.abs(dot(TEMP_UP, this.upVector)) > .999) return false;
+		add(TEMP_UP, this.positionEnd);
+		quatLookAt(out, this.positionEnd, TEMP_UP, this.upVector);
+		return true;
+	}
+	#levelledLook(pan, tilt) {
+		const end = this.#orientationEnd;
+		const up = dot(multQuat(set$1(TEMP_UP, Y_AXIS), end), this.upVector);
+		const forward = dot(multQuat(set$1(TEMP_FORWARD, NEG_Z_AXIS), end), this.upVector);
+		fromAxisAngle(TEMP_QUAT$1, this.upVector, up < 0 ? -pan : pan);
+		normalize(set(end, mult(TEMP_QUAT$1, end)));
+		const elevation = Math.atan2(forward, up);
+		if (Math.abs(elevation) <= TILT_BOUND) tilt = clamp(elevation + tilt, -TILT_BOUND, TILT_BOUND) - elevation;
+		this.#rotate(0, tilt, 0);
+	}
+	#rotate(pan, tilt, roll) {
+		const end = this.#orientationEnd;
+		if (pan) mult(end, fromAxisAngle(TEMP_QUAT$1, Y_AXIS, pan));
+		if (tilt) mult(end, fromAxisAngle(TEMP_QUAT$1, X_AXIS, tilt));
+		if (roll) mult(end, fromAxisAngle(TEMP_QUAT$1, Z_AXIS, roll));
+		normalize(end);
+	}
+};
+
+const DEFAULT_BINDINGS = {
+	"mouse:primary": "rotate",
+	"mouse:primary+shift": "truck-pedestal",
+	"mouse:secondary": "truck-pedestal",
+	"mouse:auxiliary": "dolly",
+	"touch:1": "rotate",
+	"touch:2": [
+		"dolly",
+		"truck-pedestal",
+		"roll"
+	],
+	"touch:3": "truck-pedestal",
+	wheel: "dolly",
+	pinch: ["dolly", "roll"]
+};
+const TEMP_QUAT = create$3();
+const TEMP_QUAT_2 = create$3();
+const TEMP_FROM = create$2();
+const TEMP_TO = create$2();
+const TEMP_VEC3 = create$2();
+/** Inspect an object from any angle: no fixed up axis, no gimbal lock. */
+var TrackballControls = class extends TargetControls {
+	static DEFAULT_BINDINGS = DEFAULT_BINDINGS;
+	mode = "shoemake";
+	/** Sphere radius in half viewport heights. Must be positive. */
+	radius = 1;
+	rotateSpeed = 1;
+	rollSpeed = 1;
+	#orientation = create$3();
+	#orientationEnd = create$3();
+	#angularVelocity = [
+		0,
+		0,
+		0
+	];
+	constructor({ bindings, position, target, up, ...options } = {}) {
+		super({
+			...DEFAULT_BINDINGS,
+			...bindings
+		});
+		this.set(options);
+		this.setLookAt(position ?? [
+			0,
+			0,
+			1
+		], target ?? [
+			0,
+			0,
+			0
+		], up, false);
+		this.saveState();
+	}
+	getOrientation(out = create$3(), end = false) {
+		return this.orientation(out, end);
+	}
+	/** Place the camera. `up` defaults to the current camera up. */
+	setLookAt(position, target, up, transition = true) {
+		this.#lookAt(position, target, up);
+		return this.commit(transition);
+	}
+	/**
+	* Turn the ball, and the scene with it, around an axis in camera space: the
+	* camera orbits the opposite way.
+	*/
+	rotate(axis, angle, transition = true) {
+		this.#rotateLocal(normalize$1(set$1(TEMP_VEC3, axis)), -angle);
+		return this.commit(transition);
+	}
+	/** Roll the camera counter-clockwise: the image turns clockwise. */
+	roll(angle, transition = true) {
+		this.#rotateLocal(Z_AXIS, angle);
+		return this.commit(transition);
+	}
+	getState() {
+		return {
+			target: [...this.targetEnd],
+			distance: this.distanceEnd,
+			orientation: [...this.#orientationEnd],
+			focalOffset: [...this.offsetEnd],
+			zoom: this.zoomEnd
+		};
+	}
+	setState(state, transition = true) {
+		this.setEnd(state.target, state.distance, state.focalOffset, state.zoom);
+		this.#readOrientation(this.#orientationEnd, state.orientation);
+		return this.commit(transition);
+	}
+	/**
+	* Interpolate between two states along the shortest rotation. Position states
+	* look at their target with the current camera up.
+	*/
+	lerp(from, to, t, transition = true) {
+		const up = multQuat(set$1(TEMP_VEC3, Y_AXIS), this.#orientationEnd);
+		const fromDistance = this.#unpack(TEMP_QUAT, from, up);
+		const toDistance = this.#unpack(TEMP_QUAT_2, to, up);
+		normalize(slerp(TEMP_QUAT, TEMP_QUAT_2, t));
+		set(this.#orientationEnd, TEMP_QUAT);
+		this.lerpEnd(from.target, to.target, fromDistance, toDistance, t);
+		return this.commit(transition);
+	}
+	/**
+	* Point on the trackball under screen coordinates in half viewport heights, y
+	* up.
+	*/
+	projectOnBall(out, point) {
+		const x = point[0] / this.radius;
+		const y = point[1] / this.radius;
+		const lengthSq = x * x + y * y;
+		out[0] = x;
+		out[1] = y;
+		if (this.mode === "bell") {
+			out[2] = lengthSq > .5 ? .5 / Math.sqrt(lengthSq) : Math.sqrt(1 - lengthSq);
+			return out;
+		}
+		out[2] = Math.sqrt(Math.max(0, 1 - lengthSq));
+		return normalize$1(out);
+	}
+	applyAction(action, gesture) {
+		if (action === "rotate") {
+			const delta = deltaOf(gesture);
+			const dx = delta[0];
+			const dy = delta[1];
+			const sign = grabSign(gesture);
+			const x = gesture.ndc[0] * gesture.aspect;
+			const y = gesture.ndc[1];
+			this.projectOnBall(TEMP_FROM, [x - 2 * dx * sign, y + 2 * dy * sign]);
+			this.projectOnBall(TEMP_TO, [x, y]);
+			this.#rotateBall(TEMP_FROM, TEMP_TO);
+		} else if (action === "roll") this.#rotateLocal(Z_AXIS, -twistOf(gesture) * this.rollSpeed);
+		else return super.applyAction(action, gesture);
+		this.invalidate();
+	}
+	orientation(out, end = false) {
+		return set(out, end ? this.#orientationEnd : this.#orientation);
+	}
+	lookAtEnd(position, target, up) {
+		this.#lookAt(position, target, up);
+	}
+	turnEnd(pan, tilt) {
+		this.#rotateLocal(Y_AXIS, pan);
+		this.#rotateLocal(X_AXIS, tilt);
+	}
+	stepRotation(dt, smoothTime) {
+		return smoothDampQuat(this.#orientation, this.#orientationEnd, this.#angularVelocity, smoothTime, dt);
+	}
+	stopRotation() {
+		set(this.#orientation, this.#orientationEnd);
+		set$1(this.#angularVelocity, ZERO$1);
+	}
+	#lookAt(position, target, up) {
+		const cameraUp = up ?? multQuat(set$1(TEMP_VEC3, Y_AXIS), this.#orientationEnd);
+		quatLookAt(this.#orientationEnd, position, target, cameraUp);
+		this.setEnd(target, distance$1(position, target), this.offsetEnd, this.zoomEnd);
+	}
+	#readOrientation(out, orientation) {
+		return dot$1(orientation, orientation) > 0 ? normalize(set(out, orientation)) : set(out, this.#orientationEnd);
+	}
+	#unpack(out, state, up) {
+		if ("orientation" in state) {
+			this.#readOrientation(out, state.orientation);
+			return state.distance;
+		}
+		quatLookAt(set(out, this.#orientationEnd), state.position, state.target, up);
+		return distance$1(state.position, state.target);
+	}
+	#rotateLocal(axis, angle) {
+		fromAxisAngle(TEMP_QUAT, axis, angle);
+		normalize(mult(this.#orientationEnd, TEMP_QUAT));
+	}
+	#rotateBall(from, to) {
+		cross(set$1(TEMP_VEC3, from), to);
+		const sin = length(TEMP_VEC3);
+		if (sin === 0) return;
+		const halfAngle = this.mode === "shoemake" ? Math.atan2(sin, dot(from, to)) : Math.asin(Math.min(distance$1(from, to) / 2, 1));
+		this.#rotateLocal(scale(TEMP_VEC3, 1 / sin), -2 * halfAngle * this.rotateSpeed);
+	}
+};
 
 const bits = /* @__PURE__ */ new Uint32Array(1);
 function radicalInverse(i) {
@@ -590,6 +5280,16 @@ const halton = (count, bases = [2, 3], permutations) => Array.from({ length: cou
 }));
 
 const resolvedCamera = (entity) => entity.camera;
+const DEPTH = {
+	depthRange: "zero-to-one",
+	reversedZ: true
+};
+const TEMP_BOUNDS = [
+	0,
+	0,
+	0,
+	0
+];
 function computeFrustum(camera) {
 	computeFrustumPlanes(camera.frustum, camera.projectionMatrix, camera.viewMatrix);
 }
@@ -608,7 +5308,7 @@ const NO_JITTER$1 = [0, 0];
 /**
 * SMAA T2x's two sample positions, in pixels with y up: the reference's
 *
-* @SUBSAMPLE_INDICES table. The smaa effect tells which one a frame used from
+* `@SUBSAMPLE_INDICES` table. The smaa effect tells which one a frame used from
 * the jitter's sign, and picks the matching subsample indices.
 */
 const SMAA_T2X_JITTER_SAMPLES = [[.25, -.25], [-.25, .25]];
@@ -629,14 +5329,18 @@ const temporalResets = /* @__PURE__ */ new WeakSet();
 function updateCameraJitter(entity, frameIndex, viewport) {
 	const jitter = entity.camera._jitter ??= [0, 0];
 	const postProcessing = entity.postProcessing;
-	const sample = postProcessing?.taa ? JITTER_SAMPLES[frameIndex % JITTER_SAMPLE_COUNT] : postProcessing?.smaa?.mode === "t2x" ? SMAA_T2X_JITTER_SAMPLES[frameIndex % 2] : NO_JITTER$1;
+	let sample = NO_JITTER$1;
+	if (postProcessing?.taa) sample = JITTER_SAMPLES[frameIndex % JITTER_SAMPLE_COUNT];
+	else if (postProcessing?.smaa?.mode === "t2x") sample = SMAA_T2X_JITTER_SAMPLES[frameIndex % 2];
 	jitter[0] = 2 * sample[0] / viewport[2];
 	jitter[1] = 2 * sample[1] / viewport[3];
 }
 /**
-* The unjittered view-projection, its inverse, and the one from last frame —
+* The unjittered view-projection, its inverse, and the ones from last frame —
 * what anything reprojecting between frames needs, derived here because this is
 * the only place that knows when the view and projection matrices are final.
+* The previous view matrix is captured by `updateCameraView`, before it is
+* overwritten.
 *
 * Maintained for every camera rather than only when something reads it: it is
 * two multiplies and an inverse, and the alternative is the camera system
@@ -644,18 +5348,19 @@ function updateCameraJitter(entity, frameIndex, viewport) {
 * which is the same assumption `deltaTime` already makes.
 */
 function updateCameraViewProjection(camera) {
-	const previous = camera._previousViewProjectionMatrix ??= create$1();
-	const viewProjection = camera._viewProjectionMatrix ??= create$1();
-	const inverse = camera._inverseViewProjectionMatrix ??= create$1();
+	const previous = camera._previousViewProjectionMatrix ??= create$5();
+	const viewProjection = camera._viewProjectionMatrix ??= create$5();
+	const inverse = camera._inverseViewProjectionMatrix ??= create$5();
 	set$2(previous, viewProjection);
 	set$2(viewProjection, camera.projectionMatrix);
-	mult(viewProjection, camera.viewMatrix);
+	mult$1(viewProjection, camera.viewMatrix);
 	if (!camera._hasPreviousViewProjectionMatrix || camera._temporalReset) {
 		camera._hasPreviousViewProjectionMatrix = true;
 		set$2(previous, viewProjection);
+		set$2(camera._previousViewMatrix, camera.viewMatrix);
 	}
 	set$2(inverse, viewProjection);
-	invert(inverse);
+	invert$1(inverse);
 }
 /**
 * Scene luminance (cd/m²) to a sensor-referred value, pre-multiplied into
@@ -671,69 +5376,59 @@ function updateCameraViewProjection(camera) {
 function updateCameraExposure(camera) {
 	camera._exposure = exposureFromEV100(ev100(camera.fStop, camera.shutterSpeed, camera.iso) - (camera.exposureCompensation ?? 0));
 }
-function updateCameraProjection(camera, transform) {
-	const view = camera.view;
-	if (camera.projection === "orthographic") {
-		const dx = (camera.right - camera.left) / (2 / camera.zoom);
-		const dy = (camera.top - camera.bottom) / (2 / camera.zoom);
-		const cx = (camera.right + camera.left) / 2;
-		const cy = (camera.top + camera.bottom) / 2;
-		let left = cx - dx;
-		let right = cx + dx;
-		let top = cy + dy;
-		let bottom = cy - dy;
-		if (view) {
-			const [viewWidth, viewHeight] = view.size;
-			const [totalWidth, totalHeight] = view.totalSize;
-			const zoomW = 1 / camera.zoom / (viewWidth / totalWidth);
-			const zoomH = 1 / camera.zoom / (viewHeight / totalHeight);
-			const scaleW = (camera.right - camera.left) / viewWidth;
-			const scaleH = (camera.top - camera.bottom) / viewHeight;
-			left += scaleW * (view.offset[0] / zoomW);
-			right = left + scaleW * (viewWidth / zoomW);
-			top -= scaleH * (view.offset[1] / zoomH);
-			bottom = top - scaleH * (viewHeight / zoomH);
-		}
-		orthoZO(camera.projectionMatrix, left, right, bottom, top, camera.near, camera.far);
-	} else if (view) {
-		const [viewWidth, viewHeight] = view.size;
-		const [totalWidth, totalHeight] = view.totalSize;
-		const [offsetX, offsetY] = view.offset;
-		const aspectRatio = totalWidth / totalHeight;
-		const top = Math.tan(camera.fov * .5) * camera.near;
-		const bottom = -top;
-		const left = aspectRatio * bottom;
-		const right = aspectRatio * top;
-		const width = Math.abs(right - left);
-		const height = Math.abs(top - bottom);
-		const widthNormalized = width / totalWidth;
-		const heightNormalized = height / totalHeight;
-		const l = left + offsetX * widthNormalized;
-		const r = left + (offsetX + viewWidth) * widthNormalized;
-		const b = top - (offsetY + viewHeight) * heightNormalized;
-		const t = top - offsetY * heightNormalized;
-		frustumZO(camera.projectionMatrix, l, r, b, t, camera.near, camera.far);
-	} else perspectiveZO(camera.projectionMatrix, camera.fov, camera.aspect, camera.near, camera.far);
-	set$2(camera.inverseViewMatrix, transform.modelMatrix);
-	set$2(camera.viewMatrix, transform.modelMatrix);
-	invert(camera.viewMatrix);
-	if (camera.culling) computeFrustum(camera);
+/**
+* Aspect, field of view and the sensor height and focal length depth of field
+* reads, after `sensorFit` and zoom.
+*
+* A view renders a part of a larger frame, so the lens frames the whole of it.
+*/
+function updateCameraLens(camera, viewport) {
+	const [width, height] = camera.view?.totalSize ?? [viewport[2], viewport[3]];
+	camera.aspect = width / height;
+	camera._sensorHeight = fittedSensorHeight(camera.sensorSize, camera.aspect, camera.sensorFit);
+	if (camera.focalLength !== void 0) camera.fov = fovFromFocalLength(camera.focalLength, camera._sensorHeight);
+	camera._focalLength = focalLengthFromFov(camera.fov, camera._sensorHeight) * camera.zoom;
+}
+function updateCameraProjection(camera) {
+	const orthographic$1 = camera.projection === "orthographic";
+	let bounds;
+	if (!orthographic$1) bounds = perspectiveBounds(TEMP_BOUNDS, camera.fov, camera.aspect, camera.near, camera.zoom);
+	else if (camera.bounds) bounds = zoomBounds(TEMP_BOUNDS, camera.bounds, camera.zoom);
+	else bounds = orthographicBounds(TEMP_BOUNDS, camera.size, camera.aspect, camera.zoom);
+	if (camera.view) applyViewOffset(bounds, camera.view);
+	(orthographic$1 ? orthographic : frustum)(camera.projectionMatrix, bounds, camera.near, camera.far, DEPTH);
+	camera._inverseProjectionMatrix ??= create$5();
+	invert$1(set$2(camera._inverseProjectionMatrix, camera.projectionMatrix));
+}
+/**
+* World transform, so a camera parented to another entity follows it. Last
+* frame's view is kept for the view depth temporal effects compare against.
+*/
+function updateCameraView(camera, entity) {
+	camera._previousViewMatrix ??= create$5();
+	set$2(camera._previousViewMatrix, camera.viewMatrix);
+	set$2(camera.inverseViewMatrix, entity._transform.modelMatrix);
+	set$2(camera.viewMatrix, camera.inverseViewMatrix);
+	invert$1(camera.viewMatrix);
 }
 /**
 * Camera system
 *
 * Adds:
 *
-* - "_orbiter" to orbiter components
-* - "_viewProjectionMatrix", "_inverseViewProjectionMatrix",
-*   "_previousViewProjectionMatrix", "_jitter", "_temporalReset" and
-*   "_exposure" to camera components
+* - "aspect", "projectionMatrix", "viewMatrix", "inverseViewMatrix" and "frustum"
+*   to camera components
+* - "_sensorHeight", "_focalLength", "_inverseProjectionMatrix",
+*   "_viewProjectionMatrix", "_previousViewMatrix",
+*   "_inverseViewProjectionMatrix", "_previousViewProjectionMatrix", "_jitter",
+*   "_temporalReset" and "_exposure" to camera components
 */
 var camera_default$1 = ({ ctx }) => ({
 	type: "camera-system",
-	cache: {},
 	debug: false,
+	updateCameraLens,
 	updateCameraProjection,
+	updateCameraView,
 	updateCameraViewProjection,
 	updateCameraJitter,
 	updateCameraExposure,
@@ -762,155 +5457,8 @@ var camera_default$1 = ({ ctx }) => ({
 		temporalResets.add(cameraEntity);
 	},
 	checkCamera(_, cameraEntity) {
-		if (cameraEntity.transform) return true;
+		if (cameraEntity._transform) return true;
 		else console.warn(NAMESPACE, this.type, `camera entity missing transform. Add a transformSystem.update(entities).`);
-	},
-	updateCameraFoV(entity) {
-		const camera = resolvedCamera(entity);
-		const cached = this.cache[entity.id];
-		const [sensorWidth, sensorHeightDefault] = camera.sensorSize;
-		let sensorHeight = sensorHeightDefault;
-		const sensorAspectRatio = sensorWidth / sensorHeight;
-		if (camera.aspect > sensorAspectRatio) {
-			if (camera.sensorFit === "horizontal" || camera.sensorFit === "fill") sensorHeight = sensorWidth / camera.aspect;
-		} else if (camera.sensorFit === "horizontal" || camera.sensorFit === "overscan") sensorHeight = sensorWidth / camera.aspect;
-		camera.actualSensorHeight = sensorHeight;
-		if (cached.fov !== camera.fov) {
-			camera.focalLength = sensorHeight / 2 / Math.tan(camera.fov / 2);
-			cached.fov = camera.fov;
-			cached.focalLength = camera.focalLength;
-		} else if (cached.focalLength !== camera.focalLength) {
-			camera.fov = 2 * Math.atan(sensorHeight / 2 / camera.focalLength);
-			cached.fov = camera.fov;
-			cached.focalLength = camera.focalLength;
-		}
-	},
-	updateCameraEntity(entity) {
-		const orbiter$1 = entity.orbiter;
-		const camera = resolvedCamera(entity);
-		const transform = entity.transform;
-		if (this.cache[entity.id]?.camera !== camera) this.cache[entity.id] = { camera };
-		this.updateCameraFoV(entity);
-		if (orbiter$1) {
-			if (orbiter$1._orbiter) {
-				if (camera.dirty) {
-					camera.dirty = false;
-					updateCameraProjection(camera, entity._transform);
-				}
-				let newPosition = null;
-				let newTarget = null;
-				if (distance(orbiter$1._orbiter.camera.position, transform.position) > 1e-6) newPosition = [...transform.position];
-				if (distance(orbiter$1._orbiter.camera.rotationCache, transform.rotation) > 1e-6) {
-					newTarget = [
-						0,
-						0,
-						-orbiter$1._orbiter.distance
-					];
-					multQuat(newTarget, transform.rotation);
-					add(newTarget, transform.position);
-				}
-				if (distance(orbiter$1.target, orbiter$1._orbiter.camera.target) > 1e-6) newTarget = orbiter$1.target;
-				if (newPosition || newTarget) {
-					const opts = {};
-					if (newPosition) opts.position = [...newPosition];
-					if (newTarget) opts.target = [...newTarget];
-					orbiter$1._orbiter.camera.set(opts);
-					orbiter$1._orbiter.set({ camera: orbiter$1._orbiter.camera });
-				} else {
-					if (orbiter$1.distance !== orbiter$1._orbiter.distanceCache) {
-						orbiter$1._orbiter.distanceCache = orbiter$1.distance;
-						orbiter$1._orbiter.set({ distance: orbiter$1.distance });
-					}
-					if (orbiter$1.lon !== orbiter$1._orbiter.lonCache) {
-						orbiter$1._orbiter.lonCache = orbiter$1.lon;
-						orbiter$1._orbiter.set({ lon: orbiter$1.lon });
-					}
-					if (orbiter$1.lat !== orbiter$1._orbiter.latCache) {
-						orbiter$1._orbiter.latCache = orbiter$1.lat;
-						orbiter$1._orbiter.set({ lat: orbiter$1.lat });
-					}
-				}
-				orbiter$1._orbiter.updateCamera();
-				identity(camera.inverseViewMatrix);
-				translate(camera.inverseViewMatrix, transform.position);
-				mult(camera.inverseViewMatrix, fromQuat(TEMP_MAT4, transform.rotation));
-				set$2(camera.viewMatrix, camera.inverseViewMatrix);
-				invert(camera.viewMatrix);
-			} else {
-				updateCameraProjection(camera, entity._transform);
-				const proxyCamera = {
-					viewMatrix: camera.viewMatrix,
-					inverseViewMatrix: camera.inverseViewMatrix,
-					invViewMatrix: camera.inverseViewMatrix,
-					position: [...transform.position],
-					rotationCache: [...transform.rotation],
-					target: [...orbiter$1.target],
-					up: [
-						0,
-						1,
-						0
-					],
-					zoom: camera.zoom,
-					getViewRay: (x, y, windowWidth, windowHeight) => {
-						let nx = 2 * x / windowWidth - 1;
-						let ny = 1 - 2 * y / windowHeight;
-						const hNear = 2 * Math.tan(camera.fov / 2) * camera.near;
-						const wNear = hNear * camera.aspect;
-						nx *= wNear * .5;
-						ny *= hNear * .5;
-						return [[
-							0,
-							0,
-							0
-						], normalize$1([
-							nx,
-							ny,
-							-camera.near
-						])];
-					},
-					set({ target, position, zoom }) {
-						if (zoom) {
-							camera.zoom = zoom;
-							return;
-						}
-						if (target) {
-							set(orbiter$1._orbiter.camera.target, target);
-							set(orbiter$1.target, target);
-						}
-						if (position) {
-							set(orbiter$1._orbiter.camera.position, position);
-							set(transform.position, position);
-						}
-						lookAt(TEMP_MAT4, orbiter$1._orbiter.camera.position, orbiter$1._orbiter.camera.target, orbiter$1._orbiter.camera.up);
-						invert(TEMP_MAT4);
-						fromMat4(transform.rotation, TEMP_MAT4);
-						set$1(orbiter$1._orbiter.camera.rotationCache, transform.rotation);
-						orbiter$1.lat = orbiter$1._orbiter.lat;
-						orbiter$1.lon = orbiter$1._orbiter.lon;
-						orbiter$1.distance = orbiter$1._orbiter.distance;
-						transform.dirty = true;
-						camera.dirty = true;
-					}
-				};
-				orbiter$1._orbiter = orbiter({
-					element: orbiter$1.element || document.body,
-					autoUpdate: false,
-					camera: proxyCamera,
-					position: proxyCamera.position,
-					maxDistance: camera.far * .9
-				});
-				orbiter$1._orbiter.updateCamera();
-				orbiter$1.distance = orbiter$1._orbiter.distance;
-				orbiter$1.lat = orbiter$1._orbiter.lat;
-				orbiter$1.lon = orbiter$1._orbiter.lon;
-				orbiter$1._orbiter.distanceCache = orbiter$1._orbiter.distance;
-				orbiter$1._orbiter.latCache = orbiter$1._orbiter.lat;
-				orbiter$1._orbiter.lonCache = orbiter$1._orbiter.lon;
-			}
-		} else if (camera.dirty) {
-			camera.dirty = false;
-			updateCameraProjection(camera, entity._transform);
-		}
 	},
 	update(entities, { frameIndex = 0 } = {}) {
 		for (let i = 0; i < entities.length; i++) {
@@ -918,12 +5466,207 @@ var camera_default$1 = ({ ctx }) => ({
 			if (entity.camera) {
 				if (!this.checkCamera(null, entity)) continue;
 				const camera = resolvedCamera(entity);
-				this.updateCameraEntity(entity);
+				const viewport = camera.viewport || getDefaultViewport(ctx);
+				updateCameraLens(camera, viewport);
+				updateCameraProjection(camera);
+				updateCameraView(camera, entity);
+				if (camera.culling) computeFrustum(camera);
 				updateCameraExposure(camera);
 				camera._temporalReset = temporalResets.delete(entity);
 				updateCameraViewProjection(camera);
-				updateCameraJitter(entity, frameIndex, entity.camera.viewport || getDefaultViewport(ctx));
+				updateCameraJitter(entity, frameIndex, viewport);
 			}
+		}
+	}
+});
+
+const CREATION_KEYS = /* @__PURE__ */ new Set([
+	"controller",
+	"element",
+	"pointer",
+	"keyboard",
+	"bindings",
+	"position",
+	"target",
+	"up"
+]);
+/** Deep for arrays, so in place edits of `distanceBounds` and such count. */
+function isEqual(a, b) {
+	if (!Array.isArray(a) || !Array.isArray(b)) return a === b;
+	if (a.length !== b.length) return false;
+	for (let i = 0; i < a.length; i++) if (!isEqual(a[i], b[i])) return false;
+	return true;
+}
+const copy = (value) => Array.isArray(value) ? value.map(copy) : value;
+/** Live lens view of a camera component, defaults applied. */
+const createLens = (camera) => ({
+	get type() {
+		return camera.projection === "orthographic" ? CameraType.Orthographic : CameraType.Perspective;
+	},
+	get aspect() {
+		return camera.aspect;
+	},
+	get fov() {
+		return camera.fov;
+	},
+	get size() {
+		return camera.bounds ? Math.abs(camera.bounds[3] - camera.bounds[2]) / 2 : camera.size;
+	},
+	get near() {
+		return camera.near;
+	},
+	get far() {
+		return camera.far;
+	}
+});
+const hasTarget = (controls) => "getTarget" in controls;
+function isMoved(a, b) {
+	for (let i = 0; i < a.length; i++) if (Math.abs(a[i] - b[i]) > 1e-6) return true;
+	return false;
+}
+/** Camera viewport as a fraction of the canvas, where input is accepted. */
+function viewportArea(out, camera, width, height) {
+	const { viewport } = camera;
+	if (viewport) {
+		out[0] = viewport[0] / width;
+		out[1] = viewport[1] / height;
+		out[2] = viewport[2] / width;
+		out[3] = viewport[3] / height;
+	} else {
+		out[0] = out[1] = 0;
+		out[2] = out[3] = 1;
+	}
+	return out;
+}
+/**
+* Controls system
+*
+* Runs before the transform system: writes the controller pose into
+* "transform.position", "transform.rotation" and "camera.zoom".
+*
+* Adds:
+*
+* - "_controls" to entities: the controller declared by the controls component
+*/
+var controls_default = ({ ctx }) => ({
+	type: "controls-system",
+	cache: {},
+	debug: false,
+	createControls(entity) {
+		const component = entity.controls;
+		const camera = entity.camera;
+		const transform = entity.transform;
+		const { element, pointer, keyboard, position, target, up, bindings } = component;
+		const settings = {};
+		for (const [key, value] of Object.entries(component)) if (!CREATION_KEYS.has(key)) settings[key] = copy(value);
+		const Controller = component.controller;
+		const controls = new Controller({
+			...settings,
+			lens: createLens(camera),
+			bindings,
+			up,
+			target,
+			position: position ?? transform.position
+		});
+		if (!target && !hasTarget(controls)) controls.setPose(controls.getPosition(create$2(), true), transform.rotation, false);
+		controls.zoomTo(camera.zoom, false).saveState();
+		const pointerManager = new PointerManager(element ?? ctx.canvas, pointer).enable();
+		let keyboardManager = null;
+		if (keyboard) {
+			const { target = globalThis, ...keyboardOptions } = keyboard;
+			keyboardManager = new KeyboardManager(target, keyboardOptions).enable();
+		}
+		controls.attach(pointerManager, keyboardManager);
+		return {
+			component,
+			controls,
+			pointer: pointerManager,
+			keyboard: keyboardManager,
+			settings,
+			position: [...transform.position],
+			rotation: [...transform.rotation],
+			zoom: camera.zoom
+		};
+	},
+	/**
+	* Follow the camera viewport and canvas size, unless the component sets its
+	* own `pointer.interactiveArea`.
+	*/
+	updateInteractiveArea(cached, camera) {
+		if (cached.component.pointer?.interactiveArea) return;
+		viewportArea(cached.pointer.interactiveArea, camera, ctx.width, ctx.height);
+	},
+	/**
+	* Resync the controller to a camera edited outside of it: transform position
+	* and rotation, or zoom.
+	*/
+	syncExternalEdits(cached, camera, position, rotation) {
+		const { controls } = cached;
+		if (isMoved(position, cached.position) || isMoved(rotation, cached.rotation)) controls.setPose(position, rotation, false);
+		if (camera.zoom !== cached.zoom) controls.zoomTo(camera.zoom, false);
+	},
+	disposeControls(cached) {
+		cached.controls.dispose();
+		cached.pointer.dispose();
+		cached.keyboard?.dispose();
+	},
+	updateSettings(cached) {
+		const { component } = cached;
+		let changed;
+		for (const key in component) {
+			const value = component[key];
+			if (CREATION_KEYS.has(key) || isEqual(value, cached.settings[key])) continue;
+			cached.settings[key] = copy(value);
+			changed ??= {};
+			changed[key] = value;
+		}
+		if (changed) cached.controls.set(changed);
+	},
+	update(entities, { deltaTime = 0 } = {}) {
+		for (let i = 0; i < entities.length; i++) {
+			const entity = entities[i];
+			let cached = this.cache[entity.id];
+			if (cached && cached.component !== entity.controls) {
+				this.disposeControls(cached);
+				delete this.cache[entity.id];
+				delete entity._controls;
+				cached = void 0;
+			}
+			if (!entity.controls || !entity.camera || !entity.transform) continue;
+			const camera = entity.camera;
+			const transform = entity.transform;
+			const position = transform.position ??= create$2();
+			const rotation = transform.rotation ??= create$3();
+			cached ??= this.cache[entity.id] = this.createControls(entity);
+			entity._controls = cached.controls;
+			const { controls } = cached;
+			this.updateSettings(cached);
+			this.updateInteractiveArea(cached, camera);
+			this.syncExternalEdits(cached, camera, position, rotation);
+			if (controls.update(deltaTime)) {
+				const { pose } = controls;
+				set$1(position, pose.position);
+				set(rotation, pose.orientation);
+				transform.dirty = true;
+				if (pose.zoom !== void 0) camera.zoom = pose.zoom;
+			}
+			set$1(cached.position, position);
+			set(cached.rotation, rotation);
+			cached.zoom = camera.zoom;
+		}
+	},
+	dispose(entities) {
+		if (entities) for (let i = 0; i < entities.length; i++) {
+			const entity = entities[i];
+			const cached = this.cache[entity.id];
+			if (!cached) continue;
+			this.disposeControls(cached);
+			delete this.cache[entity.id];
+			delete entity._controls;
+		}
+		else {
+			for (const cached of Object.values(this.cache)) this.disposeControls(cached);
+			this.cache = {};
 		}
 	}
 });
@@ -988,7 +5731,10 @@ const buffersPerContext = /* @__PURE__ */ new WeakMap();
 */
 const bufferCache = (ctx) => buffersPerContext.getOrInsertComputed(ctx, () => /* @__PURE__ */ new WeakSet());
 /** Element count pex-gpu will write for `data`: an array of vectors flattens. */
-const elementCount = (data) => ArrayBuffer.isView(data) ? data.length : data.length * (Array.isArray(data[0]) ? data[0].length : 1);
+const elementCount = (data) => {
+	if (ArrayBuffer.isView(data)) return data.length;
+	return data.length * (Array.isArray(data[0]) ? data[0].length : 1);
+};
 /**
 * Bytes pex-gpu writes per element, mirroring its coercion. A new index buffer
 * measures at the widest format its data could take: the format is settled by
@@ -1124,7 +5870,7 @@ var geometry_default$1 = ({ ctx }) => ({
 	updateBounds(geometry) {
 		const positions = getAttributeData(geometry.positions);
 		const offsets = geometry.offsets && getAttributeData(geometry.offsets);
-		const bounds = geometry.bounds ||= create$6();
+		const bounds = geometry.bounds ||= create$1();
 		if (offsets?.length) {
 			fromPoints(bounds, offsets);
 			fromPoints(TEMP_AABB, positions);
@@ -1910,102 +6656,67 @@ const getAreaLight = ({ areaLight, transform }) => {
 	}
 	return getQuadPositions({ size });
 };
-const getPerspectiveCamera = (camera) => {
-	const { fov, near, far, aspect } = camera;
-	const nearHalfHeight = Math.tan(fov / 2) * near;
-	const farHalfHeight = Math.tan(fov / 2) * far;
-	const nearHalfWidth = nearHalfHeight * aspect;
-	const farHalfWidth = farHalfHeight * aspect;
+const NDC_CORNERS = [
+	[-1, 1],
+	[1, 1],
+	[1, -1],
+	[-1, -1]
+];
+const unproject = ([x, y], m, depth = 1) => {
+	const w = m[3] * x + m[7] * y + m[11] * depth + m[15];
 	return [
-		...getPyramidEdgePositions({
-			sx: farHalfWidth,
-			sy: farHalfHeight,
-			sz: -far
-		}),
-		...pointsToLine([
-			[
-				-farHalfWidth,
-				farHalfHeight,
-				-far
-			],
-			[
-				farHalfWidth,
-				farHalfHeight,
-				-far
-			],
-			[
-				farHalfWidth,
-				-farHalfHeight,
-				-far
-			],
-			[
-				-farHalfWidth,
-				-farHalfHeight,
-				-far
-			],
-			[
-				-farHalfWidth,
-				farHalfHeight,
-				-far
-			]
-		]),
-		...pointsToLine([
-			[
-				-nearHalfWidth,
-				nearHalfHeight,
-				-near
-			],
-			[
-				nearHalfWidth,
-				nearHalfHeight,
-				-near
-			],
-			[
-				nearHalfWidth,
-				-nearHalfHeight,
-				-near
-			],
-			[
-				-nearHalfWidth,
-				-nearHalfHeight,
-				-near
-			],
-			[
-				-nearHalfWidth,
-				nearHalfHeight,
-				-near
-			]
-		])
+		(m[0] * x + m[4] * y + m[8] * depth + m[12]) / w,
+		(m[1] * x + m[5] * y + m[9] * depth + m[13]) / w,
+		(m[2] * x + m[6] * y + m[10] * depth + m[14]) / w
 	];
 };
-const getOrthographicCamera = (camera) => {
-	const { near, far, zoom, left, right, top, bottom, view } = camera;
-	let minX = (right + left) / 2 - (right - left) / (2 / zoom);
-	let maxX = (right + left) / 2 + (right - left) / (2 / zoom);
-	let maxY = (top + bottom) / 2 + (top - bottom) / (2 / zoom);
-	let minY = (top + bottom) / 2 - (top - bottom) / (2 / zoom);
-	if (view) {
-		const size = view.size;
-		const totalSize = view.totalSize;
-		const offset = view.offset;
-		const zoomW = 1 / zoom / (size[0] / totalSize[0]);
-		const zoomH = 1 / zoom / (size[1] / totalSize[1]);
-		const scaleW = (right - left) / size[0];
-		const scaleH = (top - bottom) / size[1];
-		minX += scaleW * (offset[0] / zoomW);
-		maxX = minX + scaleW * (size[0] / zoomW);
-		maxY -= scaleH * (offset[1] / zoomH);
-		minY = maxY - scaleH * (size[1] / zoomH);
-	}
-	return getBBoxPositionsList([[
-		minX,
-		maxY,
-		-near
-	], [
-		maxX,
-		minY,
+/**
+* Frustum edges unprojected from the projection matrix, so zoom, orthographic
+* bounds and view offsets are drawn as rendered.
+*/
+const getCamera = (camera) => {
+	const { projection, _inverseProjectionMatrix, near } = camera;
+	const orthographic = projection === "orthographic";
+	const far = Number.isFinite(camera.far) ? camera.far : FAR_ENOUGH;
+	const nearCorners = NDC_CORNERS.map((corner) => unproject(corner, _inverseProjectionMatrix));
+	const farCorners = nearCorners.map(([x, y]) => orthographic ? [
+		x,
+		y,
 		-far
-	]]);
+	] : [
+		x * far / near,
+		y * far / near,
+		-far
+	]);
+	return [
+		...farCorners.flatMap((corner, i) => [orthographic ? nearCorners[i] : [
+			0,
+			0,
+			0
+		], corner]),
+		...pointsToLine(nearCorners, true),
+		...pointsToLine(farCorners, true)
+	].map((point) => [...point]);
+};
+const VIEWFINDER_DEPTH = .999;
+const VIEWFINDER_CROSSHAIR_SIZE = .04;
+const VIEWFINDER_SAFE_AREAS = [.93, .9];
+const frameToViewNdc = ([x, y], { totalSize, size, offset }) => [((x + 1) * .5 * totalSize[0] - offset[0]) / size[0] * 2 - 1, 1 - ((1 - y) * .5 * totalSize[1] - offset[1]) / size[1] * 2];
+/**
+* Guides in frame coordinates (-1 to 1, y up), unprojected through the camera's
+* own projection so they land on the rendered frame. A view is a tile of a
+* larger frame: the guides frame the whole of it, not each tile.
+*/
+const getViewfinder = (camera, { crossHair, thirds, safeAreas }) => {
+	const { _inverseProjectionMatrix, aspect, view } = camera;
+	const lines = [];
+	if (crossHair) {
+		const size = VIEWFINDER_CROSSHAIR_SIZE;
+		lines.push([-.04 / aspect, 0], [size / aspect, 0], [0, -.04], [0, size]);
+	}
+	if (thirds) for (const t of [-1 / 3, 1 / 3]) lines.push([t, -1], [t, 1], [-1, t], [1, t]);
+	if (safeAreas) for (const scale of VIEWFINDER_SAFE_AREAS) lines.push(...pointsToLine(NDC_CORNERS.map(([x, y]) => [x * scale, y * scale]), true));
+	return lines.map((point) => unproject(view ? frameToViewNdc(point, view) : point, _inverseProjectionMatrix, VIEWFINDER_DEPTH));
 };
 const AXES_COLORS = [
 	[
@@ -2095,7 +6806,7 @@ const getGridLines = ({ size = 1, step = 10 } = {}) => {
 		return pointsToLine(Array.from({ length: subdivisions }, (_, l) => lerp([...a], b, l / (subdivisions - 1))));
 	});
 };
-const getGrid = (grid) => [...getGridLines(grid).flat(), ...getGridLines(grid).flat().map((p) => p.reverse())];
+const getGrid = (grid) => [...getGridLines(grid).flat(), ...getGridLines(grid).flat().map((p) => p.toReversed())];
 /** One flat typed array, or one array per vertex. */
 const isFlatArray = (data) => !Array.isArray(data[0]);
 const getVertexAttributeData = (geometry, attributeName) => {
@@ -2118,38 +6829,38 @@ const getVertexVector = (geometry, attributeName, size = .1, modelMatrix) => {
 	const isRotationsFlatArray = !!rotations && isFlatArray(rotations);
 	const lines = Array.from({ length: instances * positionCount * 2 });
 	let cellIndex = 0;
-	const offset = create();
+	const offset = create$2();
 	const scale = [
 		1,
 		1,
 		1
 	];
-	const rotation = create$2();
+	const rotation = create$3();
 	identity(TEMP_MAT4);
-	const worldPosition = create();
-	const vector = create();
+	const worldPosition = create$2();
+	const vector = create$2();
 	for (let i = 0; i < instances; i++) {
 		if (offsets) {
 			if (isOffsetsFlatArray) set$3(offset, 0, offsets, i);
-			else set(offset, offsets[i]);
+			else set$1(offset, offsets[i]);
 		}
 		if (scales) {
 			if (isScalesFlatArray) set$3(scale, 0, scales, i);
-			else set(scale, scales[i]);
+			else set$1(scale, scales[i]);
 		}
 		if (rotations) {
 			if (isRotationsFlatArray) set$4(rotation, 0, rotations, i);
-			else set$1(rotation, rotations[i]);
+			else set(rotation, rotations[i]);
 			fromQuat(TEMP_MAT4, rotation);
 		}
 		for (let j = 0; j < positionCount; j++) {
 			if (isPositionsFlatArray) set$3(worldPosition, 0, positions, j);
-			else set(worldPosition, positions[j]);
+			else set$1(worldPosition, positions[j]);
 			if (isAttributeFlatArray) set$3(vector, 0, attribute, j);
-			else set(vector, attribute[j]);
-			set(TEMP_VEC3, worldPosition);
-			addScaled(TEMP_VEC3, vector, size);
-			set(vector, TEMP_VEC3);
+			else set$1(vector, attribute[j]);
+			set$1(TEMP_VEC3$4, worldPosition);
+			addScaled(TEMP_VEC3$4, vector, size);
+			set$1(vector, TEMP_VEC3$4);
 			if (scales) {
 				worldPosition[0] *= scale[0];
 				worldPosition[1] *= scale[1];
@@ -2175,8 +6886,8 @@ const getVertexVector = (geometry, attributeName, size = .1, modelMatrix) => {
 	}
 	return lines;
 };
-const SKIN_MAT4 = create$1();
-const SKIN_PARENT_MAT4 = create$1();
+const SKIN_MAT4 = create$5();
+const SKIN_PARENT_MAT4 = create$5();
 const getPositionFromMat4 = (m) => [
 	m[12],
 	m[13],
@@ -2185,7 +6896,7 @@ const getPositionFromMat4 = (m) => [
 const getSkeleton = (skin, modelMatrix) => {
 	const positions = [];
 	set$2(TEMP_MAT4, modelMatrix);
-	invert(TEMP_MAT4);
+	invert$1(TEMP_MAT4);
 	const joints = skin.joints;
 	for (let i = 0; i < joints.length; i++) {
 		const joint = joints[i];
@@ -2193,10 +6904,10 @@ const getSkeleton = (skin, modelMatrix) => {
 		const parentMatrix = joint.transform?.parent?.entity?._transform?.modelMatrix;
 		if (jointMatrix && parentMatrix) {
 			set$2(SKIN_PARENT_MAT4, TEMP_MAT4);
-			mult(SKIN_PARENT_MAT4, parentMatrix);
+			mult$1(SKIN_PARENT_MAT4, parentMatrix);
 			positions.push(getPositionFromMat4(SKIN_PARENT_MAT4));
 			set$2(SKIN_MAT4, TEMP_MAT4);
-			mult(SKIN_MAT4, jointMatrix);
+			mult$1(SKIN_MAT4, jointMatrix);
 			positions.push(getPositionFromMat4(SKIN_MAT4));
 		}
 	}
@@ -2221,14 +6932,14 @@ var helper_default = () => ({
 			})
 		}),
 		entity_default({
-			name: `helper-no-depth-${cacheId}`,
+			name: `helper-overlay-${cacheId}`,
 			transform: transform_default(),
 			geometry: createHelperGeometry(),
 			material: material_default({
 				type: "line",
 				lineWidth: 1,
 				perspectiveScaling: false,
-				depthWriteEnabled: false,
+				depthWriteEnabled: true,
 				depthCompare: "always"
 			})
 		}),
@@ -2241,7 +6952,7 @@ var helper_default = () => ({
 				lineWidth: 1,
 				perspectiveScaling: false,
 				depthWriteEnabled: true,
-				depthBias: -16,
+				depthBias: 16,
 				depthBiasSlopeScale: 0
 			})
 		})
@@ -2272,9 +6983,9 @@ var helper_default = () => ({
 	update(entities, { renderView, renderEngine }) {
 		const cacheId = renderView.cameraEntity.id;
 		const helperEntities = this.cache[cacheId] ||= this.getEntities(cacheId);
-		const [{ geometry: geomBuilder }, { geometry: geomNoDepthBuilder }, { geometry: geomBiasedBuilder }] = helperEntities;
+		const [{ geometry: geomBuilder }, { geometry: geomOverlayBuilder }, { geometry: geomBiasedBuilder }] = helperEntities;
 		geomBuilder.reset();
-		geomNoDepthBuilder.reset();
+		geomOverlayBuilder.reset();
 		geomBiasedBuilder.reset();
 		for (let i = 0; i < entities.length; i++) {
 			const entity = entities[i];
@@ -2288,14 +6999,17 @@ var helper_default = () => ({
 					if (entity.geometry[helper.attribute]) this.addToBuilder(geomBuilder, getVertexVector(entity.geometry, helper.attribute, helper.size, modelMatrix), helper.color, lineWidth * .2);
 				}
 			}
-			if (entity.skin && entity.skeletonHelper) this.addToBuilder(geomNoDepthBuilder, getSkeleton(entity.skin, modelMatrix), entity.skeletonHelper.color, lineWidth, modelMatrix);
+			if (entity.skin && entity.skeletonHelper) this.addToBuilder(geomOverlayBuilder, getSkeleton(entity.skin, modelMatrix), entity.skeletonHelper.color, lineWidth, modelMatrix);
 			if (entity.lightHelper) {
 				if (entity.directionalLight) this.addToBuilder(geomBuilder, getDirectionalLight(entity), entity.directionalLight.color, lineWidth, modelMatrix);
 				if (entity.pointLight) this.addToBuilder(geomBuilder, getPointLight(entity.pointLight), entity.pointLight.color, lineWidth, modelMatrix);
 				if (entity.spotLight) this.addToBuilder(geomBuilder, getSpotLight(entity.spotLight), entity.spotLight.color, lineWidth, modelMatrix);
 				if (entity.areaLight) this.addToBuilder(geomBuilder, getAreaLight(entity), entity.areaLight.color, lineWidth, modelMatrix);
 			}
-			if (entity.cameraHelper && entity.camera && renderView.camera !== entity.camera) this.addToBuilder(geomBuilder, entity.camera.projection === "orthographic" ? getOrthographicCamera(entity.camera) : getPerspectiveCamera(entity.camera), entity.cameraHelper.color, lineWidth, modelMatrix);
+			if (entity.cameraHelper && entity.camera?._inverseProjectionMatrix) {
+				if (renderView.camera === entity.camera) this.addToBuilder(geomOverlayBuilder, getViewfinder(entity.camera, entity.cameraHelper), entity.cameraHelper.color, lineWidth * .5, modelMatrix);
+				else this.addToBuilder(geomBuilder, getCamera(entity.camera), entity.cameraHelper.color, lineWidth, modelMatrix);
+			}
 			if (entity.gridHelper) this.addToBuilder(geomBuilder, getGrid(entity.gridHelper), entity.gridHelper.color, lineWidth, modelMatrix);
 			if (entity.axesHelper) this.addToBuilder(geomBiasedBuilder, AXES_POSITIONS.map((p) => [...p]), AXES_COLORS.map((p) => [...p]), lineWidth, modelMatrix);
 		}
@@ -2343,6 +7057,12 @@ const Z_UP_4 = Object.freeze([
 	0
 ]);
 const getInvSqrFalloff = (range) => Number.isFinite(range) && range > 0 ? 1 / (range * range) : 0;
+const setHalfColumn = (out, matrix, column) => {
+	out[0] = matrix[column * 4] * .5;
+	out[1] = matrix[column * 4 + 1] * .5;
+	out[2] = matrix[column * 4 + 2] * .5;
+	return out;
+};
 /**
 * Light system
 *
@@ -2354,23 +7074,24 @@ const getInvSqrFalloff = (range) => Number.isFinite(range) && range > 0 ? 1 / (r
 * - "_intensity" to every light component: the authored intensity converted to
 *   the unit the shaders integrate (see utils.ts)
 * - "_invSqrFalloff" to point and spot light components
+* - "_halfExtentX" and "_halfExtentY" to area light components
 */
 var light_default = () => ({
 	type: "light-system",
 	updateLight(light, transform) {
-		light._viewMatrix ??= create$1();
+		light._viewMatrix ??= create$5();
 		if (!transform) return;
-		light._direction ??= create();
+		light._direction ??= create$2();
 		set$5(TEMP_VEC4, Z_UP_4);
 		multMat4$1(TEMP_VEC4, transform.modelMatrix);
-		set(light._direction, TEMP_VEC4);
+		set$1(light._direction, TEMP_VEC4);
 		normalize$1(light._direction);
 		add(TEMP_VEC4, transform.worldPosition);
 		lookAt(light._viewMatrix, transform.worldPosition, TEMP_VEC4, Y_UP);
 	},
 	update(entities) {
 		for (let i = 0; i < entities.length; i++) {
-			const { ambientLight, directionalLight, spotLight, pointLight, areaLight, transform, _transform } = entities[i];
+			const { ambientLight, directionalLight, spotLight, pointLight, areaLight, _transform } = entities[i];
 			if (ambientLight) ambientLight._intensity = ambientLight.intensity;
 			if (directionalLight) {
 				this.updateLight(directionalLight, _transform);
@@ -2383,8 +7104,12 @@ var light_default = () => ({
 			}
 			if (areaLight) {
 				this.updateLight(areaLight, _transform);
-				const scale = transform?.scale;
-				areaLight._intensity = areaPowerToLuminance(areaLight.intensity, scale?.[0] ?? 1, scale?.[1] ?? 1, areaLight.disk, areaLight.doubleSided);
+				const { modelMatrix } = _transform;
+				areaLight._halfExtentX ??= create$2();
+				areaLight._halfExtentY ??= create$2();
+				const halfExtentX = setHalfColumn(areaLight._halfExtentX, modelMatrix, 0);
+				const halfExtentY = setHalfColumn(areaLight._halfExtentY, modelMatrix, 1);
+				areaLight._intensity = areaPowerToLuminance(areaLight.intensity, 2 * length(halfExtentX), 2 * length(halfExtentY), areaLight.disk, areaLight.doubleSided);
 			}
 			if (pointLight) {
 				this.updateLight(pointLight);
@@ -2395,32 +7120,33 @@ var light_default = () => ({
 	}
 });
 
+function blendScalar(source, targets, index, weights) {
+	let attribute = source;
+	for (let j = 0; j < targets.length; j++) attribute += targets[j][index] * weights[j];
+	return attribute;
+}
+function blendVector(source, targets, index, weights) {
+	const attribute = [
+		source[0],
+		source[1],
+		source[2]
+	];
+	for (let j = 0; j < targets.length; j++) {
+		const target = targets[j][index];
+		const weight = weights[j];
+		attribute[0] += target[0] * weight;
+		attribute[1] += target[1] * weight;
+		attribute[2] += target[2] * weight;
+	}
+	return attribute;
+}
 function updateMorph(morph) {
 	const current = morph.current ??= {};
 	const weights = morph.weights ?? [];
 	Object.keys(morph.sources).forEach((key) => {
 		const sourceAttributes = morph.sources[key];
 		const targetAttributes = morph.targets[key];
-		current[key] = sourceAttributes.map((source, i) => {
-			if (typeof source === "number") {
-				let attribute = source;
-				for (let j = 0; j < targetAttributes.length; j++) attribute += targetAttributes[j][i] * weights[j];
-				return attribute;
-			}
-			const attribute = [
-				source[0],
-				source[1],
-				source[2]
-			];
-			for (let j = 0; j < targetAttributes.length; j++) {
-				const target = targetAttributes[j][i];
-				const weight = weights[j];
-				attribute[0] += target[0] * weight;
-				attribute[1] += target[1] * weight;
-				attribute[2] += target[2] * weight;
-			}
-			return attribute;
-		});
+		current[key] = sourceAttributes.map((source, i) => typeof source === "number" ? blendScalar(source, targetAttributes, i, weights) : blendVector(source, targetAttributes, i, weights));
 	});
 }
 /** Morph system */
@@ -2442,10 +7168,19 @@ var morph_default$1 = () => ({
 	}
 });
 
+/**
+* Ambient light
+*
+* `light.color.w` is luminance (cd/m²), matching the image based lighting it
+* stands in for: an environment of uniform luminance L irradiates a surface
+* with πL, and the Lambertian 1/π cancels it back to L.
+*
+* Requires `encodeDecode`.
+*
+* @type {string}
+* @alias module:shaders.lightAmbient
+*/
 var light_ambient_default = `
-// color.w is luminance (cd/m²), matching the image based lighting it stands in
-// for: an environment of uniform luminance L irradiates a surface with πL, and
-// the Lambertian 1/π cancels it back to L.
 fn EvaluateAmbientLight(data: ptr<function, PBRData>, light: SceneLight, ao: f32) {
   var lightColor = decode(light.color, SRGB).xyz;
   lightColor *= light.color.w;
@@ -2453,6 +7188,24 @@ fn EvaluateAmbientLight(data: ptr<function, PBRData>, light: SceneLight, ao: f32
 }
 `;
 
+/**
+* Directional light
+*
+* `shadowPos` applies the normal-offset bias in world space before projection,
+* so it doesn't depend on the camera. An orthographic frustum's height doesn't
+* depend on distance: `texelWorldSize` is `2 / projectionMatrix[1][1]` over the
+* map size.
+*
+* `lightUV` flips y: clip space y points up, texture v points down.
+*
+* `dzDuv` is computed before the `castShadows` branch: the receiver-plane bias
+* uses screen-space derivatives, which need uniform control flow.
+*
+* Requires `direct` and `shadowing`.
+*
+* @type {string}
+* @alias module:shaders.lightDirectional
+*/
 var light_directional_default = `
 fn EvaluateDirectionalLight(
   data: ptr<function, PBRData>,
@@ -2460,8 +7213,6 @@ fn EvaluateDirectionalLight(
   positionWorld: vec3f,
   fragCoord: vec2f
 ) {
-  // Camera-independent normal-offset bias before projection. Orthographic frustum
-  // height is distance-independent: 2/projection[1][1] over the map size.
   let NdotL = dot(data.normalWorld, -light.direction);
   let texelWorldSize = 2.0 / (abs(light.projectionMatrix[1][1]) * light.shadowMapSize.y);
   let shadowPos = normalOffsetBias(positionWorld, data.normalWorld, NdotL, texelWorldSize);
@@ -2469,13 +7220,10 @@ fn EvaluateDirectionalLight(
   let lightViewPosition = light.viewMatrix * vec4f(shadowPos, 1.0);
   let lightDeviceCoordsPosition = light.projectionMatrix * lightViewPosition;
   let lightDeviceCoordsPositionNormalized = lightDeviceCoordsPosition.xyz / lightDeviceCoordsPosition.w;
-  // WebGPU texture origin is top-left, so flip v relative to clip space.
   let lightUV = vec2f(
     lightDeviceCoordsPositionNormalized.x * 0.5 + 0.5,
     0.5 - lightDeviceCoordsPositionNormalized.y * 0.5,
   );
-  // Computed here (uniform control flow) so the receiver-plane bias can use
-  // screen-space derivatives; the shadow lookup below is behind a branch.
   let dzDuv = depthGradient(lightUV, lightDeviceCoordsPositionNormalized.z);
 
   var illuminated = 1.0;
@@ -2505,6 +7253,18 @@ fn EvaluateDirectionalLight(
 }
 `;
 
+/**
+* Point light
+*
+* `compare` is the receiver's distance to the light normalized by `far`, as the
+* shadow cube map stores normalized radial distance. `depthBiasNormalized` is
+* relative to `far` too, so it scales with the scene.
+*
+* Requires `direct`.
+*
+* @type {string}
+* @alias module:shaders.lightPoint
+*/
 var light_point_default = `
 fn EvaluatePointLight(
   data: ptr<function, PBRData>,
@@ -2515,9 +7275,6 @@ fn EvaluatePointLight(
 
   var illuminated = 1.0;
   if (light.castShadows != 0u) {
-    // The cube stores normalized radial distance from the light; compare the
-    // receiver's own normalized distance. The bias is a relative epsilon
-    // (scales with far), so it stays scene-adaptive.
     let compare = length(positionToLightWorld) / light.far - light.depthBiasNormalized;
 
     illuminated = sampleShadowMapCube(
@@ -2544,6 +7301,24 @@ fn EvaluatePointLight(
 }
 `;
 
+/**
+* Spot light
+*
+* `shadowPos` applies the normal-offset bias in world space before projection,
+* so it doesn't depend on the camera. `texelWorldSize` is the perspective
+* frustum width at the receiver over the map size: `2 * receiverDist *
+* tan(halfFovY) / size`, with `tan(halfFovY) = 1 / projectionMatrix[1][1]`.
+*
+* `lightUV` flips y: clip space y points up, texture v points down.
+*
+* `dzDuv` is computed before the `castShadows` branch: the receiver-plane bias
+* uses screen-space derivatives, which need uniform control flow.
+*
+* Requires `direct` and `shadowing`.
+*
+* @type {string}
+* @alias module:shaders.lightSpot
+*/
 var light_spot_default = `
 fn EvaluateSpotLight(
   data: ptr<function, PBRData>,
@@ -2551,9 +7326,6 @@ fn EvaluateSpotLight(
   positionWorld: vec3f,
   fragCoord: vec2f
 ) {
-  // Camera-independent normal-offset bias before projection. texelWorldSize is
-  // the perspective frustum width at the receiver over the map size:
-  // 2·dist·tan(halfFovY)/size, with tan(halfFovY) = 1/projection[1][1].
   let L = normalize(light.position - positionWorld);
   let NdotL = dot(data.normalWorld, L);
   let receiverDist = -(light.viewMatrix * vec4f(positionWorld, 1.0)).z;
@@ -2563,13 +7335,10 @@ fn EvaluateSpotLight(
   let lightViewPosition = light.viewMatrix * vec4f(shadowPos, 1.0);
   let lightDeviceCoordsPosition = light.projectionMatrix * lightViewPosition;
   let lightDeviceCoordsPositionNormalized = lightDeviceCoordsPosition.xyz / lightDeviceCoordsPosition.w;
-  // WebGPU texture origin is top-left, so flip v relative to clip space.
   let lightUV = vec2f(
     lightDeviceCoordsPositionNormalized.x * 0.5 + 0.5,
     0.5 - lightDeviceCoordsPositionNormalized.y * 0.5,
   );
-  // Computed here (uniform control flow) so the receiver-plane bias can use
-  // screen-space derivatives; the shadow lookup below is behind a branch.
   let dzDuv = depthGradient(lightUV, lightDeviceCoordsPositionNormalized.z);
 
   var illuminated = 1.0;
@@ -2611,6 +7380,29 @@ fn EvaluateSpotLight(
 }
 `;
 
+/**
+* Area light
+*
+* Real-Time Polygonal-Light Shading with Linearly Transformed Cosines. Eric
+* Heitz, Jonathan Dupuy, Stephen Hill and David Neubelt. ACM Transactions on
+* Graphics (Proceedings of ACM SIGGRAPH 2016) 35(4), 2016. Project page:
+* https://eheitzresearch.wordpress.com/415-2/
+*
+* `lightUV` flips y: clip space y points up, texture v points down.
+*
+* `dzDuv` is computed before the `castShadows` branch: the receiver-plane bias
+* uses screen-space derivatives, which need uniform control flow.
+*
+* `light.color.w` is luminance (cd/m²), derived by pex-renderer from the
+* light's luminous power. The linearly transformed cosines integrate against an
+* emitter of unit luminance, so it scales both lobes: `spec` already carries
+* the split-sum DFG from the LUT, `diff` is the form factor.
+*
+* Requires `encodeDecode`, `math.random`, `math.saturate` and `shadowing`.
+*
+* @type {string}
+* @alias module:shaders.lightArea
+*/
 var light_area_default = `
 const clipless = false;
 const groundTruth = false;
@@ -3189,13 +7981,10 @@ fn EvaluateAreaLight(
   let lightViewPosition = light.viewMatrix * vec4f(positionWorld, 1.0);
   let lightDeviceCoordsPosition = light.projectionMatrix * lightViewPosition;
   let lightDeviceCoordsPositionNormalized = lightDeviceCoordsPosition.xyz / lightDeviceCoordsPosition.w;
-  // WebGPU texture origin is top-left, so flip v relative to clip space.
   let lightUV = vec2f(
     lightDeviceCoordsPositionNormalized.x * 0.5 + 0.5,
     0.5 - lightDeviceCoordsPositionNormalized.y * 0.5,
   );
-  // Computed here (uniform control flow) so the receiver-plane bias can use
-  // screen-space derivatives; the shadow lookup below is behind a branch.
   let dzDuv = depthGradient(lightUV, lightDeviceCoordsPositionNormalized.z);
 
   var illuminated = 1.0;
@@ -3221,8 +8010,8 @@ fn EvaluateAreaLight(
     let V = -normalize(pos - cameraPosition);
     let roughness = data.roughness;
 
-    let ex = multQuat(vec3f(1.0, 0.0, 0.0), light.rotation) * light.size.x;
-    let ey = multQuat(vec3f(0.0, 1.0, 0.0), light.rotation) * light.size.y;
+    let ex = light.halfExtentX;
+    let ey = light.halfExtentY;
 
     var points: array<vec3f, 4>;
     points[0] = light.position - ex + ey;
@@ -3279,16 +8068,26 @@ fn EvaluateAreaLight(
 
     diff *= (1.0 - data.transmission);
 
-    // The linearly transformed cosines integrate against an emitter of unit
-    // luminance, so color.w — the luminance systems/light.ts derived from the
-    // light's luminous power — scales both lobes. The specular term already
-    // carries the split-sum DFG from the LUT, the diffuse one is the form factor.
     let lightColor = decode(light.color, SRGB).xyz * (light.color.w * illuminated);
     data.directColor += lightColor * (data.diffuseColor * diff + spec);
   }
 }
 `;
 
+/**
+* Percentage-closer filtering on depth textures using a comparison sampler.
+* textureSampleCompareLevel does the depth test (and 2x2 hardware filtering
+* with a linear comparison sampler) at an explicit LOD, so it is safe in
+* non-uniform control flow (unlike textureSampleCompare). `compare` is the
+* receiver's clip-space [0, 1] depth in the light's projection.
+*
+* Maps are array layers rather than dedicated textures, so every entry point
+* takes the layer alongside the binding. A layer's edges are the texture's
+* edges, so clamp-to-edge still bounds the kernel exactly as a dedicated map
+* would — which is why filtering needs no gutter handling here.
+*
+* @private
+*/
 const PCF = `
 fn texture2DCompare(depths: texture_depth_2d_array, depthSampler: sampler_comparison, layer: u32, uv: vec2f, compare: f32) -> f32 {
   return textureSampleCompareLevel(depths, depthSampler, uv, layer, compare);
@@ -3314,17 +8113,23 @@ fn PCF5x5(depths: texture_depth_2d_array, depthSampler: sampler_comparison, laye
   return result / 25.0;
 }
 `;
+/**
+* `textureCubeCompare` uses a regular sampler and compares manually: cube depth
+* maps have no textureLoad, so PCSS's blocker search needs raw reads through
+* the same binding. Lit (1) when the receiver's depth is nearer than (<=) the
+* stored occluder depth.
+*
+* `sampleOffsetDirections`:
+* https://learnopengl.com/Advanced-Lighting/Shadows/Point-Shadows
+*
+* @private
+*/
 const PCFCube = `
-// Cube depth maps use a regular sampler (textureLoad is unavailable on cubes, so
-// PCSS's blocker search needs raw reads); the compare is done manually. Lit (1)
-// when the receiver's depth is nearer than (<=) the stored occluder depth.
 fn textureCubeCompare(depths: texture_depth_cube_array, depthSampler: sampler, layer: u32, direction: vec3f, compare: f32) -> f32 {
-  // Depth textures take an integer mip level (no mip interpolation).
   let depth = textureSampleLevel(depths, depthSampler, direction, layer, 0);
   return step(compare, depth);
 }
 
-// https://learnopengl.com/Advanced-Lighting/Shadows/Point-Shadows
 const sampleOffsetDirections = array<vec3f, 20>(
   vec3f(1, 1, 1), vec3f(1, -1, 1), vec3f(-1, -1, 1), vec3f(-1, 1, 1),
   vec3f(1, 1, -1), vec3f(1, -1, -1), vec3f(-1, -1, -1), vec3f(-1, 1, -1),
@@ -3342,6 +8147,34 @@ fn PCFCube(depths: texture_depth_cube_array, depthSampler: sampler, layer: u32, 
 }
 `;
 
+/**
+* Percentage-Closer Soft Shadows (PCSS) Papers:
+*
+* - https://developer.download.nvidia.com/shaderlibrary/docs/shadow_PCSS.pdf
+* - https://www.gamedevs.org/uploads/advanced-soft-shadow-mapping-techniques.pdf
+*
+* Depth-texture variant: the blocker search reads raw depth (textureLoad for
+* 2D, textureSampleLevel for cubes) and the penumbra filter uses the comparison
+* sampler (2D) or manual compare (cube). Depth bias is applied by the shadow
+* pass rasterizer (slope-scaled), so no shader-side slope bias is needed here.
+*
+* `vogelDiskSample` is a golden-angle spiral on the unit disk that stays evenly
+* distributed for any sample count. A fixed table only distributes evenly at
+* its full length: a shorter blocker search (first N of a longer table)
+* clusters toward the centre and never reaches the disk edge, under-sampling
+* the wide search footprint of a perspective light and biasing the blocker
+* average. `phase` rotates the whole spiral: per-pixel noise decorrelates
+* neighbours so the kernel dithers instead of banding.
+*
+* `depthGradient` is the receiver-plane depth bias: it solves d(depth)/d(uv)
+* from screen-space derivatives of the light-space (uv, depth), so the shadow
+* compare tracks the receiver's own slope across the filter kernel. Without it
+* a surface tilted in light space self-shadows (its up-slope neighbours read as
+* occluders). Must be called in uniform control flow (uses derivatives). Shadow
+* Mapping: GPU-based Tips and Techniques, p41.
+*
+* @private
+*/
 const PCSSCommon = `
 override PCSS_BLOCKER_SEARCH_NUM_SAMPLES: i32 = 25;
 override PCSS_PCF_NUM_SAMPLES: i32 = 64;
@@ -3351,13 +8184,6 @@ fn interleavedGradientNoise(fragCoord: vec2f) -> f32 {
   return fract(magic.z * fract(dot(fragCoord, magic.xy)));
 }
 
-// Vogel disk sample on the unit disk: a golden-angle spiral that stays evenly
-// distributed for ANY sample count. A fixed table only distributes evenly at its
-// full length, so a shorter blocker search (first N of a longer table) clusters
-// toward the centre and never reaches the disk edge — under-sampling the wide
-// search footprint of a perspective light and biasing the blocker average.
-// "phase" rotates the whole spiral; feeding it per-pixel noise decorrelates
-// neighbours so the kernel dithers instead of banding.
 fn vogelDiskSample(i: i32, count: i32, phase: f32) -> vec2f {
   let GOLDEN_ANGLE = 2.399963229728653;
   let radius = sqrt((f32(i) + 0.5) / f32(count));
@@ -3365,12 +8191,6 @@ fn vogelDiskSample(i: i32, count: i32, phase: f32) -> vec2f {
   return vec2f(radius * cos(theta), radius * sin(theta));
 }
 
-// Receiver-plane depth bias: solve d(depth)/d(uv) from screen-space derivatives
-// of the light-space (uv, depth), so the shadow compare tracks the receiver's
-// own slope across the filter kernel. Without it a surface tilted in light space
-// self-shadows (its up-slope neighbours read as occluders). Must be called in
-// uniform control flow (uses derivatives). Shadow Mapping: GPU-based Tips and
-// Techniques, p41.
 fn depthGradient(uv: vec2f, z: f32) -> vec2f {
   let dx = vec3f(dpdx(uv), dpdx(z));
   let dy = vec3f(dpdy(uv), dpdy(z));
@@ -3384,6 +8204,31 @@ fn depthGradient(uv: vec2f, z: f32) -> vec2f {
   ) / det;
 }
 `;
+/**
+* `PCSSFindBlocker2D` and `PCSSPCFFilter2D` clamp the receiver-plane bias to
+* `min(0, ·)` so it only cancels up-slope self-shadowing: a depth bias must
+* reject self-shadowing, never accept more occluders. The unclamped form runs
+* past the far plane on the down-slope side of a large perspective search and
+* counts the background as a blocker, collapsing the penumbra to a hard edge.
+*
+* `receiverDepth` is linear eye-space distance from the light (the paper's z),
+* which PCSS works in.
+*
+* `searchWidthUV` is the light's footprint on the shadow map: constant for a
+* parallel (orthographic) light, foreshortened by distance for a perspective
+* one.
+*
+* `filterRadiusUV` grows with the blocker→receiver separation:
+*
+* - Parallel light (sun): linearly, at a constant rate set by the light's angular
+*   size. Normalizing by frustum depth keeps softness independent of the
+*   (auto-fit) shadow camera placement, and avoids the distance-to-apex
+*   division that only applies to perspective.
+* - Perspective light: NVIDIA PCSS, similar triangles about the apex, projected
+*   to the near plane where `radiusUV` is measured.
+*
+* @private
+*/
 const PCSS = `
 fn PCSSFindBlocker2D(
   depths: texture_depth_2d_array,
@@ -3405,11 +8250,6 @@ fn PCSSFindBlocker2D(
     let offset = vogelDiskSample(i, PCSS_BLOCKER_SEARCH_NUM_SAMPLES, phase) * searchWidthUV;
     let coord = vec2i(clamp((uv + offset) * size, vec2f(0.0), maxCoord));
     let depth = textureLoad(depths, coord, layer, 0);
-    // Receiver-plane bias, clamped so it can only tighten the test (min(0, ·)): a
-    // depth bias must reject self-shadowing, never accept more occluders. The
-    // unclamped form runs past the far plane on the down-slope side of a large
-    // perspective search and counts the background as a blocker, collapsing the
-    // penumbra to a hard edge.
     if (depth < compare + min(0.0, dot(dzDuv, offset))) {
       *blockerSum += linearizeDepthZO(depth, near, far, ortho);
       *numBlockers += 1.0;
@@ -3430,8 +8270,6 @@ fn PCSSPCFFilter2D(
   var result = 0.0;
   for (var i = 0; i < PCSS_PCF_NUM_SAMPLES; i++) {
     let offset = vogelDiskSample(i, PCSS_PCF_NUM_SAMPLES, phase) * filterRadiusUV;
-    // One-sided receiver-plane bias (see PCSSFindBlocker2D): only cancel up-slope
-    // self-shadowing, never darken the down-slope side or the background.
     result += texture2DCompare(depths, depthSampler, layer, uv + offset, compare + min(0.0, dot(dzDuv, offset)));
   }
   return result / f32(PCSS_PCF_NUM_SAMPLES);
@@ -3451,16 +8289,11 @@ fn PCSS(
   ortho: bool,
   fragCoord: vec2f
 ) -> f32 {
-  // Per-pixel rotation of the sampling spiral: decorrelates neighbours so the
-  // penumbra dithers rather than bands.
   let phase = interleavedGradientNoise(fragCoord) * TWO_PI;
 
-  // PCSS works in linear eye-space distance from the light (the paper's z).
   let receiverDepth = linearizeDepthZO(compare, near, far, ortho);
 
-  // STEP 1: blocker search (raw depth). The search region is the light's
-  // footprint on the shadow map: constant for a parallel (orthographic) light,
-  // foreshortened by distance for a perspective one.
+  // STEP 1: blocker search (raw depth)
   let searchWidthUV = select(
     radiusUV * (receiverDepth - near) / receiverDepth,
     radiusUV,
@@ -3476,18 +8309,12 @@ fn PCSS(
   }
   let avgBlockerDepth = blockerSum / numBlockers;
 
-  // STEP 2: penumbra size. The blocker→receiver separation drives the softness.
+  // STEP 2: penumbra size
   let separation = max(receiverDepth - avgBlockerDepth, 0.0);
   var filterRadiusUV: vec2f;
   if (ortho) {
-    // Parallel light (sun): the penumbra grows linearly with separation at a
-    // constant rate set by the light's angular size. Normalizing by frustum depth
-    // keeps softness independent of the (auto-fit) shadow camera placement, and
-    // avoids the distance-to-apex division that only applies to perspective.
     filterRadiusUV = (separation / max(far - near, 1e-4)) * radiusUV;
   } else {
-    // Perspective light: NVIDIA PCSS — similar triangles about the apex, projected
-    // to the near plane where radiusUV is measured.
     let penumbra = separation / max(avgBlockerDepth, 1e-4);
     filterRadiusUV = penumbra * radiusUV * (near / receiverDepth);
   }
@@ -3496,6 +8323,19 @@ fn PCSS(
   return PCSSPCFFilter2D(depths, depthSampler, layer, uv, compare, dzDuv, phase, filterRadiusUV);
 }
 `;
+/**
+* `T` and `B` form a tangent basis perpendicular to the sampling direction, so
+* the disk offsets stay tangent to the cube regardless of the face sampled.
+*
+* `angularLightSize` is the light disk's angular size seen from the receiver
+* (world radius over distance), as `compare` is the receiver's radial distance
+* normalized by `far`.
+*
+* `penumbra` uses similar triangles about the light: `far` cancels in the
+* normalized-distance ratio.
+*
+* @private
+*/
 const PCSSCube = `
 fn PCSSFindBlockerCube(
   depths: texture_depth_cube_array,
@@ -3554,14 +8394,10 @@ fn PCSSCube(
   let phase = interleavedGradientNoise(fragCoord) * TWO_PI;
   let dir = normalize(direction);
 
-  // Tangent basis perpendicular to the sampling direction so the disk offsets stay
-  // tangent to the cube regardless of the face being sampled.
   let up = select(vec3f(0.0, 1.0, 0.0), vec3f(1.0, 0.0, 0.0), abs(dir.y) > 0.999);
   let T = normalize(cross(up, dir));
   let B = cross(dir, T);
 
-  // Angular size of the light disk as seen from the receiver (world radius over
-  // distance); compare is the receiver's radial distance normalized by far.
   let angularLightSize = radius / max(compare * far, 1e-4);
 
   // STEP 1: blocker search
@@ -3574,8 +8410,7 @@ fn PCSSCube(
   }
   let avgBlockerDepth = blockerSum / numBlockers;
 
-  // STEP 2: penumbra size (similar triangles about the light; far cancels in the
-  // normalized-distance ratio).
+  // STEP 2: penumbra size
   let penumbra = max(compare - avgBlockerDepth, 0.0) / max(avgBlockerDepth, 1e-4);
   let filterRadius = penumbra * angularLightSize;
 
@@ -3584,19 +8419,37 @@ fn PCSSCube(
 }
 `;
 
+/**
+* Shadowing
+*
+* Depth textures sampled with a comparison sampler (2D) for hardware PCF, or a
+* regular sampler (cube, manual compare). Slope-scaled depth bias is applied by
+* the shadow pass rasterizer, not here. Includes PCF and PCSS.
+*
+* `compare` is the receiver's clip-space [0, 1] depth in the light projection
+* for `getShadow`, and its normalized radial distance for `getPunctualShadow`.
+* Outside the shadow frustum (uv or `compare` beyond [0, 1]) there is no
+* occluder information: both treat the receiver as lit.
+*
+* `normalOffsetBias` shifts the shadow lookup off the receiver along its world
+* normal by a few shadow texels before projecting into the light.
+* `texelWorldSize` is one shadow texel in world units at the receiver. Needing
+* no screen-space derivatives, it stays valid where the _camera_ grazes the
+* receiver, which is where the receiver-plane bias degenerates and acne
+* appears. The offset grows as the _light_ direction gets tangent, as there's a
+* larger depth slope to hide.
+*
+* Requires `depthRead` and `math.TWO_PI`.
+*
+* @type {string}
+* @alias module:shaders.shadowing
+*/
 var shadowing_default = `
 ${PCSSCommon}
 
 override SHADOW_QUALITY: i32 = 3;
 override SHADOW_NORMAL_OFFSET: f32 = 2.0;
 
-// Normal-offset bias: shift the shadow lookup off the receiver surface along its
-// world normal by a few shadow texels before projecting into the light. It needs
-// no screen-space derivatives, so unlike the receiver-plane bias it stays valid
-// where the *camera* grazes the receiver — exactly where that derivative-based
-// bias degenerates and acne appears. The offset grows as the *light* direction
-// gets tangent (larger depth slope to hide). texelWorldSize is one shadow texel
-// in world units at the receiver.
 fn normalOffsetBias(positionWorld: vec3f, normalWorld: vec3f, NdotL: f32, texelWorldSize: f32) -> vec3f {
   let slope = clamp(1.0 - NdotL, 0.0, 1.0);
   return positionWorld + normalWorld * (texelWorldSize * SHADOW_NORMAL_OFFSET * (1.0 + slope));
@@ -3619,8 +8472,6 @@ fn getShadow(
   ortho: bool,
   fragCoord: vec2f
 ) -> f32 {
-  // SHADOW_QUALITY is an override (uniform across the draw), so branching on it
-  // alone keeps derivative-free comparison sampling out of non-uniform flow.
   var result = 1.0;
   if (SHADOW_QUALITY == 1 || SHADOW_QUALITY == 2) {
     result = texture2DCompare(depths, depthSampler, layer, uv, compare);
@@ -3632,8 +8483,6 @@ fn getShadow(
     result = PCSS(depths, depthSampler, layer, size, uv, compare, near, far, radiusUV, dzDuv, ortho, fragCoord);
   }
 
-  // Outside the shadow frustum (uv or depth beyond [0, 1]) there is no occluder
-  // information: treat as lit rather than shadowed.
   let inBounds =
     uv.x >= 0.0 && uv.y >= 0.0 && uv.x <= 1.0 && uv.y <= 1.0 &&
     compare >= 0.0 && compare <= 1.0;
@@ -3654,7 +8503,6 @@ fn getPunctualShadow(
   far: f32,
   fragCoord: vec2f
 ) -> f32 {
-  // Beyond the cube far plane there is no occluder information: treat as lit.
   if (SHADOW_QUALITY == 0 || compare >= 1.0) {
     return 1.0;
   }
@@ -3671,6 +8519,17 @@ fn getPunctualShadow(
 }
 `;
 
+/**
+* GGX normal distribution function.
+*
+* https://google.github.io/filament/Filament.md.html#materialsystem/specularbrdf
+* Walter et al. 2007, "Microfacet Models for Refraction through Rough
+* Surfaces"
+*
+* Used by: clearcoat
+*
+* @private
+*/
 const D_GGX = `
 fn D_GGX(linearRoughness: f32, NoH: f32) -> f32 {
   let oneMinusNoHSquared = 1.0 - NoH * NoH;
@@ -3680,6 +8539,17 @@ fn D_GGX(linearRoughness: f32, NoH: f32) -> f32 {
   return saturateMediump(d);
 }
 `;
+/**
+* Charlie sheen distribution function.
+*
+* Estevez and Kulla 2017, "Production Friendly Microfacet Sheen BRDF"
+* https://blog.selfshadow.com/publications/s2017-shading-course/imageworks/s2017_pbs_imageworks_sheen.pdf
+* https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_sheen/README.md#sheen-distribution
+*
+* Used by: sheen
+*
+* @private
+*/
 const D_Charlie = `
 fn D_Charlie(linearRoughness: f32, NoH: f32) -> f32 {
   let invAlpha = 1.0 / linearRoughness;
@@ -3689,11 +8559,32 @@ fn D_Charlie(linearRoughness: f32, NoH: f32) -> f32 {
   return (2.0 + invAlpha) * pow(sin2h, invAlpha * 0.5) / (2.0 * PI);
 }
 `;
+/**
+* Kelemen visibility term.
+*
+* Kelemen 2001, "A Microfacet Based Coupled Specular-Matte BRDF Model with
+* Importance Sampling"
+*
+* Used by: clearcoat
+*
+* @private
+*/
 const V_Kelemen = `
 fn V_Kelemen(LoH: f32) -> f32 {
   return saturateMediump(0.25 / (LoH * LoH));
 }
 `;
+/**
+* Charlie sheen visibility term.
+*
+* Estevez and Kulla 2017, "Production Friendly Microfacet Sheen BRDF"
+* https://blog.selfshadow.com/publications/s2017-shading-course/imageworks/s2017_pbs_imageworks_sheen.pdf
+* https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_sheen/README.md#sheen-distribution
+*
+* Used by: sheen
+*
+* @private
+*/
 const V_Charlie = `
 fn Sheen_l(x: f32, alphaG: f32) -> f32 {
   let oneMinusAlphaSq = (1.0 - alphaG) * (1.0 - alphaG);
@@ -3715,16 +8606,38 @@ fn V_Charlie(linearRoughness: f32, NdotV: f32, NdotL: f32, NdotH: f32) -> f32 {
   return 1.0 / ((1.0 + lambdaSheen(NdotV, linearRoughness) + lambdaSheen(NdotL, linearRoughness)) * (4.0 * NdotV * NdotL));
 }
 `;
+/**
+* Schlick Fresnel for clearcoat.
+*
+* Assumes an air-polyurethane interface with a fixed IOR of 1.5 (4%
+* reflectance, IOR = 1.5 -> F0 = 0.04).
+*
+* Used by: clearcoat
+*
+* @private
+*/
 const F_SchlickClearcoat = `
 fn F_SchlickClearcoat(VoH: f32) -> f32 {
   return 0.04 + 0.96 * pow(1.0 - VoH, 5.0);
 }
 `;
+/**
+* Lambertian diffuse BRDF.
+*
+* @private
+*/
 const DiffuseLambert = `
 fn DiffuseLambert() -> f32 {
   return 1.0 / PI;
 }
 `;
+/**
+* Base layer GGX (Trowbridge-Reitz) normal distribution function.
+*
+* Same as the glTF 2.0 PBR spec.
+*
+* @private
+*/
 const MicrofacetDistribution = `
 fn MicrofacetDistribution(linearRoughness: f32, NdotH: f32) -> f32 {
   let a2 = linearRoughness * linearRoughness;
@@ -3741,12 +8654,33 @@ fn MicrofacetDistribution(linearRoughness: f32, NdotH: f32) -> f32 {
   }
 }
 `;
+/**
+* Schlick Fresnel.
+*
+* Same as the glTF 2.0 PBR spec.
+*
+* @private
+*/
 const SpecularReflection = `
 fn SpecularReflection(f0: vec3f, f90: vec3f, HdotV: f32) -> vec3f {
   let cosTheta = HdotV;
   return f0 + (f90 - f0) * pow(1.0 - cosTheta, 5.0);
 }
 `;
+/**
+* Smith joint GGX visibility term, sometimes called Smith GGX correlated.
+*
+* `Vis = G / (4 * NdotL * NdotV)`
+*
+* See:
+*
+* - Eric Heitz. 2014. Understanding the Masking-Shadowing Function in
+*   Microfacet-Based BRDFs. Journal of Computer Graphics Techniques, 3
+* - Real-Time Rendering. Page 331 to 336.
+* - https://google.github.io/filament/Filament.md.html#materialsystem/specularbrdf/geometricshadowing(specularg)
+*
+* @private
+*/
 const VisibilityOcclusion = `
 fn VisibilityOcclusion(linearRoughness: f32, NdotL: f32, NdotV: f32) -> f32 {
   let linearRoughnessSq = linearRoughness * linearRoughness;
@@ -3761,6 +8695,14 @@ fn VisibilityOcclusion(linearRoughness: f32, NdotL: f32, NdotV: f32) -> f32 {
   return 0.0;
 }
 `;
+/**
+* Analytic environment BRDF (DFG) fit returning the split-sum scale/bias, so
+* the specular reflectance is `f0 * AB.x + f90 * AB.y`.
+*
+* https://www.unrealengine.com/en-US/blog/physically-based-shading-on-mobile
+*
+* @private
+*/
 const EnvBRDFApproxAB = `
 fn EnvBRDFApproxAB(roughness: f32, NoV: f32) -> vec2f {
   let c0 = vec4f(-1.0, -0.0275, -0.572, 0.022);
@@ -3770,13 +8712,47 @@ fn EnvBRDFApproxAB(roughness: f32, NoV: f32) -> vec2f {
   return vec2f(-1.04, 1.04) * a004 + r.zw;
 }
 `;
+/**
+* DFG and the specular energy terms derived from it, evaluated once per
+* fragment.
+*
+* `energyCompensation` is the multiple-scattering compensation of a single
+* specular lobe (Turquin 2019 / Kulla-Conty), applied to direct lighting. `Ess`
+* is the single-scattering directional albedo (white furnace, F = 1): the
+* energy it misses is added back scaled by `f0`.
+* https://blog.selfshadow.com/publications/turquin/ms_comp_final.pdf
+*
+* `FssEss` is the single-scattering specular reflectance (Fdez-Agüera 2019),
+* used by indirect lighting. `FrIBL` is a roughness-dependent Fresnel so smooth
+* grazing angles still reach `f90`. Both share the same DFG, keeping direct and
+* indirect consistent. https://www.jcgt.org/published/0008/01/03/paper.pdf
+*
+* Call once `f0`, `f90`, `roughness` and `NdotV` are final.
+*
+* @private
+*/
 const getEnergyCompensation = `
-fn getEnergyCompensation(f0: vec3f, roughness: f32, NoV: f32) -> vec3f {
-  let dfg = EnvBRDFApproxAB(roughness, NoV);
-  let Ess = dfg.x + dfg.y;
-  return 1.0 + f0 * (1.0 / Ess - 1.0);
+fn getEnergyCompensation(data: ptr<function, PBRData>) {
+  data.dfg = EnvBRDFApproxAB(data.roughness, data.NdotV);
+  let Ess = data.dfg.x + data.dfg.y;
+  data.energyCompensation = 1.0 + data.f0 * (1.0 / Ess - 1.0);
+  let FrIBL = max(vec3f(1.0 - data.roughness), data.f0) - data.f0;
+  let kS = data.f0 + FrIBL * pow(1.0 - data.NdotV, 5.0);
+  data.FssEss = kS * data.dfg.x + data.f90 * data.dfg.y;
 }
 `;
+/**
+* BRDF
+*
+* Distribution, visibility, Fresnel and diffuse terms for the base, clearcoat
+* and sheen layers, plus the split-sum DFG fit and multiscatter energy
+* compensation.
+*
+* Requires `math.PI` and `math.saturate`.
+*
+* @type {string}
+* @alias module:shaders.brdf
+*/
 var brdf_default = `
 ${D_GGX}
 ${D_Charlie}
@@ -3792,19 +8768,32 @@ ${EnvBRDFApproxAB}
 ${getEnergyCompensation}
 `;
 
-var direct_default = `
-// color.w is the light's photometric intensity in the unit this integration
-// needs: illuminance (lx) for a directional light, luminous intensity (cd) for
-// point and spot, since \`intensity * attenuation\` is the illuminance reaching
-// the surface.
+/**
+* Light shaded by `getSurfaceShading`.
+*
+* `color.w` is the light's photometric intensity in the unit this integration
+* needs: illuminance (lx) for a directional light, luminous intensity (cd) for
+* point and spot, since `intensity * attenuation` is the illuminance reaching
+* the surface.
+*
+* @private
+*/
+const Light = `
 struct Light {
   l: vec3f,
   color: vec4f,
   attenuation: f32,
 };
-
+`;
+/**
+* Square falloff distance attenuation.
+*
+* https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf
+*
+* @private
+*/
+const getDistanceAttenuation = `
 fn getDistanceAttenuation(posToLight: vec3f, falloff: f32) -> f32 {
-  // Square Falloff Attenuation
   let distanceSquare = dot(posToLight, posToLight);
   let factor = distanceSquare * falloff;
   let smoothFactor = saturateF32(1.0 - factor * factor);
@@ -3812,23 +8801,39 @@ fn getDistanceAttenuation(posToLight: vec3f, falloff: f32) -> f32 {
 
   return attenuation * 1.0 / max(distanceSquare, 1e-4);
 }
-
+`;
+/**
+* Spot light cone attenuation.
+*
+* @private
+*/
+const getAngleAttenuation = `
 fn getAngleAttenuation(lightDir: vec3f, l: vec3f, scaleOffset: vec2f) -> f32 {
   let cd = dot(lightDir, l);
   let attenuation = saturateF32(cd * scaleOffset.x + scaleOffset.y);
   return attenuation * attenuation;
 }
-
-// USE_SHEEN, USE_CLEARCOAT, USE_NORMAL_TEXTURE, USE_CLEARCOAT_NORMAL_TEXTURE,
-// USE_DIFFUSE_TRANSMISSION, USE_VOLUME and USE_TRANSMISSION are expected to be
-// declared as \`override\` bool by the composing pipeline shader.
-
+`;
+/**
+* Sheen BRDF.
+*
+* The Fresnel term may be omitted, i.e., F = 1.
+*
+* @private
+*/
+const sheenBRDF = `
 fn sheenBRDF(data: PBRData, NdotH: f32, NdotV: f32, NdotL: f32) -> vec3f {
   let sheenDistribution = D_Charlie(data.sheenLinearRoughness, NdotH);
   let sheenVisibility = V_Charlie(data.sheenLinearRoughness, NdotV, NdotL, NdotH);
   return data.sheenColor * sheenDistribution * sheenVisibility;
 }
-
+`;
+/**
+* Clearcoat BRDF.
+*
+* @private
+*/
+const clearcoatBRDF = `
 fn clearcoatBRDF(data: PBRData, h: vec3f, NoH: f32, LoH: f32, Fcc: ptr<function, f32>) -> f32 {
   var clearcoatNoH = NoH;
   if (USE_NORMAL_TEXTURE || USE_CLEARCOAT_NORMAL_TEXTURE) {
@@ -3841,14 +8846,27 @@ fn clearcoatBRDF(data: PBRData, h: vec3f, NoH: f32, LoH: f32, Fcc: ptr<function,
   *Fcc = F;
   return D * V * F;
 }
-
+`;
+/**
+* Surface shading of one light.
+*
+* `data.energyCompensation` scales the base specular lobe back up:
+* single-scatter Cook-Torrance loses energy at high roughness.
+*
+* Direct light uses `NdotL`, but clearcoat needs its own `clearcoatNoL` with a
+* normal map: with only a base normal map (no clearcoat normal map), the
+* coating stays smooth on top of the bumpy surface.
+*
+* @private
+*/
+const getSurfaceShading = `
 fn getSurfaceShading(data: ptr<function, PBRData>, light: Light, illuminated: f32) {
   let N = data.normalWorld;
   let V = data.viewWorld;
   let L = normalize(light.l);
   let H = normalize(V + L);
 
-  let NdotV = saturateF32(abs(dot(N, V)) + FLT_EPS);
+  let NdotV = data.NdotV;
   let NdotL = saturateF32(dot(N, L));
 
   if (NdotL <= 0.0 || NdotV <= 0.0) {
@@ -3869,11 +8887,6 @@ fn getSurfaceShading(data: ptr<function, PBRData>, light: Light, illuminated: f3
   var Fd = DiffuseLambert() * data.diffuseColor;
   let Fr = F * Vis * D;
 
-  // Multiple-scattering compensation for the base specular lobe: single-scatter
-  // Cook-Torrance loses energy at high roughness, so scale it back up. Uses the
-  // same DFG as the indirect (Fdez-Agüera) path to stay consistent.
-  let energyCompensation = getEnergyCompensation(data.f0, data.roughness, NdotV);
-
   if (USE_DIFFUSE_TRANSMISSION) {
     var diffuse_btdf = light.attenuation * saturateF32(dot(-N, L)) * (DiffuseLambert() * data.diffuseTransmissionColor);
 
@@ -3887,7 +8900,7 @@ fn getSurfaceShading(data: ptr<function, PBRData>, light: Light, illuminated: f3
     Fd *= (1.0 - data.transmission);
   }
 
-  var color = Fd + Fr * energyCompensation;
+  var color = Fd + Fr * data.energyCompensation;
 
   if (USE_SHEEN) {
     color *= data.sheenAlbedoScaling;
@@ -3901,8 +8914,6 @@ fn getSurfaceShading(data: ptr<function, PBRData>, light: Light, illuminated: f3
 
     color *= attenuation * NdotL;
 
-    // direct light still uses NdotL but clear coat needs separate dot product when using normal map
-    // if only normal map is present not clear coat normal map, we will get smooth coating on top of bumpy surface
     if (USE_NORMAL_TEXTURE || USE_CLEARCOAT_NORMAL_TEXTURE) {
       let clearcoatNoL = saturateF32(dot(data.clearcoatNormal, light.l));
       color += clearcoat * clearcoatNoL;
@@ -3916,15 +8927,36 @@ fn getSurfaceShading(data: ptr<function, PBRData>, light: Light, illuminated: f3
   data.directColor += (color * lightColor) * (light.color.w * light.attenuation * illuminated);
 }
 `;
+/**
+* Direct lighting
+*
+* Requires `brdf`, `encodeDecode`, `math.saturate` and `transmission`.
+* Overrides `USE_SHEEN`, `USE_CLEARCOAT`, `USE_NORMAL_TEXTURE`,
+* `USE_CLEARCOAT_NORMAL_TEXTURE`, `USE_DIFFUSE_TRANSMISSION`, `USE_VOLUME` and
+* `USE_TRANSMISSION`.
+*
+* @type {string}
+* @alias module:shaders.direct
+*/
+var direct_default = `
+${Light}
+${getDistanceAttenuation}
+${getAngleAttenuation}
+${sheenBRDF}
+${clearcoatBRDF}
+${getSurfaceShading}
+`;
 
-var indirect_default = `
-// USE_REFLECTION_PROBES, USE_CLEARCOAT, USE_NORMAL_TEXTURE, USE_CLEARCOAT_NORMAL_TEXTURE,
-// USE_SHEEN, USE_TRANSMISSION, USE_DISPERSION, USE_DIFFUSE_TRANSMISSION and USE_VOLUME
-// are expected to be declared as \`override\` bool by the composing pipeline shader.
-
-// Prefiltered specular radiance from the native cubemap. Perceptual roughness
-// maps linearly to lod because each mip was prefiltered at roughness =
-// mip / (numMipLevels - 1); trilinear filtering interpolates between levels.
+/**
+* Prefiltered specular radiance from the native cubemap.
+*
+* Perceptual roughness maps linearly to lod because each mip was prefiltered at
+* `roughness = mip / (numMipLevels - 1)`; trilinear filtering interpolates
+* between levels.
+*
+* @private
+*/
+const getPrefilteredReflection = `
 fn getPrefilteredReflection(
   reflected: vec3f,
   roughness: f32,
@@ -3935,10 +8967,17 @@ fn getPrefilteredReflection(
   let lod = roughness * (numMipLevels - 1.0);
   return textureSampleLevel(prefilteredMap, prefilteredMapSampler, reflected, lod).rgb;
 }
-
-// Diffuse irradiance reconstructed from L2 SH. The coefficients already fold in
-// the cosine-lobe convolution and 1/π (see shaders/reflection-probe.ts), so this
-// returns diffuse radiance directly. Basis/index order must match the projection.
+`;
+/**
+* Diffuse irradiance reconstructed from L2 SH.
+*
+* The coefficients already fold in the cosine-lobe convolution and 1/π (see
+* pex-renderer's reflection probe shader), so it returns diffuse radiance
+* directly. Basis/index order must match the projection.
+*
+* @private
+*/
+const shIrradiance = `
 fn shIrradiance(sh: array<vec4f, 9>, n: vec3f) -> vec3f {
   let b = array<f32, 9>(
     0.282095,
@@ -3955,8 +8994,18 @@ fn shIrradiance(sh: array<vec4f, 9>, n: vec3f) -> vec3f {
   for (var k = 0; k < 9; k++) { result += sh[k].rgb * b[k]; }
   return max(result, vec3f(0.0));
 }
-
-// https://google.github.io/filament/Filament.md.html#lighting/imagebasedlights/clearcoat
+`;
+/**
+* Clearcoat image based lighting.
+*
+* https://google.github.io/filament/Filament.md.html#lighting/imagebasedlights/clearcoat
+*
+* `clearcoatNoV` is a Fresnel term between two true-world-space vectors, so it
+* stays unrotated; only the environment sample direction is rotated.
+*
+* @private
+*/
+const evaluateClearcoatIBL = `
 fn evaluateClearcoatIBL(
   data: PBRData,
   ao: f32,
@@ -3968,14 +9017,11 @@ fn evaluateClearcoatIBL(
   numMipLevels: f32
 ) {
   var clearcoatNoV = data.NdotV;
-  // clearcoatNoV is a Fresnel term between two true-world-space vectors, so
-  // it stays unrotated; only the environment sample direction is rotated.
   var clearcoatR = rotation * data.reflectionWorld;
   if (USE_NORMAL_TEXTURE || USE_CLEARCOAT_NORMAL_TEXTURE) {
     clearcoatNoV = abs(dot(data.clearcoatNormal, data.viewWorld)) + FLT_EPS;
     clearcoatR = rotation * reflect(-data.viewWorld, data.clearcoatNormal);
   }
-  // The clear coat layer assumes an IOR of 1.5 (4% reflectance)
   let Fc = F_SchlickClearcoat(clearcoatNoV) * data.clearcoat;
   let attenuation = 1.0 - Fc;
   // https://github.com/google/filament/commit/6a8e6d45b5c57280898ad064426bc197978e71c5
@@ -3984,17 +9030,33 @@ fn evaluateClearcoatIBL(
   *Fr += getPrefilteredReflection(clearcoatR, data.clearcoatRoughness, prefilteredMap, prefilteredMapSampler, numMipLevels) * (ao * Fc);
   *Fd *= attenuation;
 }
-
-// = sheen DFG
-// https://drive.google.com/file/d/1T0D1VSyR4AllqIJTQAraEIzjlb5h4FKH/view?usp=sharing
+`;
+/**
+* Sheen DFG.
+*
+* Rather than using up a precious sampler to store the LUT of our integral, we
+* instead fit a curve to the data, which is piecewise separated by a sheen
+* roughness of 0.25.
+* https://drive.google.com/file/d/1T0D1VSyR4AllqIJTQAraEIzjlb5h4FKH/view?usp=sharing
+*
+* @private
+*/
+const IBLSheenBRDF = `
 fn IBLSheenBRDF(roughness: f32, linearRoughness: f32, NdotV: f32) -> f32 {
   let a = select(-8.48 * linearRoughness + 14.3 * roughness - 9.95, -339.2 * linearRoughness + 161.4 * roughness - 25.9, roughness < 0.25);
   let b = select(1.97 * linearRoughness - 3.27 * roughness + 0.72, 44.0 * linearRoughness - 23.7 * roughness + 3.26, roughness < 0.25);
   let DG = exp(a * NdotV + b) + select(0.1 * (roughness - 0.25), 0.0, roughness < 0.25);
   return saturateF32(DG * (1.0 / PI));
 }
-
-// https://github.com/google/filament/blob/21ea99a1d934e37d876f15bed5b025ed181bc08f/shaders/src/light_indirect.fs#L394
+`;
+/**
+* Sheen image based lighting.
+*
+* https://github.com/google/filament/blob/21ea99a1d934e37d876f15bed5b025ed181bc08f/shaders/src/light_indirect.fs#L394
+*
+* @private
+*/
+const evaluateSheenIBL = `
 fn evaluateSheenIBL(
   data: ptr<function, PBRData>,
   ao: f32,
@@ -4013,8 +9075,18 @@ fn evaluateSheenIBL(
   reflectance *= ao;
   *Fr += reflectance * getPrefilteredReflection(rotation * data.reflectionWorld, data.sheenRoughness, prefilteredMap, prefilteredMapSampler, numMipLevels);
 }
-
-// https://github.com/KhronosGroup/glTF-Sample-Viewer/blob/6bc1df9c334288fb0d91d2febfddf97ac5dfd045/source/Renderer/shaders/ibl.glsl#L78
+`;
+/**
+* Transmission sample from the captured framebuffer.
+*
+* https://github.com/KhronosGroup/glTF-Sample-Viewer/blob/6bc1df9c334288fb0d91d2febfddf97ac5dfd045/source/Renderer/shaders/ibl.glsl#L78
+*
+* `uv` flips y: `fragCoord` comes from `ndc * 0.5 + 0.5` (bottom-origin), the
+* grab texture is top-origin (written by fragment position).
+*
+* @private
+*/
+const getTransmissionSample = `
 fn getTransmissionSample(
   fragCoord: vec2f,
   roughness: f32,
@@ -4024,12 +9096,19 @@ fn getTransmissionSample(
   viewportSize: vec2f
 ) -> vec3f {
   let framebufferLod = log2(viewportSize.x) * applyIorToRoughness(roughness, ior);
-  // fragCoord comes from ndc * 0.5 + 0.5 (bottom-origin); the grab texture is
-  // top-origin (written by fragment position), so flip v to sample it.
   let uv = vec2f(fragCoord.x, 1.0 - fragCoord.y);
   return textureBicubic(captureTexture, captureTextureSampler, uv, framebufferLod).xyz;
 }
-
+`;
+/**
+* Volume refraction of the captured framebuffer, with optional dispersion.
+*
+* `Fr` is the single-scattering specular reflectance: transmitted light is what
+* the first interface doesn't reflect.
+*
+* @private
+*/
+const getIBLVolumeRefraction = `
 fn getIBLVolumeRefraction(
   data: ptr<function, PBRData>,
   Fr: vec3f,
@@ -4080,16 +9159,20 @@ fn getIBLVolumeRefraction(
 
   let attenuatedColor = applyVolumeAttenuation(transmittedLight.xyz, transmissionRayLength, data.attenuationColor, data.attenuationDistance);
 
-  // TODO: double check that's correct
-  let specularColor = Fr;
-
-  return (1.0 - specularColor) * attenuatedColor * data.diffuseColor;
+  return (1.0 - Fr) * attenuatedColor * data.diffuseColor;
 }
-
-// Refraction through the surface, decoupled from the reflection probe so it runs
-// whether or not a probe is present. The single-scattering specular reflectance
-// (Fdez-Agüera FssEss) is recomputed locally from the DFG rather than taken from
-// the probe's accumulated indirect specular, so the energy split holds either way.
+`;
+/**
+* Refraction through the surface.
+*
+* Decoupled from the reflection probe so it runs whether or not a probe is
+* present. The single-scattering specular reflectance (Fdez-Agüera `FssEss`) is
+* read from `data` rather than taken from the probe's accumulated indirect
+* specular, so the energy split holds either way.
+*
+* @private
+*/
+const EvaluateTransmission = `
 fn EvaluateTransmission(
   data: ptr<function, PBRData>,
   captureTexture: texture_2d<f32>,
@@ -4099,22 +9182,43 @@ fn EvaluateTransmission(
   projectionMatrix: mat4x4f,
   viewMatrix: mat4x4f
 ) {
-  let f_ab = EnvBRDFApproxAB(data.roughness, data.NdotV);
-  let FrIBL = max(vec3f(1.0 - data.roughness), data.f0) - data.f0;
-  let kS = data.f0 + FrIBL * pow(1.0 - data.NdotV, 5.0);
-  let FssEss = kS * f_ab.x + data.f90 * f_ab.y;
-
-  var Ft = getIBLVolumeRefraction(data, FssEss, captureTexture, captureTextureSampler, viewportSize, modelMatrix, projectionMatrix, viewMatrix);
+  var Ft = getIBLVolumeRefraction(data, data.FssEss, captureTexture, captureTextureSampler, viewportSize, modelMatrix, projectionMatrix, viewMatrix);
   Ft *= data.transmission;
   // Scale the accumulated indirect diffuse (probe + none) by the opaque fraction.
   data.indirectDiffuse *= (1.0 - data.transmission);
   data.transmitted += Ft;
 }
-
-// rotation orients world-space directions into the probe's baked (unrotated)
-// reference frame — see systems/reflection-probe.ts's getEnvironmentRotation.
-// Applied only at each environment sample site, so data.normalWorld/
-// reflectionWorld/viewWorld stay true world space for every caller.
+`;
+/**
+* Light probe image based lighting.
+*
+* `rotation` orients world-space directions into the probe's baked (unrotated)
+* reference frame (see pex-renderer's `getEnvironmentRotation`). Applied only
+* at each environment sample site, so `data.normalWorld`/`reflectionWorld`/
+* `viewWorld` stay true world space for every caller.
+*
+* Multiple-scattering microfacet IBL (Fdez-Agüera 2019): the single- and
+* multiple-scattering terms are derived from the same DFG (`data.dfg`), so
+* rough surfaces recover the energy a single-scatter split-sum would lose.
+* https://www.jcgt.org/published/0008/01/03/paper.pdf
+*
+* `diffuseIrradiance` comes from the bent normal, the average unoccluded
+* direction, so a surface in a crevice gathers from where light reaches it
+* rather than from where it happens to point. Equal to the surface normal when
+* nothing computed one.
+*
+* `specularOcclusion` is derived from the diffuse visibility (see
+* `ambientOcclusion.specular`). A no-op where nothing is occluded.
+*
+* `Fr` is single-scattering only: the multiple-scattering energy (`FmsEms`) is
+* carried by the irradiance term, per the paper's composition (`FssEss *
+* radiance + (FmsEms + kD) * irradiance`). Adding it to `Fr` too returns more
+* energy than the surface received: a furnace test on a metal with f0 = 1 reads
+* 1.55 at roughness 1 instead of 1.0.
+*
+* @private
+*/
+const EvaluateLightProbe = `
 fn EvaluateLightProbe(
   data: ptr<function, PBRData>,
   ao: f32,
@@ -4125,26 +9229,14 @@ fn EvaluateLightProbe(
   numMipLevels: f32,
   sh: array<vec4f, 9>
 ) {
-  // Multiple-scattering microfacet IBL (Fdez-Agüera 2019). The single- and
-  // multiple-scattering terms are derived from the same DFG (f_ab) evaluation,
-  // so rough surfaces recover the energy a single-scatter split-sum would lose.
-  // https://www.jcgt.org/published/0008/01/03/paper.pdf
-  let f_ab = EnvBRDFApproxAB(data.roughness, data.NdotV);
-  // Roughness-dependent Fresnel so smooth grazing angles still reach f90.
-  let FrIBL = max(vec3f(1.0 - data.roughness), data.f0) - data.f0;
-  let kS = data.f0 + FrIBL * pow(1.0 - data.NdotV, 5.0);
-  let FssEss = kS * f_ab.x + data.f90 * f_ab.y;
-  let Ems = 1.0 - (f_ab.x + f_ab.y);
+  let FssEss = data.FssEss;
+  let Ems = 1.0 - (data.dfg.x + data.dfg.y);
   let Favg = data.f0 + (1.0 - data.f0) / 21.0;
   let FmsEms = Ems * FssEss * Favg / (1.0 - Favg * Ems);
   // Energy left for the diffuse lobe after single + multiple specular scattering.
   let kD = data.diffuseColor * (1.0 - FssEss + FmsEms);
 
   // diffuse layer
-  // Irradiance comes from the bent normal — the average unoccluded direction —
-  // so a surface in a crevice gathers from where light reaches it rather than
-  // from where it happens to point. Equal to the surface normal when nothing
-  // computed one.
   let rotatedNormalWorld = rotation * data.normalWorld;
   let diffuseIrradiance = shIrradiance(sh, rotation * data.bentNormalWorld);
   var Fd = (FmsEms + kD) * diffuseIrradiance * ao;
@@ -4159,16 +9251,8 @@ fn EvaluateLightProbe(
 
   let prefilteredRadiance = getPrefilteredReflection(rotation * data.reflectionWorld, data.roughness, prefilteredMap, prefilteredMapSampler, numMipLevels);
 
-  // The diffuse visibility term over-occludes a specular lobe narrow enough to
-  // miss the occluder entirely, so the specular one is derived from it rather
-  // than reused as-is. A no-op where nothing is occluded.
   let specularOcclusion = specularAO(data.NdotV, ao, data.linearRoughness);
 
-  // Single-scattering only: the multiple-scattering energy (FmsEms) is carried
-  // by the irradiance term above, per the paper's composition
-  // (FssEss * radiance + (FmsEms + kD) * irradiance). Adding it here too returns
-  // more energy than the surface received — a furnace test on a metal with
-  // f0 = 1 reads 1.55 at roughness 1 instead of 1.0.
   var Fr = FssEss * prefilteredRadiance * specularOcclusion;
 
   // extra ambient occlusion term for the base and subsurface layers
@@ -4187,7 +9271,44 @@ fn EvaluateLightProbe(
   data.indirectSpecular += Fr * intensity;
 }
 `;
+/**
+* Indirect lighting
+*
+* Requires `brdf`, `math.PI`, `math.saturate`, `transmission`,
+* `ambientOcclusion.multiBounce` and `ambientOcclusion.specular`. Overrides
+* `USE_CLEARCOAT`, `USE_NORMAL_TEXTURE`, `USE_CLEARCOAT_NORMAL_TEXTURE`,
+* `USE_SHEEN`, `USE_DISPERSION`, `USE_DIFFUSE_TRANSMISSION` and `USE_VOLUME`.
+*
+* @type {string}
+* @alias module:shaders.indirect
+*/
+var indirect_default = `
+${getPrefilteredReflection}
+${shIrradiance}
+${evaluateClearcoatIBL}
+${IBLSheenBRDF}
+${evaluateSheenIBL}
+${getTransmissionSample}
+${getIBLVolumeRefraction}
+${EvaluateTransmission}
+${EvaluateLightProbe}
+`;
 
+/**
+* Based on http://http.developer.nvidia.com/GPUGems/gpugems_ch17.html and
+* http://gl.ict.usc.edu/Data/HighResProbes/
+*
+* FlipEnvMap:
+*
+* - -1.0 for left handed coorinate system oriented texture (usual case)
+* - 1.0 for right handed coorinate system oriented texture
+*
+* Returns UVs for a WebGPU top-origin texture (pixel 0,0 at the top): the +Y
+* direction maps to v = 0 via acos(wcNormal.y).
+*
+* @type {string}
+* @alias module:shaders.envMapEquirect
+*/
 var env_map_equirect_default = `
 fn envMapEquirect(wcNormal: vec3f) -> vec2f {
   let flipEnvMap = -1.0;
@@ -4217,6 +9338,15 @@ fn envMapEquirect(wcNormal: vec3f) -> vec2f {
 * Updates: Marcin Ignac http://twitter.com/marcinignac (2015-09) and Damien
 * Seguin (2023-10)
 *
+* `cutoffAngle` and `steepness` are an earth shadow hack. `MieConst` and
+* `totalRayleighConst` are the Mie and Rayleigh coefficients for the primaries.
+* `rayleighZenithLength` and `mieZenithLength` are the optical length at zenith
+* for molecules.
+*
+* `zenithAngle` is cut off at 90° to avoid a singularity in `divider`.
+*
+* Requires `math.PI` and `math.saturate`.
+*
 * @type {string}
 * @alias module:shaders.sky
 */
@@ -4236,14 +9366,11 @@ const skyE: f32 = 2.71828182845904523536028747135266249775724709369995957;
 
 const EE: f32 = 1000.0;
 
-// earth shadow hack
 const cutoffAngle: f32 = 1.6110731556870734; // pi/1.95
 const steepness: f32 = 1.5;
 
-// mie coefficients for the primaries
 const MieConst: vec3f = vec3f(1.8399918514433978E14, 2.7798023919660528E14, 4.0790479543861094E14);
 
-// rayleigh coefficients for the primaries
 const totalRayleighConst: vec3f = vec3f(5.804542996261093E-6, 1.3562911419845635E-5, 3.0265902468824876E-5);
 
 fn sunIntensity(zenithAngleCosIn: f32) -> f32 {
@@ -4263,7 +9390,7 @@ fn skyVertex(sunPosition: vec3f, parameters: vec4f) -> SkyData {
   sky.sunfade = 1.0 - saturateF32(1.0 - exp(sunPosition.y / 450000.0));
   sky.sunE = sunIntensity(dot(sky.sunDirection, skyUp));
 
-  // extinction (absorbtion + out scattering)
+  // extinction (absorption + out scattering)
   let rayleighCoefficient = parameters.y - (1.0 * (1.0 - sky.sunfade));
   sky.betaR = totalRayleighConst * rayleighCoefficient;
   sky.betaM = totalMie(parameters.x) * parameters.z;
@@ -4272,7 +9399,6 @@ fn skyVertex(sunPosition: vec3f, parameters: vec4f) -> SkyData {
   return sky;
 }
 
-// optical length at zenith for molecules
 const rayleighZenithLength: f32 = 8.4E3;
 const mieZenithLength: f32 = 1.25E3;
 
@@ -4297,7 +9423,6 @@ fn skyFrag(directionIn: vec3f, sky: SkyData) -> vec3f {
   let direction = normalize(directionIn);
 
   // optical length
-  // cutoff angle at 90 to avoid singularity in next formula.
   let zenithAngle = acos(max(0.0, dot(skyUp, direction)));
   let divider = cos(zenithAngle) + 0.15 * pow(93.885 - ((zenithAngle * 180.0) / PI), -1.253);
   let sR = rayleighZenithLength / divider;
@@ -4333,9 +9458,15 @@ fn skyFrag(directionIn: vec3f, sky: SkyData) -> vec3f {
 }
 `;
 
+/**
+* Texture coordinates
+*
+* Overrides `USE_TEXCOORD_1`.
+*
+* @type {string}
+* @alias module:shaders.textureCoordinates
+*/
 var texture_coordinates_default = `
-// USE_TEXCOORD_1 is expected to be declared as \`override\` bool by the composing pipeline shader.
-
 fn getTextureCoordinates(data: PBRData, index: i32) -> vec2f {
   if (USE_TEXCOORD_1 && index == 1) {
     return data.texCoord1;
@@ -4351,12 +9482,22 @@ fn getTextureCoordinatesTransformed(data: PBRData, index: i32, texCoordTransform
 }
 `;
 
+/**
+* Base color
+*
+* `baseColor` and `vColor` are expected sRGB-encoded (decoded here), `tex` as
+* an `*-srgb` texture (linear when sampled).
+*
+* Pass `vColor` as `vec4f(1.0)` and `texCoordTransform` as the identity matrix
+* when vertex colors / texture coordinate transforms are not in use.
+*
+* Requires `encodeDecode` and `textureCoordinates`. Overrides `DEPTH_PASS_ONLY`
+* and `DEPTH_PRE_PASS_ONLY`.
+*
+* @type {string}
+* @alias module:shaders.baseColor
+*/
 var base_color_default = `
-// DEPTH_PASS_ONLY and DEPTH_PRE_PASS_ONLY are expected to be declared as
-// \`override\` bool by the composing pipeline shader. Pass vColor as
-// vec4f(1.0) and texCoordTransform as the identity matrix when vertex
-// colors / texture coordinate transforms are not in use.
-
 fn getBaseColor(data: ptr<function, PBRData>, baseColor: vec4f, vColor: vec4f) {
   if (!DEPTH_PASS_ONLY && !DEPTH_PRE_PASS_ONLY) {
     data.baseColor = decode(baseColor, SRGB).xyz * decode(vColor, SRGB).xyz;
@@ -4383,10 +9524,21 @@ fn getBaseColorTextured(
 }
 `;
 
+/**
+* Emissive
+*
+* `emissive` and `vColor` are expected sRGB-encoded (decoded here), `tex` as an
+* `*-srgb` texture (linear when sampled).
+*
+* Pass `vColor` as `vec4f(1.0)` and `texCoordTransform` as the identity matrix
+* when vertex colors / texture coordinate transforms are not in use.
+*
+* Requires `encodeDecode` and `textureCoordinates`.
+*
+* @type {string}
+* @alias module:shaders.emissive
+*/
 var emissive_default = `
-// Pass vColor as vec4f(1.0) and texCoordTransform as the identity matrix
-// when vertex colors / texture coordinate transforms are not in use.
-
 fn getEmissive(
   data: ptr<function, PBRData>,
   emissive: vec4f,
@@ -4412,13 +9564,56 @@ fn getEmissiveTextured(
 }
 `;
 
-var normal_default = `
-// USE_TANGENTS is expected to be declared as \`override\` bool by the
-// composing pipeline shader. Pass texCoordTransform as the identity matrix
-// when no texture coordinate transform is in use.
+/**
+* Normal map applied to the view-space normal `N`.
+*
+* Without tangents, `normalMap.y` is flipped so the result matches glTF's
+* right-handed orientation.
+*
+* @private
+*/
+const getNormalMapped = `
+fn getNormalMapped(
+  data: PBRData,
+  N: vec3f,
+  tex: texture_2d<f32>,
+  texSampler: sampler,
+  textureScale: f32,
+  texCoordIndex: i32,
+  texCoordTransform: mat3x3f,
+  frontFacing: bool
+) -> vec3f {
+  let texCoord = getTextureCoordinatesTransformed(data, texCoordIndex, texCoordTransform);
 
+  var normalMap = textureSample(tex, texSampler, texCoord).xyz * 2.0 - 1.0;
+  normalMap = vec3f(normalMap.xy * textureScale, normalMap.z);
+  normalMap = normalize(normalMap);
+
+  if (USE_TANGENTS) {
+    let bitangent = cross(N, data.tangentView.xyz) * sign(data.tangentView.w);
+    let TBN = mat3x3f(data.tangentView.xyz, bitangent, N);
+    return normalize(TBN * normalMap);
+  }
+
+  normalMap = vec3f(normalMap.xy * select(-1.0, 1.0, frontFacing), normalMap.z);
+  normalMap.y *= -1.0;
+  return perturb(normalMap, N, -data.positionView, texCoord);
+}
+`;
+/**
+* Geometric normal, left as is.
+*
+* @private
+*/
+const getNormal = `
 fn getNormal(data: ptr<function, PBRData>) {}
-
+`;
+/**
+* Normal from a normal map.
+*
+* @private
+*/
+const getNormalTextured = `
 fn getNormalTextured(
   data: ptr<function, PBRData>,
   tex: texture_2d<f32>,
@@ -4428,50 +9623,63 @@ fn getNormalTextured(
   texCoordTransform: mat3x3f,
   frontFacing: bool
 ) {
-  let texCoord = getTextureCoordinatesTransformed(*data, texCoordIndex, texCoordTransform);
-
-  var normalMap = textureSample(tex, texSampler, texCoord).xyz * 2.0 - 1.0;
-  normalMap.y *= textureScale;
-  normalMap = normalize(normalMap);
-
-  let N = normalize(data.normalView);
-  let V = normalize(data.eyeDirView);
-
-  var normalView: vec3f;
-
-  if (USE_TANGENTS) {
-    let bitangent = cross(N, data.tangentView.xyz) * sign(data.tangentView.w);
-    let TBN = mat3x3f(data.tangentView.xyz, bitangent, N);
-    normalView = normalize(TBN * normalMap);
-  } else {
-    normalMap = vec3f(normalMap.xy * select(-1.0, 1.0, frontFacing), normalMap.z);
-    // make the output normalView match glTF expected right handed orientation
-    normalMap.y *= -1.0;
-    normalView = perturb(normalMap, N, V, texCoord);
-  }
-  data.normalView = normalView;
-  data.normalWorld = normalize((data.inverseViewMatrix * vec4f(normalView, 0.0)).xyz);
+  data.normalView = getNormalMapped(*data, normalize(data.normalView), tex, texSampler, textureScale, texCoordIndex, texCoordTransform, frontFacing);
+  data.normalWorld = normalize((data.inverseViewMatrix * vec4f(data.normalView, 0.0)).xyz);
 }
 `;
+/**
+* Normal
+*
+* Pass `texCoordTransform` as the identity matrix when no texture coordinate
+* transform is in use.
+*
+* Requires `normalPerturb` and `textureCoordinates`. Overrides `USE_TANGENTS`.
+*
+* @type {string}
+* @alias module:shaders.normal
+*/
+var normal_default = `
+${getNormalMapped}
+${getNormal}
+${getNormalTextured}
+`;
 
+/**
+* Tangent-less normal perturbation
+*
+* Base technique: Christian Schüler, http://www.thetenthplanet.de/archives/1180
+*
+* `Ng` solves against the flat per-pixel geometric normal — the cross(dp1, dp2)
+* "GetFaceNormal" trick, see https://shaderlabs.org/wiki/Shader_Tricks —
+* instead of the smooth shading normal N: on curved/low-poly geometry the two
+* diverge (worse at oblique angles), skewing the solved T/B — see the "hard
+* edges" case here:
+* https://bgolus.medium.com/normal-mapping-for-a-triplanar-shader-10bf39dca05a
+* N still becomes the output frame's normal column, so shading itself stays
+* smooth.
+*
+* `dp1`/`dp2` and `duv1`/`duv2` are the pixel triangle's edge vectors, `T`/`B`
+* solve the linear system, and `invmax` makes the frame scale-invariant.
+* `dp2`/`duv2` negate `dpdy` so screen y points up, as the frame assumes.
+*
+* @type {string}
+* @alias module:shaders.normalPerturb
+*/
 var normal_perturb_default = `
 fn cotangentFrame(N: vec3f, p: vec3f, uv: vec2f) -> mat3x3f {
-  // get edge vectors of the pixel triangle
   let dp1 = dpdx(p);
-  let dp2 = dpdy(p);
+  let dp2 = -dpdy(p);
   let duv1 = dpdx(uv);
-  let duv2 = dpdy(uv);
+  let duv2 = -dpdy(uv);
 
   var Ng = normalize(cross(dp1, dp2));
   Ng *= sign(dot(Ng, N));
 
-  // solve the linear system
   let dp2perp = cross(dp2, Ng);
   let dp1perp = cross(Ng, dp1);
   let T = dp2perp * duv1.x + dp1perp * duv2.x;
   let B = dp2perp * duv1.y + dp1perp * duv2.y;
 
-  // construct a scale-invariant frame
   let invmax = 1.0 / sqrt(max(dot(T, T), dot(B, B)));
   return mat3x3f(normalize(T * invmax), normalize(B * invmax), N);
 }
@@ -4482,6 +9690,21 @@ fn perturb(map: vec3f, N: vec3f, V: vec3f, texcoord: vec2f) -> vec3f {
 }
 `;
 
+/**
+* Metallic roughness
+*
+* `tex` is expected linear: metallic in B and roughness in G for the combined
+* texture, R for the separate ones.
+*
+* `MIN_ROUGHNESS` avoids a division by zero in 1/a² and limits specular
+* aliasing. It could be 0.045 with single precision (fp32). Source:
+* Google/Filament/Overview/4.8.3.3 Roughness remapping and clamping, 07/2019
+*
+* Requires `textureCoordinates`.
+*
+* @type {string}
+* @alias module:shaders.metallicRoughness
+*/
 var metallic_roughness_default = `
 const MIN_ROUGHNESS: f32 = 0.089;
 
@@ -4517,7 +9740,6 @@ fn getRoughnessTextured(
   data.roughness = roughness * textureSample(tex, texSampler, texCoord).x + 0.01;
 }
 
-// TODO: sampling the same texture twice
 fn getMetallicRoughnessTextured(
   data: ptr<function, PBRData>,
   metallic: f32,
@@ -4534,15 +9756,31 @@ fn getMetallicRoughnessTextured(
 }
 `;
 
-var specular_default = `
-const OUTSIDE_IOR: f32 = 1.0; // Air
-
+/**
+* Outside medium IOR: air.
+*
+* @private
+*/
+const OUTSIDE_IOR = `
+const OUTSIDE_IOR: f32 = 1.0;
+`;
+/**
+* IOR.
+*
+* @private
+*/
+const getIor = `
 fn getIor(data: ptr<function, PBRData>, ior: f32) {
   data.ior = ior;
 }
-
+`;
+/**
+* F0 and F90 from the IOR, for both dielectric and metallic materials.
+*
+* @private
+*/
+const getSpecularFromIor = `
 fn getSpecularFromIor(data: ptr<function, PBRData>) {
-  // Compute F0 for both dielectric and metallic materials
   data.f0 = mix(
     vec3f(pow((data.ior - OUTSIDE_IOR) / (data.ior + OUTSIDE_IOR), 2.0)),
     data.baseColor,
@@ -4550,7 +9788,20 @@ fn getSpecularFromIor(data: ptr<function, PBRData>) {
   );
   data.f90 = vec3f(1.0);
 }
-
+`;
+/**
+* F0 and F90 from the IOR, specular strength and color tint.
+*
+* https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_materials_specular#implementation
+*
+* - `dielectricSpecularF0 = min(((ior - outside_ior) / (ior + outside_ior))^2 *
+*   specularColorFactor * specularColorTexture.rgb, float3(1.0)) *
+*   specularFactor * specularTexture.a`
+* - `dielectricSpecularF90 = specularFactor * specularTexture.a`
+*
+* @private
+*/
+const applySpecular = `
 fn applySpecular(data: ptr<function, PBRData>, specularStrength: f32, specularColorTint: vec3f) {
   data.f0 = mix(
     min(
@@ -4562,18 +9813,28 @@ fn applySpecular(data: ptr<function, PBRData>, specularStrength: f32, specularCo
   );
   data.f90 = mix(vec3f(specularStrength), vec3f(1.0), data.metallic);
 }
-
-// Pass texCoordTransform as the identity matrix when no texture coordinate
-// transform is in use for a given texture slot.
+`;
+/**
+* Specular from factors only.
+*
+* @private
+*/
+const getSpecular = `
 fn getSpecular(data: ptr<function, PBRData>, specular: f32, specularColor: vec3f) {
   applySpecular(data, specular, specularColor);
 }
-
-// specularTexture only (no specularColorTexture): the strength is sampled from
-// its alpha channel, the color stays the raw factor. Its RGB channels are
-// unused — a pre-ratification draft of the extension stored specular color
-// there, and sampling them tints f0 with data the final spec reserves for
-// specularColorTexture.
+`;
+/**
+* Specular with `specularTex` only (no `specularColorTex`).
+*
+* The strength is sampled from its alpha channel, the color stays the raw
+* factor. Its RGB channels are unused: a pre-ratification draft of the
+* extension stored specular color there, and sampling them tints f0 with data
+* the final spec reserves for `specularColorTex`.
+*
+* @private
+*/
+const getSpecularStrengthTextured = `
 fn getSpecularStrengthTextured(
   data: ptr<function, PBRData>,
   specular: f32,
@@ -4586,9 +9847,16 @@ fn getSpecularStrengthTextured(
   let texCoordSpecular = getTextureCoordinatesTransformed(*data, specularTexCoordIndex, specularTexCoordTransform);
   applySpecular(data, specular * textureSample(specularTex, specularTexSampler, texCoordSpecular).w, specularColor);
 }
-
-// specularColorTexture only (no specularTexture): the color factor is tinted by
-// the texture's RGB, the strength stays the raw factor.
+`;
+/**
+* Specular with `specularColorTex` only (no `specularTex`).
+*
+* The color factor is tinted by the texture's RGB, the strength stays the raw
+* factor.
+*
+* @private
+*/
+const getSpecularColorTextured = `
 fn getSpecularColorTextured(
   data: ptr<function, PBRData>,
   specular: f32,
@@ -4601,7 +9869,13 @@ fn getSpecularColorTextured(
   let texCoordSpecularColor = getTextureCoordinatesTransformed(*data, specularColorTexCoordIndex, specularColorTexCoordTransform);
   applySpecular(data, specular, specularColor * textureSample(specularColorTex, specularColorTexSampler, texCoordSpecularColor).xyz);
 }
-
+`;
+/**
+* Specular with both `specularTex` and `specularColorTex`.
+*
+* @private
+*/
+const getSpecularTextured = `
 fn getSpecularTextured(
   data: ptr<function, PBRData>,
   specular: f32,
@@ -4624,12 +9898,47 @@ fn getSpecularTextured(
   applySpecular(data, specularStrength, tintedSpecularColor);
 }
 `;
+/**
+* Specular
+*
+* `specularColor` is expected linear, `specularColorTex` as an `*-srgb` texture
+* (linear when sampled) and `specularTex` linear, with the strength in A.
+*
+* Pass `texCoordTransform` as the identity matrix when no texture coordinate
+* transform is in use for a given texture slot.
+*
+* Requires `textureCoordinates`.
+*
+* @type {string}
+* @alias module:shaders.specular
+*/
+var specular_default = `
+${OUTSIDE_IOR}
+${getIor}
+${getSpecularFromIor}
+${applySpecular}
+${getSpecular}
+${getSpecularStrengthTextured}
+${getSpecularColorTextured}
+${getSpecularTextured}
+`;
 
-var specular_glossiness_default = `
+/**
+* Diffuse from the factor.
+*
+* @private
+*/
+const getDiffuse = `
 fn getDiffuse(diffuse: vec4f) -> vec4f {
   return vec4f(decode(diffuse, SRGB).xyz, diffuse.w);
 }
-
+`;
+/**
+* Diffuse from the factor and texture.
+*
+* @private
+*/
+const getDiffuseTextured = `
 fn getDiffuseTextured(
   diffuse: vec4f,
   data: PBRData,
@@ -4638,16 +9947,27 @@ fn getDiffuseTextured(
   texCoordIndex: i32,
   texCoordTransform: mat3x3f
 ) -> vec4f {
-  // assumes sRGB texture
   let texCoord = getTextureCoordinatesTransformed(data, texCoordIndex, texCoordTransform);
   let texelColor = textureSample(tex, texSampler, texCoord);
   return vec4f(decode(diffuse, SRGB).xyz, diffuse.w) * texelColor;
 }
-
+`;
+/**
+* Specular and glossiness from the factors.
+*
+* @private
+*/
+const getSpecularGlossiness = `
 fn getSpecularGlossiness(specular: vec3f, glossiness: f32) -> vec4f {
   return vec4f(toLinearVec3(specular), glossiness);
 }
-
+`;
+/**
+* Specular and glossiness from the factors and texture.
+*
+* @private
+*/
+const getSpecularGlossinessTextured = `
 fn getSpecularGlossinessTextured(
   specular: vec3f,
   glossiness: f32,
@@ -4657,22 +9977,37 @@ fn getSpecularGlossinessTextured(
   texCoordIndex: i32,
   texCoordTransform: mat3x3f
 ) -> vec4f {
-  // The texture's RGB is sRGB-encoded and decoded by its format on sample,
-  // its alpha (glossiness) linear.
   let texCoord = getTextureCoordinatesTransformed(data, texCoordIndex, texCoordTransform);
   let specGloss = textureSample(tex, texSampler, texCoord);
   return vec4f(toLinearVec3(specular), glossiness) * specGloss;
 }
-
-// assumes linear color
+`;
+/**
+* Perceived brightness of a linear color.
+*
+* @private
+*/
+const perceivedBrightness = `
 fn perceivedBrightness(c: vec3f) -> f32 {
   return 0.299 * c.x + 0.587 * c.y + 0.114 * c.z;
 }
-
+`;
+/**
+* Largest component of a color.
+*
+* @private
+*/
+const maxComponent = `
 fn maxComponent(c: vec3f) -> f32 {
   return max(c.x, max(c.z, c.y));
 }
-
+`;
+/**
+* Metallic solved from diffuse and specular brightness.
+*
+* @private
+*/
+const solveMetallic = `
 fn solveMetallic(diffuse: f32, specular: f32, oneMinusSpecularStrength: f32) -> f32 {
   if (specular < 0.04) {
     return 0.0;
@@ -4684,8 +10019,16 @@ fn solveMetallic(diffuse: f32, specular: f32, oneMinusSpecularStrength: f32) -> 
   let D = max(b * b - 4.0 * a * c, 0.0);
   return saturateF32((-b + sqrt(D)) / (2.0 * a));
 }
-
-// Pass vColor as vec4f(1.0) when vertex colors are not in use.
+`;
+/**
+* Metallic-roughness inputs converted from specular-glossiness.
+*
+* Ported from
+* https://github.com/KhronosGroup/glTF/blob/master/extensions/Khronos/KHR_materials_pbrSpecularGlossiness/examples/convert-between-workflows/js/three.pbrUtilities.js
+*
+* @private
+*/
+const getBaseColorAndMetallicRoughnessFromSpecularGlossiness = `
 fn getBaseColorAndMetallicRoughnessFromSpecularGlossiness(
   data: ptr<function, PBRData>,
   specularGlossiness: vec4f,
@@ -4703,7 +10046,6 @@ fn getBaseColorAndMetallicRoughnessFromSpecularGlossiness(
   let epsilon = 1e-6;
   let a = 0.04;
 
-  // ported from https://github.com/KhronosGroup/glTF/blob/master/extensions/Khronos/KHR_materials_pbrSpecularGlossiness/examples/convert-between-workflows/js/three.pbrUtilities.js
   let oneMinusSpecularStrength = 1.0 - maxComponent(specular);
   data.metallic = solveMetallic(perceivedBrightness(diffuse), perceivedBrightness(specular), oneMinusSpecularStrength);
 
@@ -4717,15 +10059,49 @@ fn getBaseColorAndMetallicRoughnessFromSpecularGlossiness(
   data.opacity *= vColor.w;
 }
 `;
+/**
+* Specular glossiness
+*
+* `diffuse`, `specular` and `vColor` are expected sRGB-encoded (decoded here).
+* The diffuse texture is expected as an `*-srgb` texture, the
+* specular-glossiness texture as an `*-srgb` texture for its RGB (specular),
+* with its alpha (glossiness) linear.
+*
+* Pass `vColor` as `vec4f(1.0)` when vertex colors are not in use.
+*
+* Requires `encodeDecode`, `math.saturate` and `textureCoordinates`.
+*
+* @type {string}
+* @alias module:shaders.specularGlossiness
+*/
+var specular_glossiness_default = `
+${getDiffuse}
+${getDiffuseTextured}
+${getSpecularGlossiness}
+${getSpecularGlossinessTextured}
+${perceivedBrightness}
+${maxComponent}
+${solveMetallic}
+${getBaseColorAndMetallicRoughnessFromSpecularGlossiness}
+`;
 
-var clearcoat_default = `
-// USE_CLEARCOAT_ROUGHNESS_FROM_MAIN_TEXTURE and USE_TANGENTS are expected
-// to be declared as \`override\` bool by the composing pipeline shader.
-
+/**
+* Clearcoat from the factor.
+*
+* @private
+*/
+const getClearcoat = `
 fn getClearcoat(data: ptr<function, PBRData>, clearcoat: f32) {
   data.clearcoat = clearcoat;
 }
-
+`;
+/**
+* Clearcoat from the factor and texture, and its roughness too with
+* `USE_CLEARCOAT_ROUGHNESS_FROM_MAIN_TEXTURE`.
+*
+* @private
+*/
+const getClearcoatTextured = `
 fn getClearcoatTextured(
   data: ptr<function, PBRData>,
   clearcoat: f32,
@@ -4744,13 +10120,26 @@ fn getClearcoatTextured(
     data.clearcoatRoughness = clearcoatRoughness * texelColor.y;
   }
 }
-
+`;
+/**
+* Clearcoat roughness from the factor, unless it comes from the clearcoat
+* texture.
+*
+* @private
+*/
+const getClearcoatRoughness = `
 fn getClearcoatRoughness(data: ptr<function, PBRData>, clearcoatRoughness: f32) {
   if (!USE_CLEARCOAT_ROUGHNESS_FROM_MAIN_TEXTURE) {
     data.clearcoatRoughness = clearcoatRoughness;
   }
 }
-
+`;
+/**
+* Clearcoat roughness from the factor and texture.
+*
+* @private
+*/
+const getClearcoatRoughnessTextured = `
 fn getClearcoatRoughnessTextured(
   data: ptr<function, PBRData>,
   clearcoatRoughness: f32,
@@ -4762,9 +10151,19 @@ fn getClearcoatRoughnessTextured(
   let texCoord = getTextureCoordinatesTransformed(*data, texCoordIndex, texCoordTransform);
   data.clearcoatRoughness = clearcoatRoughness * textureSample(tex, texSampler, texCoord).y;
 }
-
+`;
+/**
+* Clearcoat normal from a normal map.
+*
+* The map perturbs `geometricNormalView`, so the coat follows the geometry and
+* its own normal map only.
+*
+* @private
+*/
+const getClearcoatNormalTextured = `
 fn getClearcoatNormalTextured(
   data: ptr<function, PBRData>,
+  geometricNormalView: vec3f,
   tex: texture_2d<f32>,
   texSampler: sampler,
   textureScale: f32,
@@ -4772,56 +10171,76 @@ fn getClearcoatNormalTextured(
   texCoordTransform: mat3x3f,
   frontFacing: bool
 ) {
-  let texCoord = getTextureCoordinatesTransformed(*data, texCoordIndex, texCoordTransform);
-
-  var normalMap = textureSample(tex, texSampler, texCoord).xyz * 2.0 - 1.0;
-  normalMap.y *= textureScale;
-  normalMap = normalize(normalMap);
-
-  let N = normalize(data.normalView);
-  let V = normalize(data.eyeDirView);
-
-  var normalView: vec3f;
-
-  if (USE_TANGENTS) {
-    let bitangent = cross(N, data.tangentView.xyz) * sign(data.tangentView.w);
-    let TBN = mat3x3f(data.tangentView.xyz, bitangent, N);
-    normalView = normalize(TBN * normalMap);
-  } else {
-    normalMap = vec3f(normalMap.xy * select(-1.0, 1.0, frontFacing), normalMap.z);
-    // make the output normalView match glTF expected right handed orientation
-    normalMap.y *= -1.0;
-    normalView = perturb(normalMap, N, V, texCoord);
-  }
-
+  let normalView = getNormalMapped(*data, normalize(geometricNormalView), tex, texSampler, textureScale, texCoordIndex, texCoordTransform, frontFacing);
   data.clearcoatNormal = normalize((data.inverseViewMatrix * vec4f(normalView, 0.0)).xyz);
 }
-
-// geometricNormalView: the un-perturbed geometric normal (world/view varying),
-// distinct from data.normalView which may already carry base normal-map perturbation.
+`;
+/**
+* Clearcoat normal from the geometric normal.
+*
+* `geometricNormalView` is the geometric normal, facing the viewer on back
+* faces, so the coat stays smooth over the base layer's normal map.
+*
+* @private
+*/
+const getClearcoatNormal = `
 fn getClearcoatNormal(data: ptr<function, PBRData>, geometricNormalView: vec3f) {
   data.clearcoatNormal = normalize((data.inverseViewMatrix * vec4f(normalize(geometricNormalView), 0.0)).xyz);
 }
-
-// IOR = 1.5, F0 = 0.04
-// as material is no longer in contact with air we calculate new IOR on the
-// clear coat and material interface
+`;
+/**
+* Base layer F0 under the clearcoat (IOR = 1.5, F0 = 0.04).
+*
+* The material is no longer in contact with air, so a new IOR is calculated for
+* the clearcoat and material interface.
+*
+* @private
+*/
+const f0ClearcoatToSurface = `
 fn f0ClearcoatToSurface(f0: vec3f) -> vec3f {
   return saturateVec3(f0 * (f0 * (0.941892 - 0.263008 * f0) + 0.346479) - 0.0285998);
 }
 `;
+/**
+* Clearcoat
+*
+* Textures are expected linear: clearcoat in R, roughness in G.
+*
+* Requires `math.saturate`, `normal` and `textureCoordinates`. Overrides
+* `USE_CLEARCOAT_ROUGHNESS_FROM_MAIN_TEXTURE`.
+*
+* @type {string}
+* @alias module:shaders.clearcoat
+*/
+var clearcoat_default = `
+${getClearcoat}
+${getClearcoatTextured}
+${getClearcoatRoughness}
+${getClearcoatRoughnessTextured}
+${getClearcoatNormalTextured}
+${getClearcoatNormal}
+${f0ClearcoatToSurface}
+`;
 
-var sheen_color_default = `
-// USE_SHEEN_ROUGHNESS_FROM_MAIN_TEXTURE, DEPTH_PASS_ONLY and
-// DEPTH_PRE_PASS_ONLY are expected to be declared as \`override\` bool by the
-// composing pipeline shader.
-
+/**
+* Sheen color from the factor.
+*
+* @private
+*/
+const getSheenColor = `
 fn getSheenColor(data: ptr<function, PBRData>, sheenColor: vec4f) {
   if (!DEPTH_PASS_ONLY && !DEPTH_PRE_PASS_ONLY) {
     data.sheenColor = decode(sheenColor, SRGB).xyz;
   }
 }
-
+`;
+/**
+* Sheen color from the factor and texture, and its roughness too with
+* `USE_SHEEN_ROUGHNESS_FROM_MAIN_TEXTURE`.
+*
+* @private
+*/
+const getSheenColorTextured = `
 fn getSheenColorTextured(
   data: ptr<function, PBRData>,
   sheenColor: vec4f,
@@ -4842,13 +10261,26 @@ fn getSheenColorTextured(
     data.sheenRoughness = sheenRoughness * texelColor.w;
   }
 }
-
+`;
+/**
+* Sheen roughness from the factor, unless it comes from the sheen color
+* texture.
+*
+* @private
+*/
+const getSheenRoughness = `
 fn getSheenRoughness(data: ptr<function, PBRData>, sheenRoughness: f32) {
   if (!USE_SHEEN_ROUGHNESS_FROM_MAIN_TEXTURE) {
     data.sheenRoughness = sheenRoughness;
   }
 }
-
+`;
+/**
+* Sheen roughness from the factor and texture.
+*
+* @private
+*/
+const getSheenRoughnessTextured = `
 fn getSheenRoughnessTextured(
   data: ptr<function, PBRData>,
   sheenRoughness: f32,
@@ -4860,17 +10292,63 @@ fn getSheenRoughnessTextured(
   let texCoord = getTextureCoordinatesTransformed(*data, texCoordIndex, texCoordTransform);
   data.sheenRoughness = sheenRoughness * textureSample(tex, texSampler, texCoord).w;
 }
-
+`;
+/**
+* Albedo scaling of the base layer under sheen.
+*
+* https://github.com/KhronosGroup/glTF/blob/master/extensions/2.0/Khronos/KHR_materials_sheen/README.md#albedo-scaling-technique
+* https://dassaultsystemes-technology.github.io/EnterprisePBRShadingModel/spec-2021x.md.html#appendix/energycompensation/sheenbrdf
+*
+* `data.sheenAlbedoScaling = 1.0 - max3(data.sheenColor) * E(VdotN)` needs a
+* LUT. The energy reduction from sheen only varies between 0.13 and 0.18 across
+* roughness, so we approximate it as a constant value of 0.157.
+* https://drive.google.com/file/d/1T0D1VSyR4AllqIJTQAraEIzjlb5h4FKH/view?usp=sharing
+*
+* @private
+*/
+const getSheenAlbedoScaling = `
 fn getSheenAlbedoScaling(data: ptr<function, PBRData>) {
   data.sheenAlbedoScaling = 1.0 - 0.157 * max3(data.sheenColor);
 }
 `;
+/**
+* Sheen color
+*
+* `sheenColor` is expected sRGB-encoded (decoded here), `tex` as an `*-srgb`
+* texture (linear when sampled) for the color, with the roughness in its
+* alpha.
+*
+* Requires `encodeDecode`, `math.max3` and `textureCoordinates`. Overrides
+* `USE_SHEEN_ROUGHNESS_FROM_MAIN_TEXTURE`, `DEPTH_PASS_ONLY` and
+* `DEPTH_PRE_PASS_ONLY`.
+*
+* @type {string}
+* @alias module:shaders.sheenColor
+*/
+var sheen_color_default = `
+${getSheenColor}
+${getSheenColorTextured}
+${getSheenRoughness}
+${getSheenRoughnessTextured}
+${getSheenAlbedoScaling}
+`;
 
-var transmission_default = `
+/**
+* Transmission from the factor.
+*
+* @private
+*/
+const getTransmission = `
 fn getTransmission(data: ptr<function, PBRData>, transmission: f32) {
   data.transmission = transmission;
 }
-
+`;
+/**
+* Transmission from the factor and texture.
+*
+* @private
+*/
+const getTransmissionTextured = `
 fn getTransmissionTextured(
   data: ptr<function, PBRData>,
   transmission: f32,
@@ -4882,49 +10360,83 @@ fn getTransmissionTextured(
   let texCoord = getTextureCoordinatesTransformed(*data, texCoordIndex, texCoordTransform);
   data.transmission = transmission * textureSample(tex, texSampler, texCoord).x;
 }
-
+`;
+/**
+* Roughness scaled with IOR, so that an IOR of 1.0 results in no microfacet
+* refraction and an IOR of 1.5 results in the default amount of microfacet
+* refraction.
+*
+* @private
+*/
+const applyIorToRoughness = `
 fn applyIorToRoughness(roughness: f32, ior: f32) -> f32 {
-  // Scale roughness with IOR so that an IOR of 1.0 results in no microfacet refraction and
-  // an IOR of 1.5 results in the default amount of microfacet refraction.
   return roughness * saturateF32(ior * 2.0 - 2.0);
 }
-
+`;
+/**
+* Refracted ray through the volume.
+*
+* `modelScale` is the rotation-independent scaling of the model matrix, as the
+* thickness is specified in local space.
+*
+* @private
+*/
+const getVolumeTransmissionRay = `
 fn getVolumeTransmissionRay(n: vec3f, v: vec3f, thickness: f32, ior: f32, modelMatrix: mat4x4f) -> vec3f {
-  // Direction of refracted light.
   let refractionVector = refract(-v, normalize(n), 1.0 / ior);
 
-  // Compute rotation-independant scaling of the model matrix.
   var modelScale: vec3f;
   modelScale.x = length(modelMatrix[0].xyz);
   modelScale.y = length(modelMatrix[1].xyz);
   modelScale.z = length(modelMatrix[2].xyz);
 
-  // The thickness is specified in local space.
   return normalize(refractionVector) * thickness * modelScale;
 }
-
-// WGSL has no isInf builtin: doubling a true IEEE-754 infinity leaves it
-// unchanged, which is a portable way to detect it.
+`;
+/**
+* Whether `x` is an IEEE-754 infinity: doubling one leaves it unchanged.
+*
+* @private
+*/
+const isInfF32 = `
 fn isInfF32(x: f32) -> bool {
   return x != 0.0 && x * 2.0 == x;
 }
-
-// Compute attenuated light as it travels through a volume.
+`;
+/**
+* Light attenuated as it travels through a volume, using Beer's law.
+*
+* An `attenuationDistance` of zero or infinity means +∞: the transmitted color
+* is not attenuated at all.
+*
+* @private
+*/
+const applyVolumeAttenuation = `
 fn applyVolumeAttenuation(radiance: vec3f, transmissionDistance: f32, attenuationColor: vec3f, attenuationDistance: f32) -> vec3f {
   if (isInfF32(attenuationDistance) || attenuationDistance == 0.0) {
-    // Attenuation distance is +∞ (which we indicate by zero or infinity), i.e. the transmitted color is not attenuated at all.
     return radiance;
   } else {
-    // Compute light attenuation using Beer's law.
     let transmittance = pow(attenuationColor, vec3f(transmissionDistance / attenuationDistance));
     return transmittance * radiance;
   }
 }
-
+`;
+/**
+* Thickness from the factor.
+*
+* @private
+*/
+const getThickness = `
 fn getThickness(data: ptr<function, PBRData>, thickness: f32) {
   data.thickness = thickness;
 }
-
+`;
+/**
+* Thickness from the factor and texture.
+*
+* @private
+*/
+const getThicknessTextured = `
 fn getThicknessTextured(
   data: ptr<function, PBRData>,
   thickness: f32,
@@ -4936,13 +10448,25 @@ fn getThicknessTextured(
   let texCoord = getTextureCoordinatesTransformed(*data, texCoordIndex, texCoordTransform);
   data.thickness = thickness * textureSample(tex, texSampler, texCoord).y;
 }
-
+`;
+/**
+* Volume attenuation color and distance.
+*
+* @private
+*/
+const getAttenuation = `
 fn getAttenuation(data: ptr<function, PBRData>, attenuationColor: vec3f, attenuationDistance: f32) {
   data.attenuationColor = attenuationColor;
   data.attenuationDistance = attenuationDistance;
 }
-
-// USE_VOLUME is expected to be declared as \`override\` bool by the composing pipeline shader.
+`;
+/**
+* Diffuse transmission thickness, scaled by the model's average scale with
+* `USE_VOLUME`.
+*
+* @private
+*/
+const applyDiffuseTransmissionThickness = `
 fn applyDiffuseTransmissionThickness(data: ptr<function, PBRData>, modelMatrix: mat4x4f) {
   if (USE_VOLUME) {
     data.diffuseTransmissionThickness = data.thickness
@@ -4951,7 +10475,13 @@ fn applyDiffuseTransmissionThickness(data: ptr<function, PBRData>, modelMatrix: 
     data.diffuseTransmissionThickness = 1.0;
   }
 }
-
+`;
+/**
+* Diffuse transmission from the factors.
+*
+* @private
+*/
+const getDiffuseTransmission = `
 fn getDiffuseTransmission(
   data: ptr<function, PBRData>,
   diffuseTransmission: f32,
@@ -4962,10 +10492,16 @@ fn getDiffuseTransmission(
   data.diffuseTransmissionColor = diffuseTransmissionColor;
   applyDiffuseTransmissionThickness(data, modelMatrix);
 }
-
-// diffuseTransmissionTexture only (no diffuseTransmissionColorTexture): the
-// transmission factor is sampled from its alpha channel, the color stays the
-// raw factor untinted by any texture.
+`;
+/**
+* Diffuse transmission with the strength texture only (no color texture).
+*
+* The transmission factor is sampled from its alpha channel, the color stays
+* the raw factor untinted by any texture.
+*
+* @private
+*/
+const getDiffuseTransmissionStrengthTextured = `
 fn getDiffuseTransmissionStrengthTextured(
   data: ptr<function, PBRData>,
   diffuseTransmission: f32,
@@ -4981,10 +10517,16 @@ fn getDiffuseTransmissionStrengthTextured(
   data.diffuseTransmissionColor = diffuseTransmissionColor;
   applyDiffuseTransmissionThickness(data, modelMatrix);
 }
-
-// diffuseTransmissionColorTexture only (no diffuseTransmissionTexture): the
-// color factor is tinted by the texture's RGB, the transmission strength
-// stays the raw factor untouched by any texture.
+`;
+/**
+* Diffuse transmission with the color texture only (no strength texture).
+*
+* The color factor is tinted by the texture's RGB, the transmission strength
+* stays the raw factor untouched by any texture.
+*
+* @private
+*/
+const getDiffuseTransmissionColorTextured = `
 fn getDiffuseTransmissionColorTextured(
   data: ptr<function, PBRData>,
   diffuseTransmission: f32,
@@ -5000,7 +10542,13 @@ fn getDiffuseTransmissionColorTextured(
   data.diffuseTransmissionColor = diffuseTransmissionColor * textureSample(colorTex, colorTexSampler, colorTexCoord).xyz;
   applyDiffuseTransmissionThickness(data, modelMatrix);
 }
-
+`;
+/**
+* Diffuse transmission with both the strength and color textures.
+*
+* @private
+*/
+const getDiffuseTransmissionTextured = `
 fn getDiffuseTransmissionTextured(
   data: ptr<function, PBRData>,
   diffuseTransmission: f32,
@@ -5025,8 +10573,18 @@ fn getDiffuseTransmissionTextured(
   data.diffuseTransmissionColor = tintedDiffuseTransmissionColor;
   applyDiffuseTransmissionThickness(data, modelMatrix);
 }
-
-// "Mipped Bicubic Texture Filtering" (https://www.shadertoy.com/view/4df3Dn)
+`;
+/**
+* Mipped bicubic texture filtering.
+*
+* https://www.shadertoy.com/view/4df3Dn
+*
+* `textureBicubicG0`/`textureBicubicG1` are the two amplitude functions,
+* `textureBicubicH0`/`textureBicubicH1` the two offset functions.
+*
+* @private
+*/
+const textureBicubic = `
 const ONE_OVER_SIX: f32 = 1.0 / 6.0;
 
 fn textureBicubicW0(a: f32) -> f32 {
@@ -5045,7 +10603,6 @@ fn textureBicubicW3(a: f32) -> f32 {
   return ONE_OVER_SIX * (a * a * a);
 }
 
-// g0 and g1 are the two amplitude functions
 fn textureBicubicG0(a: f32) -> f32 {
   return textureBicubicW0(a) + textureBicubicW1(a);
 }
@@ -5054,7 +10611,6 @@ fn textureBicubicG1(a: f32) -> f32 {
   return textureBicubicW2(a) + textureBicubicW3(a);
 }
 
-// h0 and h1 are the two offset functions
 fn textureBicubicH0(a: f32) -> f32 {
   return -1.0 + textureBicubicW1(a) / (textureBicubicW0(a) + textureBicubicW1(a));
 }
@@ -5102,7 +10658,46 @@ fn textureBicubic(tex: texture_2d<f32>, texSampler: sampler, uv: vec2f, lod: f32
   return mix(floorSample, ceilSample, fract(lod));
 }
 `;
+/**
+* Transmission
+*
+* Transmission, volume and diffuse transmission inputs, and the bicubic
+* sampling of the captured framebuffer.
+*
+* Textures are expected linear (transmission in R, thickness in G, diffuse
+* transmission in A), except the diffuse transmission color texture, expected
+* as an `*-srgb` texture (linear when sampled). `attenuationColor` and
+* `diffuseTransmissionColor` are expected linear.
+*
+* Requires `math.saturate` and `textureCoordinates`. Overrides `USE_VOLUME`.
+*
+* @type {string}
+* @alias module:shaders.transmission
+*/
+var transmission_default = `
+${getTransmission}
+${getTransmissionTextured}
+${applyIorToRoughness}
+${getVolumeTransmissionRay}
+${isInfF32}
+${applyVolumeAttenuation}
+${getThickness}
+${getThicknessTextured}
+${getAttenuation}
+${applyDiffuseTransmissionThickness}
+${getDiffuseTransmission}
+${getDiffuseTransmissionStrengthTextured}
+${getDiffuseTransmissionColorTextured}
+${getDiffuseTransmissionTextured}
+${textureBicubic}
+`;
 
+/**
+* Alpha test
+*
+* @type {string}
+* @alias module:shaders.alpha
+*/
 var alpha_default = `
 fn alphaTest(data: ptr<function, PBRData>, alphaCutoff: f32) {
   if (data.opacity < alphaCutoff) {
@@ -5112,26 +10707,28 @@ fn alphaTest(data: ptr<function, PBRData>, alphaCutoff: f32) {
 `;
 
 /**
-* Ambient Occlusion
+* Ambient occlusion
 *
-* Split into parts because its two consumers share only the multi-bounce model:
-* the material shader needs the texture read (and with it PBRData),
-* post-processing needs the screen-space mix.
+* Split into parts so a shader includes only what it uses: the multi-bounce
+* model, specular occlusion, and the material's occlusion texture read (which
+* needs `PBRData`).
 *
-* @type {object}
-* @name ambientOcclusion
-* @static
+* @namespace Module:shaders.ambientOcclusion
 */
 /**
-* GtaoMultiBounce: Jimenez et al. 2016, "Practical Realtime Strategies for
-* Accurate Indirect Occlusion"
-* https://github.com/google/filament/blob/e1dfea0f121f3ee0e552fc010f0dde5ed9c7e783/shaders/src/ambient_occlusion.fs
-* https://google.github.io/filament/Materials.md.html#materialdefinitions/materialblock/lighting:multibounceambientocclusion
+* Multi-bounce ambient occlusion
+*
 * Returns a color ambient occlusion based on a pre-computed visibility term.
 * The albedo term is meant to be the diffuse color or f0 for the diffuse and
 * specular terms respectively.
 *
-* @member {string}
+* GtaoMultiBounce: Jimenez et al. 2016, "Practical Realtime Strategies for
+* Accurate Indirect Occlusion"
+* https://github.com/google/filament/blob/e1dfea0f121f3ee0e552fc010f0dde5ed9c7e783/shaders/src/ambient_occlusion.fs
+* https://google.github.io/filament/Materials.md.html#materialdefinitions/materialblock/lighting:multibounceambientocclusion
+*
+* @type {string}
+* @alias module:shaders.ambientOcclusion.multiBounce
 */
 const multiBounce = `
 fn gtaoMultiBounce(visibility: f32, albedo: vec3f) -> vec3f {
@@ -5147,8 +10744,10 @@ fn multiBounceAO(visibility: f32, albedo: vec3f, color: ptr<function, vec3f>) {
 }
 `;
 /**
-* Specular occlusion derived from the diffuse visibility term, after Lagarde
-* and de Rousiers 2014, "Moving Frostbite to PBR".
+* Specular occlusion
+*
+* Derived from the diffuse visibility term, after Lagarde and de Rousiers 2014,
+* "Moving Frostbite to PBR".
 *
 * Reusing the diffuse visibility for the specular lobe over-occludes a smooth
 * surface, whose lobe is narrow enough to miss the occluder entirely.
@@ -5163,9 +10762,10 @@ fn multiBounceAO(visibility: f32, albedo: vec3f, color: ptr<function, vec3f>) {
 * of that step and reads as binary speckle on grazing surfaces. This one is
 * monotone and branchless, and needs no bent normal.
 *
-* Requires {@link multiBounce} for the coloured variant.
+* Requires `math.saturate`, and `multiBounce` for `multiBounceSpecularAO`.
 *
-* @member {string}
+* @type {string}
+* @alias module:shaders.ambientOcclusion.specular
 */
 const specular = `
 fn specularAO(NdotV: f32, visibility: f32, linearRoughness: f32) -> f32 {
@@ -5179,9 +10779,15 @@ fn multiBounceSpecularAO(visibility: f32, f0: vec3f, color: ptr<function, vec3f>
 }
 `;
 /**
-* The material's occlusion texture read.
+* Occlusion texture
 *
-* @member {string}
+* The material's occlusion texture read. `tex` is expected linear, with the
+* occlusion in R.
+*
+* Requires `textureCoordinates`.
+*
+* @type {string}
+* @alias module:shaders.ambientOcclusion.texture
 */
 const texture = `
 fn getAmbientOcclusion(
@@ -5197,10 +10803,15 @@ fn getAmbientOcclusion(
 }
 `;
 
+/**
+* Depth unpack
+*
+* Unpacks a [0, 1] depth stored in RGBA8 by `depthPack`.
+*
+* @type {string}
+* @alias module:shaders.depthUnpack
+*/
 var depth_unpack_default = `
-// DEPTH_PACK_FAR is expected to be declared as \`override\` f32 by the
-// composing pipeline shader (shared with depth-pack.js and pcf.js).
-
 fn unpackDepth(rgba_depth: vec4f) -> f32 {
   let bit_shift = vec4f(1.0 / (256.0 * 256.0 * 256.0), 1.0 / (256.0 * 256.0), 1.0 / 256.0, 1.0);
   return dot(rgba_depth, bit_shift);
@@ -5839,9 +11450,9 @@ var reflection_probe_default$1 = ({ ctx, frameGraph }) => ({
 			cached.luminanceScale = luminanceScale;
 			dirty = true;
 		}
-		cached.sunDirection ??= create();
+		cached.sunDirection ??= create$2();
 		if (sunPosition) {
-			normalize$1(set(cached.sunDirection, sunPosition));
+			normalize$1(set$1(cached.sunDirection, sunPosition));
 			cached.sunCosCutoff = Math.cos(SUN_ANGULAR_RADIUS + SUN_MASK_TEXELS * Math.PI / envMap.height);
 		} else cached.sunCosCutoff = NO_SUN_MASK;
 		if (!dirty) return;
@@ -5857,11 +11468,11 @@ var reflection_probe_default$1 = ({ ctx, frameGraph }) => ({
 	*/
 	updatePrebakedReflectionProbeEntity(entity) {
 		const { data } = entity.reflectionProbe;
-		let cached = this.cache[entity.id];
+		const cached = this.cache[entity.id];
 		if (!cached || cached.data !== data) {
 			if (cached) this.disposeResources(cached.resources);
 			const resources = this.createPrebakedResources(data);
-			cached = this.cache[entity.id] = {
+			this.cache[entity.id] = {
 				resources,
 				envMap: null,
 				data
@@ -5896,19 +11507,24 @@ var reflection_probe_default$1 = ({ ctx, frameGraph }) => ({
 	/**
 	* Records every probe's outputs into this frame's graph, and the bake for
 	* those whose environment changed under them.
+	*
+	* Returns whether a bake was declared.
 	*/
 	declareReflectionProbes(entities) {
+		let declared = false;
 		for (let i = 0; i < entities.length; i++) {
 			const entity = entities[i];
 			const cached = this.cache[entity.id];
 			if (!entity.reflectionProbe || !cached?.needsBake || !cached.envMap) continue;
 			this.declareBake(entity, cached);
+			declared = true;
 		}
+		return declared;
 	},
 	updateRotation(entity, modelMatrix) {
 		const probe = entity._reflectionProbe;
 		if (!probe) return;
-		probe.rotation = getEnvironmentRotation(probe.rotation ?? create$3(), modelMatrix);
+		probe.rotation = getEnvironmentRotation(probe.rotation ?? create$6(), modelMatrix);
 	},
 	dispose(entities) {
 		if (entities) for (let i = 0; i < entities.length; i++) {
@@ -6001,7 +11617,6 @@ function toLinear([r, g, b, a], out = []) {
 }
 
 const MIN_NEAR = .01;
-const FAR_ENOUGH = 1e6;
 /** Light components that can cast, in the order buckets index them. */
 const LIGHT_KINDS = [
 	"directionalLight",
@@ -6021,10 +11636,10 @@ const nameSuffix = (scope) => scope ? `.${scope}` : "";
 /** Distance from a point to the nearest point of a world-space AABB. */
 const closestDistance = (worldBounds, point) => {
 	const [min, max] = worldBounds;
-	TEMP_VEC3[0] = Math.max(min[0], Math.min(point[0], max[0]));
-	TEMP_VEC3[1] = Math.max(min[1], Math.min(point[1], max[1]));
-	TEMP_VEC3[2] = Math.max(min[2], Math.min(point[2], max[2]));
-	return distance(point, TEMP_VEC3);
+	TEMP_VEC3$4[0] = Math.max(min[0], Math.min(point[0], max[0]));
+	TEMP_VEC3$4[1] = Math.max(min[1], Math.min(point[1], max[1]));
+	TEMP_VEC3$4[2] = Math.max(min[2], Math.min(point[2], max[2]));
+	return distance$1(point, TEMP_VEC3$4);
 };
 /** Where a light stops contributing; only the falling-off kinds declare one. */
 const lightRange = (light) => light.range ?? 0;
@@ -6067,7 +11682,7 @@ var shadow_mapping_default = ({ frameGraph }) => ({
 				near: 0,
 				far: 0,
 				radiusUV: [0, 0],
-				projectionMatrix: create$1(),
+				projectionMatrix: create$5(),
 				texture: void 0
 			};
 			light._shadows.set(scope, shadow);
@@ -6091,7 +11706,7 @@ var shadow_mapping_default = ({ frameGraph }) => ({
 		return (worldBounds) => isAABBInFrustum(worldBounds, TEMP_FRUSTUM);
 	},
 	computeLightProperties(lightEntity, light, participants, shadow) {
-		light._sceneBboxInLightSpace ??= create$6();
+		light._sceneBboxInLightSpace ??= create$1();
 		const perspective = !lightEntity.directionalLight;
 		const inVolume = perspective ? this.getLightVolumeTest(lightEntity, light) : null;
 		empty(light._sceneBboxInLightSpace);
@@ -6125,22 +11740,24 @@ var shadow_mapping_default = ({ frameGraph }) => ({
 			shadow.far = Math.max(shadow.near + MIN_NEAR, -boxMin[2]);
 		}
 		if (lightEntity.directionalLight) {
-			const size$1 = size(light._sceneBboxInLightSpace, TEMP_VEC3);
+			const size$1 = size(light._sceneBboxInLightSpace, TEMP_VEC3$4);
 			shadow.radiusUV[0] = light.bulbRadius / size$1[0];
 			shadow.radiusUV[1] = light.bulbRadius / size$1[1];
 		} else {
 			const halfFov = lightEntity.spotLight ? lightEntity.spotLight.outerConeAngle : Math.PI / 4;
 			const nearPlaneSize = 2 * shadow.near * Math.tan(halfFov);
-			const scale = lightEntity.areaLight ? lightEntity.transform.scale : void 0;
-			shadow.radiusUV[0] = light.bulbRadius * (scale ? scale[0] : 1) / nearPlaneSize;
-			shadow.radiusUV[1] = light.bulbRadius * (scale ? scale[1] : 1) / nearPlaneSize;
+			const { areaLight } = lightEntity;
+			const extentX = areaLight ? 2 * length(areaLight._halfExtentX) : 1;
+			const extentY = areaLight ? 2 * length(areaLight._halfExtentY) : 1;
+			shadow.radiusUV[0] = light.bulbRadius * extentX / nearPlaneSize;
+			shadow.radiusUV[1] = light.bulbRadius * extentY / nearPlaneSize;
 		}
 	},
 	/** Radial near/far for a point light's cube projection, fitted to the scene. */
 	computePointLightProperties(lightEntity, light, participants, shadow) {
 		const lightPosition = lightEntity._transform.worldPosition;
 		const range = light.range ?? 0;
-		light._sceneBbox ??= create$6();
+		light._sceneBbox ??= create$1();
 		empty(light._sceneBbox);
 		for (let i = 0; i < participants.length; i++) {
 			const worldBounds = participants[i].transform.worldBounds;
@@ -6149,7 +11766,7 @@ var shadow_mapping_default = ({ frameGraph }) => ({
 		}
 		const points = getCorners(light._sceneBbox, TEMP_BOUNDS_POINTS);
 		let far = MIN_NEAR;
-		for (let i = 0; i < points.length; i++) far = Math.max(far, distance(lightPosition, points[i]));
+		for (let i = 0; i < points.length; i++) far = Math.max(far, distance$1(lightPosition, points[i]));
 		if (range > 0) far = Math.min(far, range);
 		shadow.near = Math.max(MIN_NEAR, closestDistance(light._sceneBbox, lightPosition));
 		shadow.far = Math.max(shadow.near + MIN_NEAR, far);
@@ -6193,11 +11810,11 @@ var shadow_mapping_default = ({ frameGraph }) => ({
 	* scope — which is why each declaration produces a {@link LightShadow} keyed
 	* by that scope rather than a set of fields on the component.
 	*/
-	declareShadowMaps(entities, renderers, layer) {
-		const key = `shadowMaps.${layer ?? ""}`;
+	declareShadowMaps(entities, renderers, layer = "") {
+		const key = `shadowMaps.${layer}`;
 		const memoized = frameGraph.blackboard.get(key);
 		if (memoized) return memoized;
-		const scope = layer ?? "";
+		const scope = layer;
 		for (let i = 0; i < entities.length; i++) for (const kind of LIGHT_KINDS) {
 			const light = entities[i][kind];
 			if (light) this.getLightShadow(light, scope).texture = void 0;
@@ -6297,9 +11914,9 @@ var shadow_mapping_default = ({ frameGraph }) => ({
 		};
 		if (shadow.cubemap) {
 			this.computePointLightProperties(lightEntity, light, participants, shadow);
-			const projectionMatrix = create$1();
+			const projectionMatrix = create$5();
 			for (let face = 0; face < 6; face++) {
-				const { viewMatrix } = getCubeFaceCamera(face, lightEntity._transform.worldPosition, shadow.near, shadow.far, create$1(), projectionMatrix);
+				const { viewMatrix } = getCubeFaceCamera(face, lightEntity._transform.worldPosition, shadow.near, shadow.far, create$5(), projectionMatrix);
 				shadowPass(`pointLightShadowMap${lightEntity.id}Face${face}`, shadow.layer * 6 + face, {
 					projectionMatrix,
 					viewMatrix
@@ -6338,7 +11955,8 @@ const resetGraphState = (state) => {
 /** Guards a phase-restricted call. */
 const requirePhase = (state, expected, what, hint) => {
 	if (state.phase === expected) return;
-	throw new Error(`${NAMESPACE}: ${what} while the frame graph is "${state.phase}" — only valid while "${expected}".${hint ? ` ${hint}` : ""}`);
+	const message = `${NAMESPACE}: ${what} while the frame graph is "${state.phase}" — only valid while "${expected}".`;
+	throw new Error(hint ? `${message} ${hint}` : message);
 };
 const isTextureDescriptor = (descriptor) => "width" in descriptor;
 
@@ -6363,40 +11981,40 @@ const isTextureDescriptor = (descriptor) => "width" in descriptor;
 const EFFECT_ORDER = [
 	{
 		name: "ssao",
-		load: () => import("./_chunks/ssao-rPRcBHo3.js")
+		load: () => import("./_chunks/ssao-DJm9jtQ1.js")
 	},
 	{
 		name: "taa",
-		load: () => import("./_chunks/taa-C6j99f8f.js")
+		load: () => import("./_chunks/taa-c-MECNmu.js")
 	},
 	{
 		name: "dof",
-		load: () => import("./_chunks/dof-DNtI1JH4.js")
+		load: () => import("./_chunks/dof-BKKBI2tf.js")
 	},
 	{
 		name: "motionBlur",
-		load: () => import("./_chunks/motion-blur-DOOeS4ov.js")
+		load: () => import("./_chunks/motion-blur-_J6EUxlf.js")
 	},
 	{
 		name: "bloom",
-		load: () => import("./_chunks/bloom-DWMLnXd6.js")
+		load: () => import("./_chunks/bloom-CAz0gL0K.js")
 	},
 	{
 		name: "lensFlare",
-		load: () => import("./_chunks/lens-flare-C2JWEC85.js")
+		load: () => import("./_chunks/lens-flare-BZo2ewIx.js")
 	},
 	{
 		name: "combine",
-		load: () => import("./_chunks/combine-Cjdv9ZY_.js"),
+		load: () => import("./_chunks/combine-spmHOBpI.js"),
 		unconditional: true
 	},
 	{
 		name: "smaa",
-		load: () => import("./_chunks/smaa-jFjTPuK9.js")
+		load: () => import("./_chunks/smaa-8cpNDmIq.js")
 	},
 	{
 		name: "final",
-		load: () => import("./_chunks/final-D9j1-emJ.js"),
+		load: () => import("./_chunks/final-FBKfsxGJ.js"),
 		unconditional: true
 	}
 ];
@@ -6404,6 +12022,11 @@ const EFFECT_ORDER = [
 const DEFAULT_STAGE = "postProcessing";
 /** An effect's stage, resolved for one camera. */
 const resolveStage = (effect, cameraEntity) => (typeof effect.stage === "function" ? effect.stage(cameraEntity) : effect.stage) ?? DEFAULT_STAGE;
+function* enabledEffectEntries(cameraEntity) {
+	const component = cameraEntity.postProcessing;
+	if (!component) return;
+	for (const entry of EFFECT_ORDER) if (entry.unconditional || component[entry.name]) yield entry;
+}
 const constantsKey = (constants) => Object.keys(constants).toSorted(compareStrings).map((key) => `${key}=${constants[key]}`).join("|");
 /**
 * Stable identity for a shader generator, so two sub-passes sharing a name but
@@ -6455,6 +12078,19 @@ var post_processing_default = ({ ctx, frameGraph }) => ({
 			this.postProcessingLoading.set(name, loading);
 		}
 		return loading;
+	},
+	loadPostProcessing(cameraEntity, pending) {
+		for (const entry of enabledEffectEntries(cameraEntity)) {
+			const loading = this.loadPostProcessingEffect(entry);
+			const assets = loading ? (async () => {
+				await loading;
+				return this.postProcessingEffects.get(entry.name)?.load?.(ctx);
+			})() : this.postProcessingEffects.get(entry.name)?.load?.(ctx);
+			if (!assets) continue;
+			pending ??= [];
+			pending.push(assets);
+		}
+		return pending;
 	},
 	/**
 	* Pex-gpu keys compiled pipelines by descriptor identity, so each shader
@@ -6632,13 +12268,9 @@ var post_processing_default = ({ ctx, frameGraph }) => ({
 	* reason, and an effect whose inputs are missing sits the frame out anyway.
 	*/
 	*enabledPostProcessingEffects(cameraEntity) {
-		const component = cameraEntity.postProcessing;
-		if (!component) return;
-		for (const registration of EFFECT_ORDER) {
-			const { name, unconditional } = registration;
-			if (!unconditional && !component[name]) continue;
-			this.loadPostProcessingEffect(registration);
-			const effect = this.postProcessingEffects.get(name);
+		for (const entry of enabledEffectEntries(cameraEntity)) {
+			this.loadPostProcessingEffect(entry);
+			const effect = this.postProcessingEffects.get(entry.name);
 			if (effect) yield effect;
 		}
 	},
@@ -6734,6 +12366,7 @@ var fullscreen_geometry_default = (ctx) => perContext.getOrInsertComputed(ctx, (
 }));
 
 var blit_exports = /* @__PURE__ */ __exportAll({ blitShader: () => blitShader });
+const PASS_DEFINE$5 = { premultipliedAlpha: "USE_PREMULTIPLIED_ALPHA" };
 const blitShader = (defines = /* @__PURE__ */ new Set(), options = {}) => {
 	const hooks = options.hooks || {};
 	return `
@@ -6760,6 +12393,8 @@ fn vertexMain(input: VertexInput) -> VertexOutput {
 
 ${encode_decode_default}
 
+${defineOverrides([PASS_DEFINE$5], defines)}
+
 ${hooks.fragDeclarationsEnd ?? ""}
 
 ${fragmentOutputStruct()}
@@ -6770,7 +12405,7 @@ fn fragmentMain(input: VertexOutput) -> FragmentOutput {
   var color = textureSample(uTexture, uTextureSampler, input.texCoord0);
   color = encode(color, SRGB);
 
-  ${defines.has("USE_PREMULTIPLIED_ALPHA") ? `// A canvas configured "premultiplied" reads the values as stored, so the
+  ${getDefineFlags(PASS_DEFINE$5, defines).premultipliedAlpha ? `// A canvas configured "premultiplied" reads the values as stored, so the
   // multiply belongs after the transfer function, not before it: the
   // compositor wants encode(rgb) * a, and premultiplying in linear space
   // would hand it encode(rgb * a).
@@ -6871,9 +12506,10 @@ fn fragmentMain(input: VertexOutput) -> @builtin(frag_depth) f32 {
   // source texel coordinate directly — no sampler, no UV remap.
   let coord = vec2i(input.position.xy);
 
-  var nearest = 1.0;
+  // Reversed-Z: the closest sample is the largest.
+  var nearest = 0.0;
   for (var i = 0; i < ${Math.max(1, Math.trunc(sampleCount))}; i++) {
-    nearest = min(nearest, textureLoad(uDepthTexture, coord, i));
+    nearest = max(nearest, textureLoad(uDepthTexture, coord, i));
   }
 
   return nearest;
@@ -6999,7 +12635,6 @@ var RenderTextures = class {
 const BLIT_WGSL = blitShader();
 const BLIT_PREMULTIPLIED_WGSL = blitShader(/* @__PURE__ */ new Set(["USE_PREMULTIPLIED_ALPHA"]));
 const GRAB_PASS_WGSL = grabPassShader();
-create$4();
 /**
 * Render pipeline system
 *
@@ -7083,7 +12718,11 @@ var render_pipeline_default = ({ ctx, frameGraph }) => ({
 	/** Always produced. Effects add to it — "normal", "emissive". */
 	outputs: /* @__PURE__ */ new Set(["color", "depth"]),
 	colorFormat: "rgba16float",
-	depthFormat: "depth24plus",
+	/**
+	* Float, for reversed-Z to have precision to spend near 0. `depth24plus` may
+	* be a 24-bit integer, which reversing gains nothing on.
+	*/
+	depthFormat: "depth32float",
 	/**
 	* Outputs whose contents are not colour, and so want neither the working
 	* colour format nor its channel count. Motion vectors are a screen-space
@@ -7140,7 +12779,12 @@ var render_pipeline_default = ({ ctx, frameGraph }) => ({
 		});
 		if (!transmitted) draw("renderBackground", entitiesInView, options);
 	},
-	async update(entities, options = {}) {
+	load(entities) {
+		let pending;
+		for (const entity of entities) if (entity.camera) pending = this.loadPostProcessing(entity, pending);
+		return pending && Promise.allSettled(pending);
+	},
+	update(entities, options = {}) {
 		const { time = 0, frameIndex = 0, renderers = [], drawToScreen = true } = options;
 		this.time = time;
 		this.frameIndex = frameIndex;
@@ -7160,7 +12804,7 @@ var render_pipeline_default = ({ ctx, frameGraph }) => ({
 		const viewId = cameraEntity.id;
 		const outputs = new Set(this.outputs);
 		for (const name of this.postProcessingOutputs(cameraEntity)) outputs.add(name);
-		await frameGraph.stage("outputs", {
+		frameGraph.stage("outputs", {
 			outputs,
 			renderView
 		});
@@ -7266,7 +12910,7 @@ var render_pipeline_default = ({ ctx, frameGraph }) => ({
 				name: label,
 				depth: {
 					texture: resolved,
-					depthClearValue: 1
+					depthClearValue: 0
 				},
 				uniforms: { uDepthTexture: depthTexture },
 				renderView: renderPassView,
@@ -7290,8 +12934,8 @@ var render_pipeline_default = ({ ctx, frameGraph }) => ({
 		* sees what they published.
 		*/
 		const effectsByStage = this.postProcessingEffectsByStage(cameraEntity);
-		const stage = async (name) => {
-			await frameGraph.stage(name, textures);
+		const stage = (name) => {
+			frameGraph.stage(name, textures);
 			this.renderPostProcessing({
 				renderView: renderPassView,
 				textures,
@@ -7299,8 +12943,8 @@ var render_pipeline_default = ({ ctx, frameGraph }) => ({
 			});
 			effectsByStage.delete(name);
 		};
-		await stage("lights");
-		const entitiesInView = layer ? entities.filter((entity) => !entity.layer || entity.layer === layer) : entities.filter((entity) => !entity.layer);
+		stage("lights");
+		const entitiesInView = entities.filter(layer ? (entity) => !entity.layer || entity.layer === layer : (entity) => !entity.layer);
 		const { shadowMaps } = this.declareShadowMaps(entitiesInView, renderers, layer);
 		const environmentReads = [];
 		let reflectionProbe;
@@ -7379,7 +13023,7 @@ var render_pipeline_default = ({ ctx, frameGraph }) => ({
 				color: prePassNormal ? [colorTarget("normal")] : [],
 				depth: {
 					...depthTarget(),
-					depthClearValue: 1
+					depthClearValue: 0
 				},
 				renderView: renderPassView,
 				execute: () => {
@@ -7391,9 +13035,9 @@ var render_pipeline_default = ({ ctx, frameGraph }) => ({
 				}
 			});
 			declareDepthResolve();
-			await stage("prePass");
+			stage("prePass");
 		}
-		await stage("opaque");
+		stage("opaque");
 		scenePass("opaque", drawMeshOptions, {
 			outputs: mainOutputs,
 			clearValue: toLinear(camera.backgroundColor ?? [
@@ -7402,20 +13046,20 @@ var render_pipeline_default = ({ ctx, frameGraph }) => ({
 				0,
 				1
 			]),
-			...!usePrePass && { depthClearValue: 1 }
+			...!usePrePass && { depthClearValue: 0 }
 		});
 		if (!usePrePass) declareDepthResolve();
 		const hasTransparent = entitiesInView.some((entity) => entity.material?.blend);
 		const hasTransmitted = entitiesInView.some((entity) => entity.material?.transmission);
 		if (hasTransparent) {
-			await stage("transparent");
+			stage("transparent");
 			scenePass("transparent", {
 				...drawMeshOptions,
 				transparent: true
 			});
 		}
 		if (hasTransmitted) {
-			await stage("transmission");
+			stage("transmission");
 			const mipLevelCount = 1 + Math.floor(Math.log2(Math.max(width, height)));
 			const hasBackTransmitted = entitiesInView.some((entity) => entity.material?.transmission && entity.material.cullMode === "none");
 			const grabPass = (name) => {
@@ -7470,9 +13114,12 @@ var render_pipeline_default = ({ ctx, frameGraph }) => ({
 				...hasBackTransmitted && { cullMode: "back" }
 			});
 		}
-		await stage("postProcessing");
-		await stage("present");
-		for (const [name, effects] of effectsByStage) textures.report(`${effects.map((effect) => `"${effect.name}"`).join(", ")} declared at the "${name}" stage, which this frame never opened, so nothing was drawn for them.`);
+		stage("postProcessing");
+		stage("present");
+		for (const [name, effects] of effectsByStage) {
+			const effectNames = effects.map((effect) => `"${effect.name}"`).join(", ");
+			textures.report(`${effectNames} declared at the "${name}" stage, which this frame never opened, so nothing was drawn for them.`);
+		}
 		const color = textures.require("color");
 		if (drawToScreen !== false) {
 			const presented = this.debugRender && textures.require(this.debugRender, { filterableFloat: true }) || color;
@@ -7669,8 +13316,8 @@ var skybox_default$2 = ({ ctx, frameGraph }) => ({
 				needsBake: true
 			};
 		}
-		if (distance(cached.sunPosition, skybox.sunPosition) > 0) {
-			set(cached.sunPosition, skybox.sunPosition);
+		if (distance$1(cached.sunPosition, skybox.sunPosition) > 0) {
+			set$1(cached.sunPosition, skybox.sunPosition);
 			skybox.dirty = true;
 		}
 		for (let i = 0; i < parameters.length; i++) {
@@ -7700,8 +13347,11 @@ var skybox_default$2 = ({ ctx, frameGraph }) => ({
 	/**
 	* Records the analytic sky bake into this frame's graph, for every skybox
 	* whose sky has moved since it was last drawn.
+	*
+	* Returns whether a bake was declared.
 	*/
 	declareSkybox(entities) {
+		let declared = false;
 		for (let i = 0; i < entities.length; i++) {
 			const entity = entities[i];
 			const skybox = entity.skybox;
@@ -7734,7 +13384,9 @@ var skybox_default$2 = ({ ctx, frameGraph }) => ({
 					cached.needsBake = false;
 				}
 			});
+			declared = true;
 		}
+		return declared;
 	},
 	dispose(entities) {
 		if (entities) for (let i = 0; i < entities.length; i++) {
@@ -7752,7 +13404,7 @@ function updateSkin(skin) {
 	const joints = skin.joints;
 	const jointMatrices = skin.jointMatrices;
 	const inverseBindMatrices = skin.inverseBindMatrices;
-	const previous = skin._previousJointMatrices ??= joints.map(() => create$1());
+	const previous = skin._previousJointMatrices ??= joints.map(() => create$5());
 	const seed = !skin._hasPreviousJointMatrices;
 	skin._hasPreviousJointMatrices = true;
 	for (let i = 0; i < joints.length; i++) {
@@ -7762,8 +13414,8 @@ function updateSkin(skin) {
 		identity(m);
 		if (joint._transform) {
 			const modelMatrix = joint._transform.modelMatrix;
-			mult(m, modelMatrix);
-			mult(m, inverseBindMatrices[i]);
+			mult$1(m, modelMatrix);
+			mult$1(m, inverseBindMatrices[i]);
 		}
 		if (seed) set$2(previous[i], m);
 	}
@@ -7783,7 +13435,7 @@ var skin_default$1 = () => ({
 function updateModelMatrix(matrix, transform) {
 	identity(matrix);
 	if (transform.position) translate(matrix, transform.position);
-	if (transform.rotation) mult(matrix, fromQuat(TEMP_MAT4, transform.rotation));
+	if (transform.rotation) mult$1(matrix, fromQuat(TEMP_MAT4, transform.rotation));
 	if (transform.scale) scale$1(matrix, transform.scale);
 }
 /**
@@ -7824,7 +13476,7 @@ var transform_default$1 = () => ({
 			const parent = parents[i];
 			if (parent.entity) {
 				const cachedTransform = this.cache[parent.entity.id];
-				if (cachedTransform) mult(matrix, cachedTransform.localModelMatrix);
+				if (cachedTransform) mult$1(matrix, cachedTransform.localModelMatrix);
 				else console.error(this.type, "missing cachedTransform", parent);
 			} else console.error(this.type, "missing entity", parent);
 		}
@@ -7835,16 +13487,16 @@ var transform_default$1 = () => ({
 		if (!this.cache[entity.id]) {
 			this.cache[entity.id] = {
 				transform,
-				modelMatrix: create$1(),
-				previousModelMatrix: create$1(),
+				modelMatrix: create$5(),
+				previousModelMatrix: create$5(),
 				hasPreviousModelMatrix: false,
-				localModelMatrix: create$1(),
-				worldPosition: create()
+				localModelMatrix: create$5(),
+				worldPosition: create$2()
 			};
 			isNotCached = true;
 		}
 		const cached = this.cache[entity.id];
-		transform.worldBounds ||= create$6();
+		transform.worldBounds ||= create$1();
 		if (!(cached.transform !== transform || isNotCached || transform.dirty)) return;
 		transform.dirty = false;
 		cached.transform = transform;
@@ -7874,7 +13526,7 @@ var transform_default$1 = () => ({
 			set$2(cached.previousModelMatrix, cached.modelMatrix);
 			if (entity.transform.parent) set$2(cached.modelMatrix, this.cache[entity.transform.parent.entity.id].modelMatrix);
 			else identity(cached.modelMatrix);
-			mult(cached.modelMatrix, cached.localModelMatrix);
+			mult$1(cached.modelMatrix, cached.localModelMatrix);
 			this.updateModelMatrixHierarchy(cached.modelMatrix, entity.transform);
 			if (!cached.hasPreviousModelMatrix) {
 				cached.hasPreviousModelMatrix = true;
@@ -7901,11 +13553,11 @@ var transform_default$1 = () => ({
 	}
 });
 
-const IDENTITY_MAT3$2 = create$3();
-const IDENTITY_MAT4$1 = create$1();
+const IDENTITY_MAT3$2 = create$6();
+const IDENTITY_MAT4$1 = create$5();
 const MAX_JOINTS = 256;
 const NO_JITTER = [0, 0];
-const TEMP_MAT2X3 = create$5();
+const TEMP_MAT2X3 = create$7();
 const TEMP_MAT3_SET = /* @__PURE__ */ new Map();
 function getTextureMatrix(out, texture) {
 	if (!texture.offset && !texture.rotation && !texture.scale) return IDENTITY_MAT3$2;
@@ -7931,8 +13583,7 @@ function getRuntimeDefines(fields) {
 * `runtimeDefines` comes from getRuntimeDefines(fields).
 */
 function isFieldActive(field, runtimeDefines, defines) {
-	if (field.runtime && field.requires && !runtimeDefines.has(field.requires) && !defines.has(field.requires)) return false;
-	return field.runtime ? true : defines.has(field.define ?? field.requires ?? "");
+	return field.runtime && field.requires && !runtimeDefines.has(field.requires) && !defines.has(field.requires) ? false : field.runtime || defines.has(field.define ?? field.requires ?? "");
 }
 /**
 * Walks `fields` against `source` (material, geometry attributes, any flat bag)
@@ -7969,7 +13620,10 @@ function getFeatureFlags(source, fields, defines, sampler) {
 			uniforms[name] = isGpuTexture(texture) ? texture : texture.texture;
 			uniforms[samplerName(name)] = isGpuTexture(texture) ? sampler : texture.sampler ?? sampler;
 			let scratch = TEMP_MAT3_SET.get(field.key);
-			if (!scratch) TEMP_MAT3_SET.set(field.key, scratch = create$3());
+			if (!scratch) {
+				scratch = create$6();
+				TEMP_MAT3_SET.set(field.key, scratch);
+			}
 			uMaterial[textureMatrixName(field.key)] = getTextureMatrix(scratch, isGpuTexture(texture) ? {} : texture);
 			continue;
 		}
@@ -7991,6 +13645,7 @@ function getJointMatricesUniform(skin, maxJoints, previous = false) {
 }
 const NO_HOOK_UNIFORMS = {};
 const LAST_VARIANT_KEYS = /* @__PURE__ */ new WeakMap();
+const ERROR_PIPELINES = /* @__PURE__ */ new WeakSet();
 const keyParts = (key) => new Set(key.split("|"));
 /**
 * Output names no fragment output corresponds to: `color` is unconditional in
@@ -8070,7 +13725,7 @@ const BLEND_MODES = {
 * (its `defines`). Mutable state (blend, cull, depth) is re-applied per draw on
 * the cached object.
 */
-var base_default = () => ({
+var base_default = ({ ctx }) => ({
 	type: "base-renderer",
 	pipelineCache: /* @__PURE__ */ new Map(),
 	debug: false,
@@ -8122,9 +13777,9 @@ var base_default = () => ({
 	},
 	/**
 	* Uniform values for a material's hook bindings, mapped onto the names the
-	* generator declared: a texture entry becomes `u<Name>`/`u<Name>Sampler`
-	* (`sampler` when the hook supplies none of its own), everything else a field
-	* of the `uHooks` block.
+	* generator declared: a texture entry keeps its name and pairs with
+	* `<name>Sampler` (`sampler` when the hook supplies none of its own),
+	* everything else becomes a field of the `uHooks` block.
 	*
 	* Computed once per entity per frame, keyed by `frameIndex`, rather than once
 	* per draw: the shadow, pre- and main passes run the same vertex hook, and a
@@ -8145,9 +13800,9 @@ var base_default = () => ({
 		for (const [key, value] of Object.entries(values)) {
 			if (key.endsWith("Sampler") && bindings[key.slice(0, -7)]) continue;
 			if (bindings[key]?.startsWith("texture_")) {
-				const name = uniformName(key);
-				uniforms[name] = value;
-				uniforms[samplerName(name)] = values[`${key}Sampler`] ?? sampler;
+				const samplerKey = samplerName(key);
+				uniforms[key] = value;
+				uniforms[samplerKey] = values[samplerKey] ?? sampler;
 			} else uHooks[key] = value;
 		}
 		if (Object.keys(uHooks).length) uniforms.uHooks = uHooks;
@@ -8199,7 +13854,13 @@ var base_default = () => ({
 	getPipeline(entity, options = {}, precomputed) {
 		const defines = this.getDefines(entity, options, precomputed);
 		const key = this.getVariantKey(entity, defines, options);
-		const pipeline = this.getCachedPipeline("pipeline", this.pipelineCache, key, entity, () => ({ shader: this.getShader(defines, this.getShaderOptions(entity, options, defines)) }));
+		let pipeline = this.getCachedPipeline("pipeline", this.pipelineCache, key, entity, () => ({ shader: this.getShader(defines, this.getShaderOptions(entity, options, defines)) }));
+		if (this.getErrorShader && !ERROR_PIPELINES.has(pipeline) && pipelineFailed(ctx, pipeline)) {
+			pipeline = { shader: this.getErrorShader(defines, this.getShaderOptions(entity, options, defines)) };
+			ERROR_PIPELINES.add(pipeline);
+			this.pipelineCache.set(key, pipeline);
+			console.error(NAMESPACE, this.type, "pipeline failed, drawing with the error shader", entity);
+		}
 		Object.assign(pipeline, this.getPipelineOptions(entity, options, precomputed));
 		if (entity.material) entity.material.needsPipelineUpdate = false;
 		return pipeline;
@@ -8214,42 +13875,42 @@ var basic_exports = /* @__PURE__ */ __exportAll({
 	BASIC_VERTEX_FIELDS: () => BASIC_VERTEX_FIELDS,
 	basicShader: () => basicShader
 });
-const VERTEX_DEFINE$3 = {
+const VERTEX_DEFINE$4 = {
 	vertexColor: "USE_VERTEX_COLORS",
 	instancedOffset: "USE_INSTANCED_OFFSET",
 	instancedScale: "USE_INSTANCED_SCALE",
 	instancedRotation: "USE_INSTANCED_ROTATION",
 	instancedColor: "USE_INSTANCED_COLOR"
 };
+const PASS_DEFINE$4 = { msaa: "USE_MSAA" };
 const BASIC_VERTEX_FIELDS = [
 	{
 		key: "vertexColor",
-		define: VERTEX_DEFINE$3.vertexColor
+		define: VERTEX_DEFINE$4.vertexColor
 	},
 	{
 		key: "offset",
-		define: VERTEX_DEFINE$3.instancedOffset
+		define: VERTEX_DEFINE$4.instancedOffset
 	},
 	{
 		key: "scale",
-		define: VERTEX_DEFINE$3.instancedScale
+		define: VERTEX_DEFINE$4.instancedScale
 	},
 	{
 		key: "rotation",
-		define: VERTEX_DEFINE$3.instancedRotation
+		define: VERTEX_DEFINE$4.instancedRotation
 	},
 	{
 		key: "color",
-		define: VERTEX_DEFINE$3.instancedColor
+		define: VERTEX_DEFINE$4.instancedColor
 	}
 ];
 const basicShader = (defines = /* @__PURE__ */ new Set(), options = {}) => {
 	const hooks = options.hooks || {};
 	const outputs = options.outputs ?? {};
-	const vertexFlags = getDefineFlags(VERTEX_DEFINE$3, defines);
+	const vertexFlags = getDefineFlags(VERTEX_DEFINE$4, defines);
 	const useColor = vertexFlags.vertexColor || vertexFlags.instancedColor;
-	const useMSAA = defines.has("USE_MSAA");
-	const colorAssignment = vertexFlags.vertexColor && vertexFlags.instancedColor ? "output.color = input.vertexColor * input.color;" : vertexFlags.instancedColor ? "output.color = input.color;" : vertexFlags.vertexColor ? "output.color = input.vertexColor;" : "";
+	const useMSAA = getDefineFlags(PASS_DEFINE$4, defines).msaa;
 	return `
 ${frameStruct()}
 
@@ -8261,13 +13922,7 @@ struct Material {
 @group(2) @binding(0) var<uniform> uMaterial: Material;
 ${hookBindingsDeclaration(2, createBindingAllocator(1), hooks.bindings)}
 
-${vertexInputStruct({
-		vertexColor: vertexFlags.vertexColor,
-		instancedOffset: vertexFlags.instancedOffset,
-		instancedScale: vertexFlags.instancedScale,
-		instancedRotation: vertexFlags.instancedRotation,
-		instancedColor: vertexFlags.instancedColor
-	}, hookMembers(hooks.attributes))}
+${vertexInputStruct(vertexFlags, hookMembers(hooks.attributes))}
 
 ${vertexOutputStruct([
 		useColor && {
@@ -8280,6 +13935,8 @@ ${vertexOutputStruct([
 
 ${fragmentOutputStruct(sceneOutputMembers(outputs))}
 
+${defineOverrides([VERTEX_DEFINE$4, PASS_DEFINE$4], defines)}
+
 ${quatToMat4}
 
 ${hooks.vertDeclarationsEnd ?? ""}
@@ -8287,6 +13944,7 @@ ${hooks.vertDeclarationsEnd ?? ""}
 @vertex
 fn vertexMain(input: VertexInput) -> VertexOutput {
   var output: VertexOutput;
+  ${vertexAttributes(vertexFlags)}
   var position = vec4f(input.position, 1.0);
 
   ${hooks.vertBeforeTransform ?? ""}
@@ -8297,7 +13955,7 @@ fn vertexMain(input: VertexInput) -> VertexOutput {
 		instancedOffset: vertexFlags.instancedOffset
 	})}
 
-  ${colorAssignment}
+  ${vertexColorAssignment(vertexFlags)}
 
   let positionView = uFrame.viewMatrix * positionWorld;
   let positionOut = uFrame.projectionMatrix * positionView;
@@ -8345,7 +14003,85 @@ fn fragmentMain(input: VertexOutput) -> FragmentOutput {
 `;
 };
 
-const NORMAL_MATRIX$2 = create$3();
+var error_exports = /* @__PURE__ */ __exportAll({ errorShader: () => errorShader });
+const VERTEX_DEFINE$3 = {
+	instancedOffset: "USE_INSTANCED_OFFSET",
+	instancedScale: "USE_INSTANCED_SCALE",
+	instancedRotation: "USE_INSTANCED_ROTATION",
+	skin: "USE_SKIN"
+};
+/**
+* Red fallback drawn in place of a failed pipeline. Hooks and material are
+* ignored.
+*/
+const errorShader = (defines = /* @__PURE__ */ new Set(), options = {}) => {
+	const outputs = options.outputs ?? {};
+	const { skin, ...instancing } = getDefineFlags(VERTEX_DEFINE$3, defines);
+	const velocityOptions = skin ? { previousWorld: "positionWorld" } : {};
+	return `
+${frameStruct()}
+
+${modelStruct({
+		previousModelMatrix: !!outputs.velocity,
+		skin,
+		...options.maxJoints && { maxJoints: options.maxJoints }
+	})}
+
+${vertexInputStruct({
+		...instancing,
+		skin
+	})}
+
+${vertexOutputStruct(outputs.velocity ? VELOCITY_MEMBERS : [])}
+
+${fragmentOutputStruct(sceneOutputMembers(outputs))}
+
+// Standard sets it per draw as a constant, basic keys it by define.
+override USE_MSAA: bool = ${defines.has("USE_MSAA")};
+
+${quatToMat4}
+
+@vertex
+fn vertexMain(input: VertexInput) -> VertexOutput {
+  var output: VertexOutput;
+  var position = vec4f(input.position, 1.0);
+
+  ${vertexTransform({
+		useSkin: skin,
+		...instancing
+	})}
+
+  let positionOut = uFrame.projectionMatrix * uFrame.viewMatrix * positionWorld;
+
+  output.position = positionOut;
+  ${outputs.velocity ? vertexVelocity(velocityOptions) : ""}
+  ${vertexJitter()}
+
+  return output;
+}
+
+${max3}
+${reversible_tone_map_default}
+
+@fragment
+fn fragmentMain(input: VertexOutput) -> FragmentOutput {
+  var output: FragmentOutput;
+  output.color = vec4f(1.0, 0.0, 0.0, 1.0);
+  if (USE_MSAA) {
+    output.color = vec4f(reversibleToneMap(output.color.rgb), 1.0);
+  }
+
+  ${outputs.normal ? "output.normal = vec4f(0.0, 0.0, 1.0, 1.0);" : ""}
+  ${outputs.emissive ? "output.emissive = vec4f(0.0);" : ""}
+  ${outputs.velocity ? FRAGMENT_VELOCITY : ""}
+  ${outputs.responsive ? "output.responsive = vec4f(0.0);" : ""}
+
+  return output;
+}
+`;
+};
+
+const NORMAL_MATRIX$2 = create$6();
 /**
 * Basic renderer
 *
@@ -8353,10 +14089,11 @@ const NORMAL_MATRIX$2 = create$3();
 * convention: `@group(0)` Frame, `@group(2)` Material, `@group(3)` Model.
 */
 var basic_default = ({ ctx }) => ({
-	...base_default(),
+	...base_default({ ctx }),
 	type: "basic-renderer",
 	debug: false,
 	getShader: (defines, options) => basicShader(defines, options),
+	getErrorShader: errorShader,
 	getDefines(entity) {
 		const defines = /* @__PURE__ */ new Set();
 		this.getFeatureFlags(entity._geometry.attributes, BASIC_VERTEX_FIELDS, defines);
@@ -8381,7 +14118,7 @@ var basic_default = ({ ctx }) => ({
 		const blend = this.getPipelineBlend(material.blend);
 		return {
 			depthWriteEnabled: material.depthWriteEnabled ?? !blend,
-			depthCompare: material.depthCompare ?? "less-equal",
+			depthCompare: material.depthCompare ?? "greater-equal",
 			cullMode: material.cullMode ?? "back",
 			topology: entity._geometry.topology ?? "triangle-list",
 			frontFace: determinant(entity._transform.modelMatrix) < 0 ? "cw" : "ccw",
@@ -8403,7 +14140,7 @@ var basic_default = ({ ctx }) => ({
 				instanceCount: entity._geometry.instanceCount,
 				uniforms: {
 					uFrame,
-					...this.getModelUniforms(entity, fromMat4$1(NORMAL_MATRIX$2, entity._transform.modelMatrix), { previousModelMatrix: !!options.outputs?.velocity }),
+					...this.getModelUniforms(entity, fromMat4(NORMAL_MATRIX$2, entity._transform.modelMatrix), { previousModelMatrix: !!options.outputs?.velocity }),
 					uMaterial: { baseColor: entity.material.baseColor },
 					...this.getHookUniforms(entity, options.frameIndex ?? NaN)
 				}
@@ -8435,6 +14172,7 @@ const VERTEX_DEFINE$2 = {
 	instancedLineWidth: "USE_INSTANCED_LINE_WIDTH"
 };
 const MATERIAL_DEFINE$2 = { perspectiveScaling: "USE_PERSPECTIVE_SCALING" };
+const PASS_DEFINE$3 = { msaa: "USE_MSAA" };
 /** Walked against `_geometry.attributes` by the renderer's `getDefines`. */
 const LINE_VERTEX_FIELDS = [{
 	key: "vertexColor",
@@ -8456,7 +14194,7 @@ const lineShader = (defines = /* @__PURE__ */ new Set(), options = {}) => {
 	const outputs = options.outputs ?? {};
 	const vertexFlags = getDefineFlags(VERTEX_DEFINE$2, defines);
 	const materialFlags = getDefineFlags(MATERIAL_DEFINE$2, defines);
-	const useMSAA = defines.has("USE_MSAA");
+	const useMSAA = getDefineFlags(PASS_DEFINE$3, defines).msaa;
 	const interStageBase = (vertexFlags.vertexColor ? 1 : 0) + (outputs.velocity ? VELOCITY_MEMBERS.length : 0);
 	return `
 ${frameStruct()}
@@ -8487,6 +14225,12 @@ struct VertexOutput {
 }
 
 ${fragmentOutputStruct(sceneOutputMembers(outputs))}
+
+${defineOverrides([
+		VERTEX_DEFINE$2,
+		MATERIAL_DEFINE$2,
+		PASS_DEFINE$3
+	], defines)}
 
 ${hooks.vertDeclarationsEnd ?? ""}
 
@@ -8595,10 +14339,9 @@ fn fragmentMain(input: VertexOutput) -> FragmentOutput {
 `;
 };
 
-const NORMAL_MATRIX$1 = create$3();
+const NORMAL_MATRIX$1 = create$6();
 const FLOAT = Float32Array.BYTES_PER_ELEMENT;
 const instanceRoundRound = Float32Array.of(0, -.5, 0, 0, -.5, 1, 0, .5, 1, 0, -.5, 0, 0, .5, 1, 0, .5, 0);
-const lineBuffers = (renderer) => renderer.cache;
 /**
 * Line renderer
 *
@@ -8609,7 +14352,7 @@ const lineBuffers = (renderer) => renderer.cache;
 * Material, `@group(3)` Model.
 */
 var line_default = ({ ctx }) => ({
-	...base_default(),
+	...base_default({ ctx }),
 	type: "line-renderer",
 	cache: {},
 	debug: false,
@@ -8638,7 +14381,7 @@ var line_default = ({ ctx }) => ({
 		const material = entity.material;
 		return {
 			depthWriteEnabled: material.depthWriteEnabled !== false,
-			depthCompare: material.depthCompare ?? "less",
+			depthCompare: material.depthCompare ?? "greater",
 			cullMode: "none",
 			depthBias: material.depthBias,
 			depthBiasSlopeScale: material.depthBiasSlopeScale,
@@ -8646,7 +14389,7 @@ var line_default = ({ ctx }) => ({
 		};
 	},
 	getLinePositionsBuffer(resolution) {
-		const cache = lineBuffers(this);
+		const { cache } = this;
 		if (!cache[resolution]) {
 			const positions = new Float32Array(instanceRoundRound.length + resolution * 18);
 			positions.set(instanceRoundRound);
@@ -8725,7 +14468,7 @@ var line_default = ({ ctx }) => ({
 				instanceCount: positionCount / 2,
 				uniforms: {
 					uFrame,
-					...this.getModelUniforms(entity, fromMat4$1(NORMAL_MATRIX$1, entity._transform.modelMatrix), { previousModelMatrix: !!options.outputs?.velocity }),
+					...this.getModelUniforms(entity, fromMat4(NORMAL_MATRIX$1, entity._transform.modelMatrix), { previousModelMatrix: !!options.outputs?.velocity }),
 					uMaterial: {
 						baseColor: material.baseColor,
 						lineWidth: material.lineWidth
@@ -8742,7 +14485,7 @@ var line_default = ({ ctx }) => ({
 		this.render(renderView, entities, options);
 	},
 	dispose() {
-		for (const buffer of Object.values(lineBuffers(this))) buffer.dispose();
+		for (const buffer of Object.values(this.cache)) buffer.dispose();
 		this.cache = {};
 		this.pipelineCache.clear();
 	}
@@ -8787,10 +14530,10 @@ const LIGHT_STRUCTS = `struct SceneLight {
   radius: f32,
   // rgb authored in sRGB, w the luminance the light was metered at.
   color: vec4f,
-  // Area light orientation and half-extents.
-  rotation: vec4f,
-  size: vec2f,
+  // Area light half edges, world space.
+  halfExtentX: vec3f,
   innerConeAngle: f32,
+  halfExtentY: vec3f,
   outerConeAngle: f32,
   disk: u32,
   doubleSided: u32,
@@ -8869,6 +14612,7 @@ const MATERIAL_DEFINE$1 = {
 	occlusionTexture: "USE_OCCLUSION_TEXTURE"
 };
 const VERTEX_DEFINE$1 = {
+	normal: "USE_NORMALS",
 	tangent: "USE_TANGENTS",
 	texCoord0: "USE_TEXCOORD_0",
 	texCoord1: "USE_TEXCOORD_1",
@@ -8883,6 +14627,7 @@ const VERTEX_DEFINE$1 = {
 	previousInstancedScale: "USE_PREVIOUS_INSTANCED_SCALE",
 	previousInstancedRotation: "USE_PREVIOUS_INSTANCED_ROTATION"
 };
+const PASS_DEFINE$2 = { reflectionProbes: "USE_REFLECTION_PROBES" };
 const STANDARD_MATERIAL_COMMON_FIELDS = [
 	{
 		key: "baseColorTexture",
@@ -8983,13 +14728,13 @@ const STANDARD_MATERIAL_LIT_FIELDS = [
 		key: "metallic",
 		requires: MATERIAL_DEFINE$1.metallicRoughnessWorkflow,
 		wgslType: "f32",
-		default: 1
+		default: 0
 	},
 	{
 		key: "roughness",
 		requires: MATERIAL_DEFINE$1.metallicRoughnessWorkflow,
 		wgslType: "f32",
-		default: 1
+		default: .5
 	},
 	{
 		key: "ior",
@@ -9332,6 +15077,9 @@ const PBR_DATA_STRUCT = `struct PBRData {
   linearRoughness: f32, // roughness mapped to a more linear change in the roughness (proposed by [2])
   f0: vec3f, // Reflectance at normal incidence, specular color
   f90: vec3f, // Specular response at grazing incidence
+  dfg: vec2f, // split-sum DFG scale and bias: f0 * x + f90 * y
+  energyCompensation: vec3f, // multiple-scattering compensation of the direct specular lobe
+  FssEss: vec3f, // single-scattering specular reflectance of the indirect lobe
   clearcoat: f32,
   clearcoatRoughness: f32,
   clearcoatLinearRoughness: f32,
@@ -9359,7 +15107,7 @@ const PBR_DATA_STRUCT = `struct PBRData {
 }
 `;
 /** PBRData member name to WGSL type, for typing a `debugRender` expression. */
-const PBR_DATA_TYPES = Object.fromEntries([...PBR_DATA_STRUCT.matchAll(/^\s+(\w+): (\w+),/gm)].map((match) => [match[1], match[2]]));
+const PBR_DATA_TYPES = Object.fromEntries([...PBR_DATA_STRUCT.matchAll(/^ +(\w+): (\w+),/gm)].map((match) => [match[1], match[2]]));
 /**
 * A debug expression as a colour written over the shaded result.
 *
@@ -9375,7 +15123,9 @@ const PBR_DATA_TYPES = Object.fromEntries([...PBR_DATA_STRUCT.matchAll(/^\s+(\w+
 */
 function debugRenderAssignment(expression) {
 	const member = expression.startsWith("data.") ? PBR_DATA_TYPES[expression.slice(5)] : void 0;
-	const value = member === "vec2f" ? `vec3f(${expression}, 0.0)` : member === "vec4f" ? `${expression}.xyz` : `vec3f(${expression})`;
+	let value = `vec3f(${expression})`;
+	if (member === "vec2f") value = `vec3f(${expression}, 0.0)`;
+	else if (member === "vec4f") value = `${expression}.xyz`;
 	return `output.color = vec4f(${/normal|tangent|reflection/i.test(expression) ? `${value} * 0.5 + 0.5` : value}, 1.0);`;
 }
 const standardShader = (defines = /* @__PURE__ */ new Set(), options = {}) => {
@@ -9384,17 +15134,15 @@ const standardShader = (defines = /* @__PURE__ */ new Set(), options = {}) => {
 	const outputs = options.outputs ?? {};
 	const texCoords = options.texCoords || {};
 	const tc = getTexCoordGetter(texCoords);
-	const useNormals = defines.has("USE_NORMALS");
 	const materialFlags = getDefineFlags(MATERIAL_DEFINE$1, defines);
 	const vertexFlags = getDefineFlags(VERTEX_DEFINE$1, defines);
+	const useNormals = vertexFlags.normal;
 	const useColor = vertexFlags.vertexColor || vertexFlags.instancedColor;
-	const useDisplacementTexture = defines.has("USE_DISPLACEMENT_TEXTURE");
-	const useSkin = defines.has("USE_SKIN");
+	const useSkin = vertexFlags.skin;
 	const lit = !materialFlags.unlitWorkflow;
-	const useReflectionProbes = defines.has("USE_REFLECTION_PROBES") && lit;
+	const useReflectionProbes = getDefineFlags(PASS_DEFINE$2, defines).reflectionProbes && lit;
 	const shadow2DBuckets = lit ? options.shadow2DBuckets ?? 0 : 0;
 	const shadowCubeBuckets = lit ? options.shadowCubeBuckets ?? 0 : 0;
-	const colorAssignment = vertexFlags.vertexColor && vertexFlags.instancedColor ? "output.color = input.vertexColor * input.color;" : vertexFlags.instancedColor ? "output.color = input.color;" : vertexFlags.vertexColor ? "output.color = input.vertexColor;" : "";
 	const vColorExpr = useColor ? "input.color" : "vec4f(1.0)";
 	const materialBindings = createBindingAllocator(1);
 	const textures = {};
@@ -9424,6 +15172,7 @@ fn ${name}(bucket: u32, layer: u32, ${signature}) -> f32 {
 ${count === 0 ? "  return 1.0;" : Array.from({ length: count }, (_, i) => `  if (bucket == ${i}u) { return ${callee}(${shadowBucketName(cube, i)}, ${samplerName(shadowBucketName(cube, i))}, layer, ${args}); }`).join("\n") + "\n  return 1.0;"}
 }`;
 	const shadowDispatchDecls = materialFlags.unlitWorkflow ? "" : [shadowDispatch(shadow2DBuckets, false, "sampleShadowMap2D", "size: vec2f, uv: vec2f, compare: f32, near: f32, far: f32, radiusUV: vec2f, dzDuv: vec2f, ortho: bool, fragCoord: vec2f", "size, uv, compare, near, far, radiusUV, dzDuv, ortho, fragCoord", "getShadow"), shadowDispatch(shadowCubeBuckets, true, "sampleShadowMapCube", "size: vec2f, direction: vec3f, compare: f32, radius: f32, far: f32, fragCoord: vec2f", "size, direction, compare, radius, far, fragCoord", "getPunctualShadow")].join("\n");
+	const irradianceCoefficientsType = `array<vec4f, ${9}>`;
 	const reflectionProbeDecl = useReflectionProbes ? `
 struct ReflectionProbe {
   rotation: mat3x3f,
@@ -9431,7 +15180,7 @@ struct ReflectionProbe {
 }
 ${bindingDeclaration(1, lightBindings.next(), "uReflectionProbe", "ReflectionProbe", "uniform")}
 ${textureSamplerDeclaration(1, lightBindings.nextTextureSampler(), "uSpecularEnvMap", "texture_cube<f32>")}
-${bindingDeclaration(1, lightBindings.next(), "uIrradianceCoefficients", `array<vec4f, ${9}>`, "storage, read")}` : "";
+${bindingDeclaration(1, lightBindings.next(), "uIrradianceCoefficients", irradianceCoefficientsType, "storage, read")}` : "";
 	const captureDecl = materialFlags.unlitWorkflow ? "" : textureSamplerDeclaration(1, lightBindings.nextTextureSampler(), "uCaptureTexture");
 	const ssaoDecl = materialFlags.unlitWorkflow ? "" : textureSamplerDeclaration(1, lightBindings.nextTextureSampler(), "uAOTexture");
 	const lightsLoop = (type, call) => `{
@@ -9450,8 +15199,28 @@ ${bindingDeclaration(1, lightBindings.next(), "uIrradianceCoefficients", `array<
   if (USE_ALPHA_CUTOFF && !USE_ALPHA_TO_COVERAGE) {
   alphaTest(&data, uMaterial.alphaCutoff);
   }`;
+	const baseColorCall = materialFlags.baseColorTexture ? `getBaseColorTextured(&data, uMaterial.baseColor, uBaseColorTexture, uBaseColorTextureSampler, ${tc("baseColor")}, uMaterial.baseColorTextureMatrix, ${vColorExpr});` : `getBaseColor(&data, uMaterial.baseColor, ${vColorExpr});`;
+	let metallicRoughnessCall = `${textures.metallicTexture ? `getMetallicTextured(&data, uMaterial.metallic, uMetallicTexture, uMetallicTextureSampler, ${tc("metallic")}, uMaterial.metallicTextureMatrix);` : "getMetallic(&data, uMaterial.metallic);"}
+  ${textures.roughnessTexture ? `getRoughnessTextured(&data, uMaterial.roughness, uRoughnessTexture, uRoughnessTextureSampler, ${tc("roughness")}, uMaterial.roughnessTextureMatrix);` : "getRoughness(&data, uMaterial.roughness);"}`;
+	if (textures.metallicRoughnessTexture) metallicRoughnessCall = `getMetallicRoughnessTextured(&data, uMaterial.metallic, uMaterial.roughness, uMetallicRoughnessTexture, uMetallicRoughnessTextureSampler, ${tc("metallicRoughness")}, uMaterial.metallicRoughnessTextureMatrix);`;
+	const sgDiffuseCall = textures.sgDiffuseTexture ? `getDiffuseTextured(uMaterial.sgDiffuse, data, uSgDiffuseTexture, uSgDiffuseTextureSampler, ${tc("sgDiffuse")}, uMaterial.sgDiffuseTextureMatrix);` : "getDiffuse(uMaterial.sgDiffuse);";
+	const sgSpecularGlossinessCall = textures.sgSpecularGlossinessTexture ? `getSpecularGlossinessTextured(uMaterial.sgSpecular, uMaterial.sgGlossiness, data, uSgSpecularGlossinessTexture, uSgSpecularGlossinessTextureSampler, ${tc("sgSpecularGlossiness")}, uMaterial.sgSpecularGlossinessTextureMatrix);` : "getSpecularGlossiness(uMaterial.sgSpecular, uMaterial.sgGlossiness);";
+	let clearcoatRoughnessCall = "getClearcoatRoughness(&data, uMaterial.clearcoatRoughness);";
+	if (textures.clearcoatRoughnessTexture) clearcoatRoughnessCall = `getClearcoatRoughnessTextured(&data, uMaterial.clearcoatRoughness, uClearcoatRoughnessTexture, uClearcoatRoughnessTextureSampler, ${tc("clearcoatRoughness")}, uMaterial.clearcoatRoughnessTextureMatrix);`;
+	else if (materialFlags.clearcoatRoughnessFromMainTexture) clearcoatRoughnessCall = "";
+	let sheenRoughnessCall = "getSheenRoughness(&data, uMaterial.sheenRoughness);";
+	if (textures.sheenRoughnessTexture) sheenRoughnessCall = `getSheenRoughnessTextured(&data, uMaterial.sheenRoughness, uSheenRoughnessTexture, uSheenRoughnessTextureSampler, ${tc("sheenRoughness")}, uMaterial.sheenRoughnessTextureMatrix);`;
+	else if (materialFlags.sheenRoughnessFromMainTexture) sheenRoughnessCall = "";
+	let diffuseTransmissionCall = `getDiffuseTransmission(&data, uMaterial.diffuseTransmission, uMaterial.diffuseTransmissionColor, uModel.modelMatrix);`;
+	if (materialFlags.diffuseTransmissionTexture && materialFlags.diffuseTransmissionColorTexture) diffuseTransmissionCall = `getDiffuseTransmissionTextured(&data, uMaterial.diffuseTransmission, uMaterial.diffuseTransmissionColor, uDiffuseTransmissionTexture, uDiffuseTransmissionTextureSampler, ${tc("diffuseTransmission")}, uMaterial.diffuseTransmissionTextureMatrix, uDiffuseTransmissionColorTexture, uDiffuseTransmissionColorTextureSampler, ${tc("diffuseTransmissionColor")}, uMaterial.diffuseTransmissionColorTextureMatrix, uModel.modelMatrix);`;
+	else if (materialFlags.diffuseTransmissionTexture) diffuseTransmissionCall = `getDiffuseTransmissionStrengthTextured(&data, uMaterial.diffuseTransmission, uMaterial.diffuseTransmissionColor, uDiffuseTransmissionTexture, uDiffuseTransmissionTextureSampler, ${tc("diffuseTransmission")}, uMaterial.diffuseTransmissionTextureMatrix, uModel.modelMatrix);`;
+	else if (materialFlags.diffuseTransmissionColorTexture) diffuseTransmissionCall = `getDiffuseTransmissionColorTextured(&data, uMaterial.diffuseTransmission, uMaterial.diffuseTransmissionColor, uDiffuseTransmissionColorTexture, uDiffuseTransmissionColorTextureSampler, ${tc("diffuseTransmissionColor")}, uMaterial.diffuseTransmissionColorTextureMatrix, uModel.modelMatrix);`;
+	let specularCall = "getSpecular(&data, uMaterial.specular, uMaterial.specularColor);";
+	if (textures.specularTexture && textures.specularColorTexture) specularCall = `getSpecularTextured(&data, uMaterial.specular, uMaterial.specularColor, uSpecularTexture, uSpecularTextureSampler, ${tc("specular")}, uMaterial.specularTextureMatrix, uSpecularColorTexture, uSpecularColorTextureSampler, ${tc("specularColor")}, uMaterial.specularColorTextureMatrix);`;
+	else if (textures.specularTexture) specularCall = `getSpecularStrengthTextured(&data, uMaterial.specular, uMaterial.specularColor, uSpecularTexture, uSpecularTextureSampler, ${tc("specular")}, uMaterial.specularTextureMatrix);`;
+	else if (textures.specularColorTexture) specularCall = `getSpecularColorTextured(&data, uMaterial.specular, uMaterial.specularColor, uSpecularColorTexture, uSpecularColorTextureSampler, ${tc("specularColor")}, uMaterial.specularColorTextureMatrix);`;
 	const unlitBody = `
-  ${materialFlags.baseColorTexture ? `getBaseColorTextured(&data, uMaterial.baseColor, uBaseColorTexture, uBaseColorTextureSampler, ${tc("baseColor")}, uMaterial.baseColorTextureMatrix, ${vColorExpr});` : `getBaseColor(&data, uMaterial.baseColor, ${vColorExpr});`}
+  ${baseColorCall}
   // Display-referred, not metered: an unlit material declares its output
   // colour, and baseColor is an sRGB value capped at 1 with no way to express
   // a luminance, so metering it for daylight would render it black.
@@ -9465,7 +15234,6 @@ ${bindingDeclaration(1, lightBindings.next(), "uIrradianceCoefficients", `array<
   data.normalView = normalize(input.normalView) * frontFacingSign;
   ${vertexFlags.tangent ? "data.tangentView = normalize(input.tangentView) * frontFacingSign;" : ""}
   data.normalWorld = normalize(input.normalWorld) * frontFacingSign;
-  data.bentNormalWorld = data.normalWorld;
   data.eyeDirView = normalize(-input.positionView);
   data.eyeDirWorld = (uFrame.inverseViewMatrix * vec4f(data.eyeDirView, 0.0)).xyz;
   data.indirectDiffuse = vec3f(0.0);
@@ -9473,11 +15241,13 @@ ${bindingDeclaration(1, lightBindings.next(), "uIrradianceCoefficients", `array<
   data.ao = 1.0;
   data.opacity = 1.0;
   data.viewWorld = normalize(uFrame.cameraPosition - input.positionWorld);
-  data.NdotV = saturateF32(abs(dot(data.normalWorld, data.viewWorld)) + FLT_EPS);
 
   ${hooks.fragBeforeTextures ?? ""}
 
   ${materialFlags.normalTexture ? `getNormalTextured(&data, uNormalTexture, uNormalTextureSampler, uMaterial.normalTextureScale, ${tc("normal")}, uMaterial.normalTextureMatrix, frontFacing);` : "getNormal(&data);"}
+  // After normal mapping, so it's the normal lighting shades with.
+  data.NdotV = saturateF32(abs(dot(data.normalWorld, data.viewWorld)) + FLT_EPS);
+  data.bentNormalWorld = data.normalWorld;
 
   ${materialFlags.emissiveTexture ? `getEmissiveTextured(&data, select(vec4f(1.0), uMaterial.emissive, USE_EMISSIVE), select(1.0, uMaterial.emissiveStrength, USE_EMISSIVE), uEmissiveTexture, uEmissiveTextureSampler, ${tc("emissive")}, uMaterial.emissiveTextureMatrix, ${vColorExpr});` : `getEmissive(&data, select(vec4f(0.0), uMaterial.emissive, USE_EMISSIVE), select(0.0, uMaterial.emissiveStrength, USE_EMISSIVE), ${vColorExpr});`}
 
@@ -9488,30 +15258,29 @@ ${bindingDeclaration(1, lightBindings.next(), "uIrradianceCoefficients", `array<
   data.emissive *= mix(1.0, uFrame.exposure, uMaterial.emissiveExposure);
 
   ${materialFlags.metallicRoughnessWorkflow ? `
-  ${materialFlags.baseColorTexture ? `getBaseColorTextured(&data, uMaterial.baseColor, uBaseColorTexture, uBaseColorTextureSampler, ${tc("baseColor")}, uMaterial.baseColorTextureMatrix, ${vColorExpr});` : `getBaseColor(&data, uMaterial.baseColor, ${vColorExpr});`}
-  ${textures.metallicRoughnessTexture ? `getMetallicRoughnessTextured(&data, uMaterial.metallic, uMaterial.roughness, uMetallicRoughnessTexture, uMetallicRoughnessTextureSampler, ${tc("metallicRoughness")}, uMaterial.metallicRoughnessTextureMatrix);` : `${textures.metallicTexture ? `getMetallicTextured(&data, uMaterial.metallic, uMetallicTexture, uMetallicTextureSampler, ${tc("metallic")}, uMaterial.metallicTextureMatrix);` : "getMetallic(&data, uMaterial.metallic);"}
-  ${textures.roughnessTexture ? `getRoughnessTextured(&data, uMaterial.roughness, uRoughnessTexture, uRoughnessTextureSampler, ${tc("roughness")}, uMaterial.roughnessTextureMatrix);` : "getRoughness(&data, uMaterial.roughness);"}`}
+  ${baseColorCall}
+  ${metallicRoughnessCall}
   data.roughness = clamp(data.roughness, MIN_ROUGHNESS, 1.0);` : ""}
 
   ${materialFlags.specularGlossinessWorkflow ? `
-  let sgDiffuseRGBA = ${textures.sgDiffuseTexture ? `getDiffuseTextured(uMaterial.sgDiffuse, data, uSgDiffuseTexture, uSgDiffuseTextureSampler, ${tc("sgDiffuse")}, uMaterial.sgDiffuseTextureMatrix);` : "getDiffuse(uMaterial.sgDiffuse);"}
-  let sgSpecGloss = ${textures.sgSpecularGlossinessTexture ? `getSpecularGlossinessTextured(uMaterial.sgSpecular, uMaterial.sgGlossiness, data, uSgSpecularGlossinessTexture, uSgSpecularGlossinessTextureSampler, ${tc("sgSpecularGlossiness")}, uMaterial.sgSpecularGlossinessTextureMatrix);` : "getSpecularGlossiness(uMaterial.sgSpecular, uMaterial.sgGlossiness);"}
+  let sgDiffuseRGBA = ${sgDiffuseCall}
+  let sgSpecGloss = ${sgSpecularGlossinessCall}
   getBaseColorAndMetallicRoughnessFromSpecularGlossiness(&data, sgSpecGloss, sgDiffuseRGBA, ${vColorExpr});` : ""}
 
   ${alphaBlock()}
 
   if (USE_CLEARCOAT) {
   ${textures.clearcoatTexture ? `getClearcoatTextured(&data, uMaterial.clearcoat, uMaterial.clearcoatRoughness, uClearcoatTexture, uClearcoatTextureSampler, ${tc("clearcoat")}, uMaterial.clearcoatTextureMatrix);` : "getClearcoat(&data, uMaterial.clearcoat);"}
-  ${textures.clearcoatRoughnessTexture ? `getClearcoatRoughnessTextured(&data, uMaterial.clearcoatRoughness, uClearcoatRoughnessTexture, uClearcoatRoughnessTextureSampler, ${tc("clearcoatRoughness")}, uMaterial.clearcoatRoughnessTextureMatrix);` : materialFlags.clearcoatRoughnessFromMainTexture ? "" : "getClearcoatRoughness(&data, uMaterial.clearcoatRoughness);"}
+  ${clearcoatRoughnessCall}
   data.clearcoatLinearRoughness = data.clearcoatRoughness * data.clearcoatRoughness;
   data.f0 = mix(data.f0, f0ClearcoatToSurface(data.f0), data.clearcoat);
   data.roughness = max(data.roughness, data.clearcoatRoughness);
-  ${textures.clearcoatNormalTexture ? `getClearcoatNormalTextured(&data, uClearcoatNormalTexture, uClearcoatNormalTextureSampler, uMaterial.clearcoatNormalTextureScale, ${tc("clearcoatNormal")}, uMaterial.clearcoatNormalTextureMatrix, frontFacing);` : "getClearcoatNormal(&data, input.normalView);"}
+  ${textures.clearcoatNormalTexture ? `getClearcoatNormalTextured(&data, normalize(input.normalView) * frontFacingSign, uClearcoatNormalTexture, uClearcoatNormalTextureSampler, uMaterial.clearcoatNormalTextureScale, ${tc("clearcoatNormal")}, uMaterial.clearcoatNormalTextureMatrix, frontFacing);` : "getClearcoatNormal(&data, normalize(input.normalView) * frontFacingSign);"}
   }
 
   if (USE_SHEEN) {
   ${textures.sheenColorTexture ? `getSheenColorTextured(&data, uMaterial.sheenColor, uMaterial.sheenRoughness, uSheenColorTexture, uSheenColorTextureSampler, ${tc("sheenColor")}, uMaterial.sheenColorTextureMatrix);` : "getSheenColor(&data, uMaterial.sheenColor);"}
-  ${textures.sheenRoughnessTexture ? `getSheenRoughnessTextured(&data, uMaterial.sheenRoughness, uSheenRoughnessTexture, uSheenRoughnessTextureSampler, ${tc("sheenRoughness")}, uMaterial.sheenRoughnessTextureMatrix);` : materialFlags.sheenRoughnessFromMainTexture ? "" : "getSheenRoughness(&data, uMaterial.sheenRoughness);"}
+  ${sheenRoughnessCall}
   getSheenAlbedoScaling(&data);
   data.sheenRoughness = max(data.sheenRoughness, MIN_ROUGHNESS);
   data.sheenLinearRoughness = data.sheenRoughness * data.sheenRoughness;
@@ -9529,7 +15298,7 @@ ${bindingDeclaration(1, lightBindings.next(), "uIrradianceCoefficients", `array<
   getAttenuation(&data, uMaterial.attenuationColor, uMaterial.attenuationDistance);
   }
   if (USE_DIFFUSE_TRANSMISSION) {
-  ${materialFlags.diffuseTransmissionTexture && materialFlags.diffuseTransmissionColorTexture ? `getDiffuseTransmissionTextured(&data, uMaterial.diffuseTransmission, uMaterial.diffuseTransmissionColor, uDiffuseTransmissionTexture, uDiffuseTransmissionTextureSampler, ${tc("diffuseTransmission")}, uMaterial.diffuseTransmissionTextureMatrix, uDiffuseTransmissionColorTexture, uDiffuseTransmissionColorTextureSampler, ${tc("diffuseTransmissionColor")}, uMaterial.diffuseTransmissionColorTextureMatrix, uModel.modelMatrix);` : materialFlags.diffuseTransmissionTexture ? `getDiffuseTransmissionStrengthTextured(&data, uMaterial.diffuseTransmission, uMaterial.diffuseTransmissionColor, uDiffuseTransmissionTexture, uDiffuseTransmissionTextureSampler, ${tc("diffuseTransmission")}, uMaterial.diffuseTransmissionTextureMatrix, uModel.modelMatrix);` : materialFlags.diffuseTransmissionColorTexture ? `getDiffuseTransmissionColorTextured(&data, uMaterial.diffuseTransmission, uMaterial.diffuseTransmissionColor, uDiffuseTransmissionColorTexture, uDiffuseTransmissionColorTextureSampler, ${tc("diffuseTransmissionColor")}, uMaterial.diffuseTransmissionColorTextureMatrix, uModel.modelMatrix);` : `getDiffuseTransmission(&data, uMaterial.diffuseTransmission, uMaterial.diffuseTransmissionColor, uModel.modelMatrix);`}
+  ${diffuseTransmissionCall}
   }
 
   ${materialFlags.occlusionTexture ? `getAmbientOcclusion(&data, uMaterial.occlusionTextureStrength, uOcclusionTexture, uOcclusionTextureSampler, ${tc("occlusion")}, uMaterial.occlusionTextureMatrix);` : ""}
@@ -9554,10 +15323,12 @@ ${bindingDeclaration(1, lightBindings.next(), "uIrradianceCoefficients", `array<
   ${materialFlags.metallicRoughnessWorkflow ? `
   getIor(&data, uMaterial.ior);
   if (USE_SPECULAR) {
-  ${textures.specularTexture && textures.specularColorTexture ? `getSpecularTextured(&data, uMaterial.specular, uMaterial.specularColor, uSpecularTexture, uSpecularTextureSampler, ${tc("specular")}, uMaterial.specularTextureMatrix, uSpecularColorTexture, uSpecularColorTextureSampler, ${tc("specularColor")}, uMaterial.specularColorTextureMatrix);` : textures.specularTexture ? `getSpecularStrengthTextured(&data, uMaterial.specular, uMaterial.specularColor, uSpecularTexture, uSpecularTextureSampler, ${tc("specular")}, uMaterial.specularTextureMatrix);` : textures.specularColorTexture ? `getSpecularColorTextured(&data, uMaterial.specular, uMaterial.specularColor, uSpecularColorTexture, uSpecularColorTextureSampler, ${tc("specularColor")}, uMaterial.specularColorTextureMatrix);` : "getSpecular(&data, uMaterial.specular, uMaterial.specularColor);"}
+  ${specularCall}
   } else {
   getSpecularFromIor(&data);
   }` : ""}
+
+  getEnergyCompensation(&data);
 
   ${useReflectionProbes ? `
   data.reflectionWorld = reflect(-data.eyeDirWorld, data.normalWorld);
@@ -9580,12 +15351,28 @@ ${bindingDeclaration(1, lightBindings.next(), "uIrradianceCoefficients", `array<
   // already exposed (it samples the grab texture this same multiply wrote), and
   // data.emissive carries its own exposure treatment from above.
   color = (data.indirectDiffuse + data.indirectSpecular + data.directColor) * uFrame.exposure + data.emissive + data.transmitted;`;
+	const vertexInputs = {
+		normal: useNormals,
+		tangent: vertexFlags.tangent,
+		texCoord0: vertexFlags.texCoord0,
+		texCoord1: vertexFlags.texCoord1,
+		vertexColor: vertexFlags.vertexColor,
+		instancedOffset: vertexFlags.instancedOffset,
+		instancedScale: vertexFlags.instancedScale,
+		instancedRotation: vertexFlags.instancedRotation,
+		instancedColor: vertexFlags.instancedColor,
+		skin: useSkin,
+		previousPosition: !!outputs.velocity && vertexFlags.previousPosition,
+		previousInstancedOffset: !!outputs.velocity && vertexFlags.previousInstancedOffset,
+		previousInstancedScale: !!outputs.velocity && vertexFlags.previousInstancedScale,
+		previousInstancedRotation: !!outputs.velocity && vertexFlags.previousInstancedRotation
+	};
+	const responsiveFactor = defines.has(MATERIAL_DEFINE$1.responsiveAA) ? "1.0" : "select(0.0, 1.0, USE_BLEND || USE_TRANSMISSION)";
 	return `
 ${frameStruct()}
 
 ${modelStruct({
 		previousModelMatrix: !!outputs.velocity,
-		displacementTexture: useDisplacementTexture,
 		skin: useSkin,
 		previousSkin: !!outputs.velocity,
 		maxJoints
@@ -9607,22 +15394,7 @@ ${reflectionProbeDecl}
 ${captureDecl}
 ${ssaoDecl}
 
-${vertexInputStruct({
-		normal: useNormals,
-		tangent: vertexFlags.tangent,
-		texCoord0: vertexFlags.texCoord0 || useDisplacementTexture,
-		texCoord1: vertexFlags.texCoord1,
-		vertexColor: vertexFlags.vertexColor,
-		instancedOffset: vertexFlags.instancedOffset,
-		instancedScale: vertexFlags.instancedScale,
-		instancedRotation: vertexFlags.instancedRotation,
-		instancedColor: vertexFlags.instancedColor,
-		skin: useSkin,
-		previousPosition: !!outputs.velocity && vertexFlags.previousPosition,
-		previousInstancedOffset: !!outputs.velocity && vertexFlags.previousInstancedOffset,
-		previousInstancedScale: !!outputs.velocity && vertexFlags.previousInstancedScale,
-		previousInstancedRotation: !!outputs.velocity && vertexFlags.previousInstancedRotation
-	}, hookMembers(hooks.attributes))}
+${vertexInputStruct(vertexInputs, hookMembers(hooks.attributes))}
 
 ${vertexOutputStruct([
 		{
@@ -9665,24 +15437,21 @@ ${fragmentOutputStruct(sceneOutputMembers(outputs))}
 
 ${PBR_DATA_STRUCT}
 
-// Feature toggles the included shaders expect this pipeline shader to declare.
+// Every define, so that hooks can branch on any of them. Runtime material
+// effects only gate a body branch (their scalar uMaterial fields are always
+// declared, see the runtime FeatureField flag in systems/renderer/base.ts), so
+// they are set per draw through the pipeline's constants: materials that differ
+// only by one of them share one compiled shader module.
+${defineOverrides([
+		VERTEX_DEFINE$1,
+		MATERIAL_DEFINE$1,
+		PASS_DEFINE$2
+	], defines, MATERIAL_RUNTIME_DEFINES)}
 override DEPTH_PASS_ONLY: bool = false;
 override DEPTH_PRE_PASS_ONLY: bool = false;
-override USE_TEXCOORD_1: bool = ${vertexFlags.texCoord1};
-override USE_TANGENTS: bool = ${vertexFlags.tangent};
-override USE_NORMAL_TEXTURE: bool = ${materialFlags.normalTexture};
-override USE_CLEARCOAT_NORMAL_TEXTURE: bool = ${materialFlags.clearcoatNormalTexture};
-override USE_CLEARCOAT_ROUGHNESS_FROM_MAIN_TEXTURE: bool = ${materialFlags.clearcoatRoughnessFromMainTexture};
-override USE_SHEEN_ROUGHNESS_FROM_MAIN_TEXTURE: bool = ${materialFlags.sheenRoughnessFromMainTexture};
 override DEPTH_PACK_FAR: f32 = 10.0;
-// Genuinely overridable (unlike the toggles above, which change bind group
-// layout/struct fields and so must be baked per-variant): none of these gate
-// a binding or struct field — their scalar uMaterial fields are always
-// declared (see the runtime FeatureField flag in systems/renderer/base.ts)
-// — only a body branch, so materials that differ only by one of these
-// effects being on/off share one compiled shader module. Real per-material
-// values are supplied via the pipeline's constants (getPipelineOptions() in
-// systems/renderer/standard.ts).
+// Pass state, set per draw through the pipeline's constants
+// (getPipelineOptions() in systems/renderer/standard.ts).
 override USE_MSAA: bool = false;
 override USE_BLEND: bool = false;
 override USE_SSAO_TEXTURE: bool = false;
@@ -9694,21 +15463,12 @@ override USE_BENT_NORMALS: bool = false;
 // matching a premultiplied blend equation (see BLEND_MODES and
 // getPipelineBlend in systems/renderer/base.ts).
 override PREMULTIPLY_ALPHA: bool = false;
-override USE_ALPHA_CUTOFF: bool = false;
 // Alpha testing against a multisampled attachment: the cutout becomes a
 // coverage mask rather than a discard, so its edges antialias like geometry.
 // Set by the renderer when the pass is multisampled, paired with the pipeline's
 // alphaToCoverage (see systems/renderer/standard.ts).
 override USE_ALPHA_TO_COVERAGE: bool = false;
-override USE_SPECULAR: bool = false;
-override USE_EMISSIVE: bool = false;
-override USE_CLEARCOAT: bool = false;
-override USE_SHEEN: bool = false;
 override USE_AREA_LIGHTS: bool = false;
-override USE_TRANSMISSION: bool = false;
-override USE_DISPERSION: bool = false;
-override USE_VOLUME: bool = false;
-override USE_DIFFUSE_TRANSMISSION: bool = false;
 // Mip levels in the bound specular cubemap: baked probes always match
 // ROUGHNESS_LEVELS (shaders/reflection-probe.ts), but a pre-baked
 // EXT_lights_image_based probe reports its own native mip count, so this is
@@ -9724,6 +15484,7 @@ ${hooks.vertDeclarationsEnd ?? ""}
 @vertex
 fn vertexMain(input: VertexInput) -> VertexOutput {
   var output: VertexOutput;
+  ${vertexAttributes(vertexInputs)}
 
   var position = vec4f(input.position, 1.0);
   var normal = vec3f(0.0, 0.0, 0.0);
@@ -9738,8 +15499,6 @@ fn vertexMain(input: VertexInput) -> VertexOutput {
 
   ${hooks.vertBeforeTransform ?? ""}
 
-  ${useDisplacementTexture ? "let h = textureSampleLevel(uDisplacementTexture, uDisplacementTextureSampler, input.texCoord0, 0.0).x;\n  position = vec4f(position.xyz + uModel.displacement * h * normal, position.w);" : ""}
-
   ${vertexTransform({
 		useSkin,
 		instancedScale: vertexFlags.instancedScale,
@@ -9749,7 +15508,7 @@ fn vertexMain(input: VertexInput) -> VertexOutput {
 		transformTangent: vertexFlags.tangent
 	})}
 
-  ${colorAssignment}
+  ${vertexColorAssignment(vertexFlags)}
 
   output.normalWorld = normalize((uFrame.inverseViewMatrix * vec4f(output.normalView, 0.0)).xyz);
 
@@ -9786,7 +15545,6 @@ fn vertexMain(input: VertexInput) -> VertexOutput {
 ${PI}
 ${TWO_PI}
 ${saturate}
-${multQuat$1}
 ${random}
 ${glslMod}
 ${encode_decode_default}
@@ -9859,7 +15617,7 @@ fn fragmentMain(
   // behind them belongs to whatever they are in front of. The opacity rides
   // along as alpha, so a surface covering part of a pixel claims that part.
   output.responsive = vec4f(
-    ${defines.has(MATERIAL_DEFINE$1.responsiveAA) ? "1.0" : "select(0.0, 1.0, USE_BLEND || USE_TRANSMISSION)"},
+    ${responsiveFactor},
     0.0,
     0.0,
     data.opacity
@@ -9892,11 +15650,14 @@ fn fragmentMain(
 
 var depth_pass_exports = /* @__PURE__ */ __exportAll({
 	DEPTH_PASS_ALPHA_VERTEX_FIELDS: () => DEPTH_PASS_ALPHA_VERTEX_FIELDS,
+	DEPTH_PASS_HOOK_VERTEX_FIELDS: () => DEPTH_PASS_HOOK_VERTEX_FIELDS,
 	DEPTH_PASS_MATERIAL_FIELDS: () => DEPTH_PASS_MATERIAL_FIELDS,
 	DEPTH_PASS_VERTEX_FIELDS: () => DEPTH_PASS_VERTEX_FIELDS,
 	depthPassShader: () => depthPassShader
 });
 const VERTEX_DEFINE = {
+	normal: "USE_NORMALS",
+	tangent: "USE_TANGENTS",
 	texCoord0: "USE_TEXCOORD_0",
 	texCoord1: "USE_TEXCOORD_1",
 	vertexColor: "USE_VERTEX_COLORS",
@@ -9910,6 +15671,11 @@ const MATERIAL_DEFINE = {
 	alphaCutoff: "USE_ALPHA_CUTOFF",
 	baseColorTexture: "USE_BASE_COLOR_TEXTURE",
 	alphaTexture: "USE_ALPHA_TEXTURE"
+};
+const PASS_DEFINE$1 = {
+	linearDepth: "USE_LINEAR_DEPTH",
+	normalOutput: "USE_NORMAL_OUTPUT",
+	alphaToCoverage: "USE_ALPHA_TO_COVERAGE"
 };
 const DEPTH_PASS_VERTEX_FIELDS = [
 	{
@@ -9956,6 +15722,22 @@ const DEPTH_PASS_ALPHA_VERTEX_FIELDS = [
 		key: "color",
 		define: VERTEX_DEFINE.instancedColor
 	}
+];
+/**
+* Geometry attributes a vertex hook can read through `attributes`, beyond
+* {@link DEPTH_PASS_VERTEX_FIELDS}. The hook runs in every pass, so it has to
+* read the same values here as in the main pass.
+*/
+const DEPTH_PASS_HOOK_VERTEX_FIELDS = [
+	{
+		key: "normal",
+		define: VERTEX_DEFINE.normal
+	},
+	{
+		key: "tangent",
+		define: VERTEX_DEFINE.tangent
+	},
+	...DEPTH_PASS_ALPHA_VERTEX_FIELDS
 ];
 /**
 * Material state the alpha test needs, and nothing else. It mirrors every term
@@ -10020,26 +15802,20 @@ const DEPTH_PASS_MATERIAL_FIELDS = [
 * USE_ALPHA_TO_COVERAGE resolves that cutout as a coverage mask instead, for a
 * multisampled pre-pass. It needs the normal output: the mask comes from the
 * alpha at location 0, which a depth-only pass has no target for.
-*
-* The displacement offset is stretched 1.3x relative to standard.js's to reduce
-* acne/peter-panning from displaced surfaces — a shadow-map bias, so
-* USE_DEPTH_PRE_PASS drops it. A pre-pass has to compute the same position the
-* opaque pass will, to the bit; anything else is z-fighting rather than bias.
 */
 const depthPassShader = (defines = /* @__PURE__ */ new Set(), options = {}) => {
 	const hooks = options.hooks || {};
 	const { maxJoints = 256 } = options;
-	const useNormals = defines.has("USE_NORMALS");
 	const vertexFlags = getDefineFlags(VERTEX_DEFINE, defines);
-	const useDisplacementTexture = defines.has("USE_DISPLACEMENT_TEXTURE");
-	const useSkin = defines.has("USE_SKIN");
-	const useLinearDepth = defines.has("USE_LINEAR_DEPTH");
-	const useNormalOutput = defines.has("USE_NORMAL_OUTPUT");
-	const usePrePass = defines.has("USE_DEPTH_PRE_PASS");
-	const writeNormal = useNormalOutput && useNormals;
-	const useAlphaTest = defines.has(MATERIAL_DEFINE.alphaCutoff);
-	const useAlphaToCoverage = useAlphaTest && useNormalOutput && defines.has("USE_ALPHA_TO_COVERAGE");
 	const materialFlags = getDefineFlags(MATERIAL_DEFINE, defines);
+	const passFlags = getDefineFlags(PASS_DEFINE$1, defines);
+	const useNormals = vertexFlags.normal;
+	const useSkin = vertexFlags.skin;
+	const useLinearDepth = passFlags.linearDepth;
+	const useNormalOutput = passFlags.normalOutput;
+	const writeNormal = useNormalOutput && useNormals;
+	const useAlphaTest = materialFlags.alphaCutoff;
+	const useAlphaToCoverage = useAlphaTest && useNormalOutput && passFlags.alphaToCoverage;
 	const useBaseColorTexture = useAlphaTest && materialFlags.baseColorTexture;
 	const useAlphaTexture = useAlphaTest && materialFlags.alphaTexture;
 	const useColor = useAlphaTest && (vertexFlags.vertexColor || vertexFlags.instancedColor);
@@ -10075,22 +15851,11 @@ ${textureSamplerDeclaration(2, alphaTextureBinding, "uAlphaTexture")}` : ""}
 ${hookBindingsDeclaration(2, materialBindings, hooks.bindings)}
 
 ${modelStruct({
-		displacementTexture: useDisplacementTexture,
 		skin: useSkin,
 		maxJoints
 	})}
 
-${vertexInputStruct({
-		normal: useNormals,
-		texCoord0: vertexFlags.texCoord0 || useDisplacementTexture,
-		texCoord1: texCoordSets.has(1),
-		vertexColor: useColor && vertexFlags.vertexColor,
-		instancedOffset: vertexFlags.instancedOffset,
-		instancedScale: vertexFlags.instancedScale,
-		instancedRotation: vertexFlags.instancedRotation,
-		instancedColor: useColor && vertexFlags.instancedColor,
-		skin: useSkin
-	}, hookMembers(hooks.attributes))}
+${vertexInputStruct(vertexFlags, hookMembers(hooks.attributes))}
 
 ${vertexOutputStruct([
 		useLinearDepth && {
@@ -10116,6 +15881,12 @@ ${vertexOutputStruct([
 		...hookMembers(hooks.interStage)
 	])}
 
+${defineOverrides([
+		VERTEX_DEFINE,
+		MATERIAL_DEFINE,
+		PASS_DEFINE$1
+	], defines)}
+
 ${quatToMat4}
 ${hookPrelude}
 
@@ -10126,13 +15897,12 @@ fn vertexMain(input: VertexInput) -> VertexOutput {
   // Declared up front: vertexTransform writes output.normalView itself when it
   // is transforming normals.
   var output: VertexOutput;
+  ${vertexAttributes(vertexFlags)}
   var position = vec4f(input.position, 1.0);
   var normal = vec3f(0.0, 0.0, 0.0);
   ${useNormals ? "normal = input.normal;" : ""}
 
   ${hooks.vertBeforeTransform ?? ""}
-
-  ${useDisplacementTexture ? `let h = textureSampleLevel(uDisplacementTexture, uDisplacementTextureSampler, input.texCoord0, 0.0).x;\n  position = vec4f(position.xyz + uModel.displacement * h * normal${usePrePass ? "" : " * 1.3"}, position.w);` : ""}
 
   ${vertexTransform({
 		useSkin,
@@ -10150,14 +15920,15 @@ fn vertexMain(input: VertexInput) -> VertexOutput {
   ${useLinearDepth ? "output.viewPosition = viewPosition.xyz;" : ""}
   ${texCoordSets.has(0) ? "output.texCoord0 = input.texCoord0;" : ""}
   ${texCoordSets.has(1) ? "output.texCoord1 = input.texCoord1;" : ""}
-  ${useColor ? vertexFlags.vertexColor && vertexFlags.instancedColor ? "output.color = input.vertexColor * input.color;" : vertexFlags.vertexColor ? "output.color = input.vertexColor;" : "output.color = input.color;" : ""}
+  ${useColor ? vertexColorAssignment(vertexFlags) : ""}
   return output;
 }
 ${(() => {
-		const opacityBlock = useAlphaTest ? `var opacity = uMaterial.baseColor.w;
+		let opacityBlock = "";
+		if (useAlphaTest) opacityBlock = `var opacity = uMaterial.baseColor.w;
   ${useColor ? "opacity *= input.color.w;" : ""}
   ${sampleAlpha("baseColor", "uBaseColorTexture", baseColorTextureBinding, "w")}
-  ${sampleAlpha("alpha", "uAlphaTexture", alphaTextureBinding, "x")}` : "";
+  ${sampleAlpha("alpha", "uAlphaTexture", alphaTextureBinding, "x")}`;
 		const discardBlock = useAlphaTest && !useAlphaToCoverage ? `${opacityBlock}
   if (opacity < uMaterial.alphaCutoff) {
     discard;
@@ -10194,7 +15965,7 @@ const NO_SHADOW = {
 	near: 0,
 	far: 0,
 	radiusUV: [0, 0],
-	projectionMatrix: create$1(),
+	projectionMatrix: create$5(),
 	texture: void 0
 };
 function getTexCoords(material, fields, defines) {
@@ -10208,8 +15979,8 @@ function getTexCoords(material, fields, defines) {
 	return texCoords;
 }
 const RUNTIME_DEFINES = new Set(STANDARD_MATERIAL_FIELDS.filter((field) => field.runtime && field.define).map((field) => field.define));
-const NORMAL_MATRIX = create$3();
-const IDENTITY_MAT3$1 = create$3();
+const NORMAL_MATRIX = create$6();
+const IDENTITY_MAT3$1 = create$6();
 const lightColor = (light) => [
 	light.color[0],
 	light.color[1],
@@ -10218,10 +15989,10 @@ const lightColor = (light) => [
 ];
 function getViewNormalMatrix(viewMatrix, modelMatrix) {
 	set$2(TEMP_MAT4, viewMatrix);
-	mult(TEMP_MAT4, modelMatrix);
-	invert(TEMP_MAT4);
+	mult$1(TEMP_MAT4, modelMatrix);
+	invert$1(TEMP_MAT4);
 	transpose(TEMP_MAT4);
-	return fromMat4$1(NORMAL_MATRIX, TEMP_MAT4);
+	return fromMat4(NORMAL_MATRIX, TEMP_MAT4);
 }
 const isStandardMesh = (entity) => entity.geometry && entity.material && entity.material.type === void 0 && entity._geometry && entity._transform;
 /**
@@ -10232,7 +16003,7 @@ const isStandardMesh = (entity) => entity.geometry && entity.material && entity.
 * Model.
 */
 var standard_default = ({ ctx, shadowQuality = 4 }) => ({
-	...base_default(),
+	...base_default({ ctx }),
 	type: "standard-renderer",
 	debug: false,
 	shadowQuality,
@@ -10289,12 +16060,13 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 		ltc_1: null,
 		ltc_2: null
 	},
-	isLoadingAreaLightData: null,
+	areaLightData: null,
 	depthPipelineCache: /* @__PURE__ */ new Map(),
 	prePassPipelineCache: /* @__PURE__ */ new Map(),
 	async loadAreaLightData() {
 		try {
-			const { g_ltc_1, g_ltc_2 } = await import("./_chunks/area-light-data-aapWXTa8.js");
+			const { g_ltc_1, g_ltc_2 } = await import("./_chunks/area-light-data-DGflf0f-.js");
+			if (!this.areaLightData || this.ltcTextures.ltc_1) return;
 			const options = {
 				width: 64,
 				height: 64,
@@ -10314,7 +16086,12 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 			console.error(NAMESPACE, error);
 		}
 	},
+	load(entities) {
+		if (!this.areaLightData && entities.some((e) => e.areaLight)) this.areaLightData = this.loadAreaLightData();
+		return this.ltcTextures.ltc_1 ? void 0 : this.areaLightData ?? void 0;
+	},
 	getShader: (defines, options) => standardShader(defines, options),
+	getErrorShader: errorShader,
 	getShaderOptions(entity, options, defines) {
 		return {
 			shadow2DBuckets: options.lights.shadow2DBuckets,
@@ -10366,7 +16143,7 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 			alphaToCoverage,
 			blend,
 			depthWriteEnabled: material.depthWriteEnabled ?? !blend,
-			depthCompare: material.depthCompare ?? "less-equal",
+			depthCompare: material.depthCompare ?? "greater-equal",
 			cullMode: options.cullMode ?? material.cullMode ?? "back",
 			topology: entity._geometry.topology ?? "triangle-list",
 			frontFace: determinant(entity._transform.modelMatrix) < 0 ? "cw" : "ccw",
@@ -10392,10 +16169,7 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 		const point = entities.filter((e) => e.pointLight);
 		const spot = entities.filter((e) => e.spotLight);
 		const area = entities.filter((e) => e.areaLight);
-		if (area.length && !this.isLoadingAreaLightData) {
-			this.isLoadingAreaLightData = true;
-			this.loadAreaLightData();
-		}
+		this.load(area);
 		const areaActive = this.ltcTextures.ltc_1 && this.ltcTextures.ltc_2 ? area : [];
 		const uniforms = {};
 		const shadowBuckets = {
@@ -10463,10 +16237,10 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 			area: areaActive.map((e) => {
 				const light = e.areaLight;
 				return {
-					position: e.transform.position,
+					position: e._transform.worldPosition,
 					color: lightColor(light),
-					rotation: e.transform.rotation,
-					size: [e.transform.scale[0] / 2, e.transform.scale[1] / 2],
+					halfExtentX: light._halfExtentX,
+					halfExtentY: light._halfExtentY,
 					disk: light.disk ? 1 : 0,
 					doubleSided: light.doubleSided ? 1 : 0,
 					viewMatrix: light._viewMatrix,
@@ -10533,7 +16307,11 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 			uAOTextureSampler: this.captureSampler
 		};
 		const uFrame = this.getFrameUniforms(renderView);
-		const renderableEntities = entities.filter((e) => isStandardMesh(e) && (transmitted ? cullMode === "front" ? e.material.cullMode === "none" && e.material.transmission : e.material.transmission : !e.material.transmission) && (transparent ? e.material.blend : !e.material.blend));
+		const renderableEntities = entities.filter((e) => {
+			if (!isStandardMesh(e)) return false;
+			const material = e.material;
+			return (transmitted ? !!material.transmission && (cullMode !== "front" || material.cullMode === "none") : !material.transmission) && (transparent ? !!material.blend : !material.blend);
+		});
 		for (let i = 0; i < renderableEntities.length; i++) {
 			const entity = renderableEntities[i];
 			const materialFeatures = this.getMaterialDefines(entity);
@@ -10589,7 +16367,7 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 		const defines = /* @__PURE__ */ new Set();
 		this.getFeatureFlags(attributes, DEPTH_PASS_VERTEX_FIELDS, defines);
 		const { hooks } = entity.material;
-		if ((hooks?.vertBeforeTransform || hooks?.vertDeclarationsEnd || hooks?.vertEnd) && attributes.normal) defines.add("USE_NORMALS");
+		if (hooks?.vertBeforeTransform || hooks?.vertDeclarationsEnd || hooks?.vertEnd) this.getFeatureFlags(attributes, DEPTH_PASS_HOOK_VERTEX_FIELDS, defines);
 		if (entity.material.alphaCutoff === void 0) return {
 			defines,
 			hooks
@@ -10646,12 +16424,11 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 	getPrePassPipeline(entity, normalOutput, multisampled, material) {
 		if (entity._geometry.attributes.normal) material.defines.add("USE_NORMALS");
 		if (normalOutput) material.defines.add("USE_NORMAL_OUTPUT");
-		material.defines.add("USE_DEPTH_PRE_PASS");
 		const alphaToCoverage = multisampled && normalOutput && material.defines.has("USE_ALPHA_CUTOFF");
 		if (alphaToCoverage) material.defines.add("USE_ALPHA_TO_COVERAGE");
 		const pipeline = this.getDepthPassPipeline("prePass", entity, this.prePassPipelineCache, material);
 		pipeline.alphaToCoverage = alphaToCoverage;
-		pipeline.depthCompare = "less-equal";
+		pipeline.depthCompare = "greater-equal";
 		return pipeline;
 	},
 	/**
@@ -10715,7 +16492,7 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 				instanceCount: entity._geometry.instanceCount,
 				uniforms: {
 					uFrame,
-					...this.getModelUniforms(entity, fromMat4$1(NORMAL_MATRIX, entity._transform.modelMatrix), { skin: material.defines.has("USE_SKIN") }),
+					...this.getModelUniforms(entity, fromMat4(NORMAL_MATRIX, entity._transform.modelMatrix), { skin: material.defines.has("USE_SKIN") }),
 					...material.uniforms,
 					...this.getHookUniforms(entity, frameIndex, this.materialSampler)
 				}
@@ -10731,7 +16508,7 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 		this.ltcTextures.ltc_2?.dispose();
 		this.ltcTextures.ltc_1 = null;
 		this.ltcTextures.ltc_2 = null;
-		this.isLoadingAreaLightData = null;
+		this.areaLightData = null;
 		this.pipelineCache.clear();
 		this.depthPipelineCache.clear();
 		this.prePassPipelineCache.clear();
@@ -10739,11 +16516,14 @@ var standard_default = ({ ctx, shadowQuality = 4 }) => ({
 });
 
 var skybox_exports = /* @__PURE__ */ __exportAll({ skyboxShader: () => skyboxShader });
+const PASS_DEFINE = {
+	msaa: "USE_MSAA",
+	backgroundBlur: "USE_BACKGROUND_BLUR"
+};
 const skyboxShader = (defines = /* @__PURE__ */ new Set(), options = {}) => {
 	const hooks = options.hooks || {};
 	const outputs = options.outputs ?? {};
-	const useMSAA = defines.has("USE_MSAA");
-	const useBackgroundBlur = defines.has("USE_BACKGROUND_BLUR");
+	const { msaa: useMSAA, backgroundBlur: useBackgroundBlur } = getDefineFlags(PASS_DEFINE, defines);
 	return `
 struct Skybox {
   projectionMatrix: mat4x4f,
@@ -10778,6 +16558,8 @@ ${vertexOutputStruct([{
 
 ${fragmentOutputStruct(sceneOutputMembers(outputs))}
 
+${defineOverrides([PASS_DEFINE], defines)}
+
 // Vertex includes
 ${inverseMat4}
 
@@ -10798,8 +16580,9 @@ fn vertexMain(input: VertexInput) -> VertexOutput {
   let unprojected = (inverseProjection * vec4f(input.position - uSkybox.jitter, 0.0, 1.0)).xyz;
   output.normal = inverseModelView * unprojected;
 
-  // z = 1.0 sits at the ZO far plane so geometry (depthCompare less-equal) wins.
-  output.position = vec4f(input.position, 1.0, 1.0);
+  // z = 0.0 is the reversed-Z far plane, so geometry (depthCompare
+  // greater-equal) wins.
+  output.position = vec4f(input.position, 0.0, 1.0);
 
   ${outputs.velocity ? `// The sky is at infinity, so it has no position to reproject — only a
   // direction, which w = 0 carries through the previous view-projection to
@@ -10851,8 +16634,8 @@ fn fragmentMain(input: VertexOutput) -> FragmentOutput {
 `;
 };
 
-const IDENTITY_MAT3 = create$3();
-const IDENTITY_MAT4 = create$1();
+const IDENTITY_MAT3 = create$6();
+const IDENTITY_MAT4 = create$5();
 /**
 * Skybox renderer
 *
@@ -10871,7 +16654,7 @@ const IDENTITY_MAT4 = create$1();
 * same source `standard.ts` uses for material reflections.
 */
 var skybox_default$1 = ({ ctx }) => ({
-	...base_default(),
+	...base_default({ ctx }),
 	type: "skybox-renderer",
 	debug: false,
 	sampler: createSampler(ctx, { filter: "linear" }),
@@ -10892,7 +16675,7 @@ var skybox_default$1 = ({ ctx }) => ({
 	getPipelineOptions(entity, options) {
 		return {
 			depthWriteEnabled: false,
-			depthCompare: "less-equal",
+			depthCompare: "greater-equal",
 			cullMode: "none",
 			...this.useBackgroundBlur(entity, options) ? { constants: { ROUGHNESS_LEVELS: options.reflectionProbe.roughnessLevels } } : {}
 		};
@@ -10963,6 +16746,7 @@ var renderer_exports = /* @__PURE__ */ __exportAll({
 var systems_exports = /* @__PURE__ */ __exportAll({
 	animation: () => animation_default$1,
 	camera: () => camera_default$1,
+	controls: () => controls_default,
 	geometry: () => geometry_default$1,
 	helper: () => helper_default,
 	layer: () => layer_default,
@@ -11326,7 +17110,7 @@ function compile(state, pool, options = {}) {
 				layer,
 				level
 			});
-			const loadOp = cleared ? "clear" : writtenBefore.has(key) || entry.imported ? "load" : "clear";
+			const loadOp = !cleared && (writtenBefore.has(key) || entry.imported) ? "load" : "clear";
 			const storeOp = entry.exported || entry.imported || record.lastUse > group ? "store" : "discard";
 			writtenBefore.add(key);
 			return {
@@ -11507,7 +17291,7 @@ const LAYERED_VIEW_DIMENSIONS = /* @__PURE__ */ new Set([
 * bucket holding a single light — still defaults to a `2d-array` view, which an
 * attachment rejects, so the declared view dimension decides too.
 */
-function attachmentView(texture, layer, level) {
+function attachmentView(texture, layer, level = 0) {
 	const layered = texture.depthOrArrayLayers > 1 || LAYERED_VIEW_DIMENSIONS.has(texture.viewDimension ?? "2d");
 	if (!layered && texture.mipLevelCount === 1) return void 0;
 	return textureView(texture, {
@@ -11516,7 +17300,7 @@ function attachmentView(texture, layer, level) {
 			baseArrayLayer: layer ?? 0,
 			arrayLayerCount: 1
 		},
-		baseMipLevel: level ?? 0,
+		baseMipLevel: level,
 		mipLevelCount: 1
 	});
 }
@@ -11571,11 +17355,11 @@ function execute(ctx, state, plan, reportedErrors, profiler) {
 	};
 	const resolveTexture = (handle) => resolve(handle);
 	const resolveBuffer = (handle) => resolve(handle);
-	const resolveView = (handle, { level, levelCount, layer, layerCount, dimension } = {}) => textureView(resolveTexture(handle), {
+	const resolveView = (handle, { level = 0, levelCount = 1, layer = 0, layerCount, dimension } = {}) => textureView(resolveTexture(handle), {
 		...dimension && { dimension },
-		baseMipLevel: level ?? 0,
-		mipLevelCount: levelCount ?? 1,
-		baseArrayLayer: layer ?? 0,
+		baseMipLevel: level,
+		mipLevelCount: levelCount,
+		baseArrayLayer: layer,
 		...layerCount !== void 0 && { arrayLayerCount: layerCount }
 	});
 	const runSubPasses = (pass, extra) => {
@@ -12062,7 +17846,10 @@ var FrameGraph = class {
 		if (pass.depth) writeResource(state, pass, pass.depth.texture, GPUTextureUsage.RENDER_ATTACHMENT, pass.depth);
 		for (const write of declaration.writes ?? []) {
 			const handle = isResourceHandle(write) ? write : write.handle;
-			const usage = isResourceHandle(write) ? state.resources[handle.index]?.kind === "buffer" ? GPUBufferUsage.STORAGE : GPUTextureUsage.STORAGE_BINDING : write.usage;
+			let usage;
+			if (!isResourceHandle(write)) usage = write.usage;
+			else if (state.resources[handle.index]?.kind === "buffer") usage = GPUBufferUsage.STORAGE;
+			else usage = GPUTextureUsage.STORAGE_BINDING;
 			writeResource(state, pass, handle, usage, {});
 		}
 		const hooks = this.passHooks.get(pass.name);
@@ -12079,17 +17866,16 @@ var FrameGraph = class {
 	* reads the frame's images by name from it and publishes its own the same
 	* way, which is what splices its passes into the frame.
 	*
-	* Callbacks may be async, but only for CPU work: declaration runs inside the
-	* caller's frame segment, and yielding past a browser present destroys the
-	* swapchain texture it acquired, which fails the submit for the whole frame.
-	* Fetch outside the frame and use what has arrived, as post-processing does
-	* with its effect modules.
+	* Callbacks are sync: declaration runs inside the caller's frame segment, and
+	* yielding past a browser present destroys the swapchain texture it acquired,
+	* which fails the submit for the whole frame. Fetch outside the frame and use
+	* what has arrived, as post-processing does with its effect modules.
 	*/
-	async stage(name, context) {
+	stage(name, context) {
 		requirePhase(this.state, "declaring", `stage("${name}")`, DECLARE_HINT);
 		const callbacks = this.stages.get(name);
 		if (!callbacks) return;
-		for (const callback of callbacks) await callback(context, name);
+		for (const callback of callbacks) callback(context, name);
 	}
 	/** Register work at a named stage. Persists across frames. */
 	on(name, callback) {
@@ -12105,7 +17891,7 @@ var FrameGraph = class {
 	* one costs the caller nothing: no `stage()` to add, and no set of stage
 	* names shadowing the pass list. Named stages remain for the boundaries no
 	* single pass marks — a phase that exists whether or not the pass before it
-	* was declared — and for the payload and the awaiting that come with them.
+	* was declared — and for the payload that comes with them.
 	*
 	* The hook runs after the pass and its edges are recorded, and after any
 	* override, so a dropped pass fires nothing and a renamed one fires under its
@@ -12125,14 +17911,14 @@ var FrameGraph = class {
 	disablePass(name) {
 		this.overrides.set(name, () => null);
 	}
-	/** Declare the frame. May await: nothing is recorded until execute. */
-	async setup(declare) {
+	/** Declare the frame. Nothing is recorded until execute. */
+	setup(declare) {
 		resetGraphState(this.state);
 		this.blackboard.clear();
 		this.plan = void 0;
 		this.state.phase = "declaring";
 		try {
-			await declare();
+			declare();
 		} finally {
 			this.state.phase = "declared";
 		}
@@ -12155,8 +17941,8 @@ var FrameGraph = class {
 		this.state.phase = "idle";
 	}
 	/** Setup + compile + execute, bracketing execution in one command buffer. */
-	async render(declare) {
-		await this.setup(declare);
+	render(declare) {
+		this.setup(declare);
 		const compiled = this.compile();
 		const ownsSegment = !commandsState(this.ctx).frame;
 		if (ownsSegment) beginFrame(this.ctx);
@@ -12215,6 +18001,7 @@ var render_engine_default = ({ ctx, debug = false }) => {
 	const skinSystem = skin_default$1();
 	const geometrySystem = geometry_default$1(options);
 	const morphSystem = morph_default$1();
+	const controlsSystem = controls_default(options);
 	const transformSystem = transform_default$1();
 	const layerSystem = layer_default();
 	const skyboxSystem = skybox_default$2(options);
@@ -12255,6 +18042,7 @@ var render_engine_default = ({ ctx, debug = false }) => {
 			skinSystem,
 			geometrySystem,
 			morphSystem,
+			controlsSystem,
 			transformSystem,
 			layerSystem,
 			skyboxSystem,
@@ -12280,46 +18068,69 @@ var render_engine_default = ({ ctx, debug = false }) => {
 			skinSystem.update(entities);
 			geometrySystem.update(entities);
 			morphSystem.update(entities);
+			controlsSystem.update(entities, this);
 			transformSystem.update(entities);
 			layerSystem.update(entities);
 			skyboxSystem.update(entities);
 			reflectionProbeSystem.update(entities);
 			cameraSystem.update(entities, this);
 			for (let i = 0; i < this.renderers.length; i++) this.renderers[i].update(entities, this);
+			this.load(entities);
+		},
+		/**
+		* Start loading what `entities` need: post-processing effects and their
+		* assets, area light data. `update()` already starts it; call it again to
+		* wait. Await outside the frame: a pending load yields past a present.
+		* Settles once every load has, failed ones included; `undefined` when
+		* nothing is pending.
+		*/
+		load(entities) {
+			let pending;
+			for (let i = 0; i < this.systems.length; i++) {
+				const loading = this.systems[i].load?.(entities);
+				if (!loading) continue;
+				pending ??= [];
+				pending.push(loading);
+			}
+			for (let i = 0; i < this.renderers.length; i++) {
+				const loading = this.renderers[i].load?.(entities);
+				if (!loading) continue;
+				pending ??= [];
+				pending.push(loading);
+			}
+			return pending && Promise.allSettled(pending);
 		},
 		/**
 		* Declare, compile and execute one frame.
 		*
-		* Async because `stage()` hooks may be. Call it from an async `gpu.frame`
-		* callback: that keeps one segment open across the whole tick, so this and
-		* everything drawn after it — GUI included — share a command buffer. What
-		* it awaits must never yield long enough for the browser to present, which
-		* destroys the swapchain texture the open segment holds and fails the
-		* submit for the entire frame.
+		* Call it from a `gpu.frame` callback: this and everything drawn after it
+		* in that frame — GUI included — share a command buffer.
 		*
 		* All cameras share one graph, so a target finished by the first camera can
 		* back a different one for the second: peak memory tracks the heaviest
 		* camera rather than their sum.
 		*/
-		async render(entities, cameraEntities, options = {}) {
+		render(entities, cameraEntities, options = {}) {
 			const cameras = Array.isArray(cameraEntities) ? cameraEntities : [cameraEntities];
 			let targetHandlesPerCamera = [];
-			await frameGraph.render(async () => {
+			frameGraph.render(() => {
 				targetHandlesPerCamera = [];
-				skyboxSystem.declareSkybox(entities);
-				reflectionProbeSystem.declareReflectionProbes(entities);
+				const skyBaked = skyboxSystem.declareSkybox(entities);
+				const probesBaked = reflectionProbeSystem.declareReflectionProbes(entities);
+				const bakes = { declared: skyBaked || probesBaked };
+				frameGraph.stage("bakes", bakes);
+				if (bakes.declared) frameGraph.addPass({
+					name: "flushBakes",
+					type: "raw",
+					neverCull: true,
+					execute: ({ ctx }) => flush(ctx)
+				});
 				for (const cameraEntity of cameras) {
 					const camera = cameraEntity.camera;
-					const viewport = camera.viewport || getDefaultViewport(ctx);
-					const aspect = viewport[2] / viewport[3];
-					if (aspect !== camera.aspect) {
-						camera.aspect = aspect;
-						camera.dirty = true;
-					}
 					const renderView = {
 						camera,
 						cameraEntity,
-						viewport
+						viewport: camera.viewport || getDefaultViewport(ctx)
 					};
 					const entitiesForCamera = cameraEntity.layer ? entities.filter((entity) => !entity.layer || entity.layer == cameraEntity.layer) : entities;
 					const updateOptions = {
@@ -12332,7 +18143,7 @@ var render_engine_default = ({ ctx, debug = false }) => {
 					};
 					const { entities: helperEntities } = helperSystem.update(entitiesForCamera, updateOptions);
 					lightSystem.update(entitiesForCamera);
-					targetHandlesPerCamera.push(await renderPipelineSystem.update([...entitiesForCamera, ...helperEntities], updateOptions));
+					targetHandlesPerCamera.push(renderPipelineSystem.update([...entitiesForCamera, ...helperEntities], updateOptions));
 				}
 			});
 			return targetHandlesPerCamera.map((handles) => mapValues(handles, (handle) => frameGraph.resolve(handle)));
@@ -12375,8 +18186,8 @@ var material_default = (options) => {
 		],
 		emissiveStrength: 1,
 		emissiveExposure: 0,
-		metallic: 1,
-		roughness: 1,
+		metallic: 0,
+		roughness: .5,
 		ior: 1.5,
 		normalTextureScale: 1,
 		occlusionTextureStrength: 1,
@@ -12411,65 +18222,66 @@ var transform_default = (options) => ({
 });
 
 /** Camera component */
-var camera_default = (options) => {
-	const camera = {
-		projection: "perspective",
-		near: .5,
-		far: 1e3,
-		aspect: 1,
-		backgroundColor: [
-			0,
-			0,
-			0,
-			1
-		],
-		viewMatrix: lookAt(create$1(), [
-			0,
-			0,
-			1
-		], [
-			0,
-			0,
-			0
-		], [
-			0,
-			1,
-			0
-		]),
-		inverseViewMatrix: create$1(),
-		projectionMatrix: create$1(),
-		culling: false,
-		frustum: /* @__PURE__ */ new Float32Array(24),
-		focalLength: 50,
-		fStop: 16,
-		sensorSize: [36, 24],
-		actualSensorHeight: 24,
-		sensorFit: "vertical",
-		shutterSpeed: 1 / 125,
-		iso: 100,
-		exposureCompensation: 0,
-		...options
-	};
-	if (camera.projection === "orthographic") {
-		camera.left ||= -1;
-		camera.right ||= 1;
-		camera.bottom ||= -1;
-		camera.top ||= 1;
-		camera.zoom ||= 1;
-	} else camera.fov ||= Math.PI / 4;
-	return camera;
-};
-
-/** Orbiter component */
-var orbiter_default = (options) => ({
-	target: [
+var camera_default = (options) => ({
+	projection: "perspective",
+	near: .01,
+	far: 1e3,
+	zoom: 1,
+	fov: DEFAULT_FOV,
+	size: 1,
+	backgroundColor: [
 		0,
 		0,
-		0
+		0,
+		1
 	],
-	lat: 0,
-	lon: 0,
-	distance: 10,
+	culling: false,
+	sensorSize: [...FULL_FRAME],
+	sensorFit: "vertical",
+	fStop: 16,
+	shutterSpeed: 1 / 125,
+	iso: 100,
+	exposureCompensation: 0,
+	aspect: 1,
+	projectionMatrix: create$5(),
+	viewMatrix: create$5(),
+	inverseViewMatrix: create$5(),
+	frustum: /* @__PURE__ */ new Float32Array(24),
+	...options
+});
+
+var controls_exports = /* @__PURE__ */ __exportAll({
+	firstPerson: () => firstPerson,
+	fly: () => fly,
+	map: () => map,
+	orbit: () => orbit,
+	trackball: () => trackball
+});
+/** Orbit controls component */
+const orbit = (options) => ({
+	controller: OrbitControls,
+	...options
+});
+/** Map controls component: orbit preset for top-down scenes. */
+const map = (options) => ({
+	controller: MapControls,
+	...options
+});
+/** Trackball controls component */
+const trackball = (options) => ({
+	controller: TrackballControls,
+	...options
+});
+/** First person controls component */
+const firstPerson = (options) => ({
+	controller: FirstPersonControls,
+	keyboard: {},
+	...options
+});
+/** Fly controls component */
+const fly = (options) => ({
+	controller: FlyControls,
+	keyboard: {},
 	...options
 });
 
@@ -12712,6 +18524,8 @@ postProcessing.fog = (options) => ({
 	],
 	start: 5,
 	density: .15,
+	maxOpacity: 1,
+	cutoffDistance: Infinity,
 	sunPosition: [
 		1,
 		1,
@@ -12879,13 +18693,13 @@ var components_exports = /* @__PURE__ */ __exportAll({
 	boundingBoxHelper: () => bounding_box_helper_default,
 	camera: () => camera_default,
 	cameraHelper: () => camera_helper_default,
+	controls: () => controls_exports,
 	directionalLight: () => directional_light_default,
 	geometry: () => geometry_default,
 	gridHelper: () => grid_helper_default,
 	lightHelper: () => light_helper_default,
 	material: () => material_default,
 	morph: () => morph_default,
-	orbiter: () => orbiter_default,
 	pointLight: () => point_light_default,
 	postProcessing: () => postProcessing,
 	reflectionProbe: () => reflection_probe_default,
@@ -13056,6 +18870,398 @@ function decodeBase64(uri) {
 	return bufferView.buffer;
 }
 
+const GL_NEAREST = 9728;
+const GL_NEAREST_MIPMAP_NEAREST = 9984;
+const GL_LINEAR_MIPMAP_NEAREST = 9985;
+const GL_NEAREST_MIPMAP_LINEAR = 9986;
+const GL_CLAMP_TO_EDGE = 33071;
+const GL_MIRRORED_REPEAT = 33648;
+const loadImageBitmap = async (blob) => await createImageBitmap(blob, {
+	premultiplyAlpha: "none",
+	colorSpaceConversion: "none"
+});
+const loadCrossOriginImage = (url) => loadImage({
+	url,
+	crossOrigin: "anonymous"
+});
+function magFilterToWebGPU(glFilter) {
+	return glFilter === GL_NEAREST ? "nearest" : "linear";
+}
+function minFilterToWebGPU(glFilter) {
+	switch (glFilter) {
+		case GL_NEAREST: return {
+			minFilter: "nearest",
+			mipmapFilter: "nearest",
+			hasMipmap: false
+		};
+		case GL_NEAREST_MIPMAP_NEAREST: return {
+			minFilter: "nearest",
+			mipmapFilter: "nearest",
+			hasMipmap: true
+		};
+		case GL_LINEAR_MIPMAP_NEAREST: return {
+			minFilter: "linear",
+			mipmapFilter: "nearest",
+			hasMipmap: true
+		};
+		case GL_NEAREST_MIPMAP_LINEAR: return {
+			minFilter: "nearest",
+			mipmapFilter: "linear",
+			hasMipmap: true
+		};
+		default: return {
+			minFilter: "linear",
+			mipmapFilter: "linear",
+			hasMipmap: true
+		};
+	}
+}
+function wrapToWebGPU(glWrap) {
+	switch (glWrap) {
+		case GL_CLAMP_TO_EDGE: return "clamp-to-edge";
+		case GL_MIRRORED_REPEAT: return "mirror-repeat";
+		default: return "repeat";
+	}
+}
+const KTX2_MIME = "image/ktx2";
+const isKtx2 = (image) => image.mimeType === KTX2_MIME || typeof image.uri === "string" && image.uri.split("?", 1)[0].endsWith(".ktx2");
+/**
+* Decodes every glTF image (bufferView-embedded, data URI, or external file)
+* into `image._img`, ready for texture upload.
+* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/image.schema.json
+*/
+async function resolveImages(json, options) {
+	if (!json.images) return;
+	const bufferViews = json.bufferViews ?? [];
+	const buffers = json.buffers ?? [];
+	await Promise.all(json.images.map(async (image) => {
+		if (isKtx2(image)) {
+			if (!options.ctx) {
+				console.warn("glTF loader: KHR_texture_basisu image skipped (resolveImages needs a ctx to pick a transcode target).");
+				return;
+			}
+			const buffer = image.bufferView === void 0 ? await loadArrayBuffer(decodeURIComponent([options.basePath, image.uri].join("/"))) : bufferViews[image.bufferView]._data;
+			const { transcodeKtx2 } = await Promise.resolve().then(() => pex_loaders_exports);
+			image._ktx2 = await transcodeKtx2(options.ctx, buffer);
+			return;
+		}
+		if (image.bufferView !== void 0) {
+			const bufferView = bufferViews[image.bufferView];
+			bufferView.byteOffset = bufferView.byteOffset || 0;
+			const data = buffers[bufferView.buffer]._data.slice(bufferView.byteOffset, bufferView.byteOffset + bufferView.byteLength);
+			const blob = new Blob([data], { type: image.mimeType ?? "" });
+			image._img = options.supportImageBitmap ? await loadImageBitmap(blob) : await loadCrossOriginImage(URL.createObjectURL(blob));
+		} else if (image.uri !== void 0 && isBase64(image.uri)) image._img = await loadCrossOriginImage(image.uri);
+		else {
+			const url = decodeURIComponent([options.basePath, image.uri].join("/"));
+			image._img = options.supportImageBitmap ? await loadImageBitmap(await loadBlob(url, { mode: "cors" })) : await loadCrossOriginImage(url);
+		}
+	}));
+}
+/**
+* Picks the image a texture should load from.
+*
+* Extensions each nominate their own image, replacing `texture.source` — which
+* a required extension may omit entirely, since there is then no fallback to
+* describe. KHR_texture_basisu wins over EXT_texture_webp when both are
+* present: it stays GPU-compressed, where webp decodes to RGBA like any other
+* image.
+*/
+function resolveTextureSource(texture) {
+	const basisu = texture.extensions?.KHR_texture_basisu;
+	const webp = texture.extensions?.EXT_texture_webp;
+	return basisu?.source ?? webp?.source ?? texture.source;
+}
+/**
+* Resolves a glTF textureInfo (`{ index, texCoord, extensions }`) into a
+* MaterialTexture: the GPU texture is uploaded once per glTF texture index and
+* cached on the texture object (`texture._tex`) — reused across every material
+* field that references it. If two fields reference the same texture index
+* requesting different pixelFormats (e.g. one sRGB, one linear), the first
+* requested format wins; this mirrors the previous WebGL loader's behavior.
+*
+* Returns undefined when no image source is usable, so the material simply
+* renders without that map rather than failing the whole load.
+* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/textureInfo.schema.json
+*/
+function resolveTexture(materialTexture, gltf, ctx, samplerCache, pixelFormat = "rgba8unorm") {
+	const { textures = [], images = [], samplers } = gltf;
+	const texture = textures[materialTexture.index];
+	const source = resolveTextureSource(texture);
+	if (source === void 0) {
+		console.warn(`glTF loader: texture ${materialTexture.index} has no image source this loader supports (extensions: ${Object.keys(texture.extensions ?? {}).join(", ") || "none"}).`);
+		return;
+	}
+	const image = images[source];
+	const samplerDef = texture.sampler === void 0 ? void 0 : samplers?.[texture.sampler];
+	const label = image.uri || image.name || "glTF image";
+	if (!texture._tex) {
+		const { minFilter, mipmapFilter, hasMipmap } = minFilterToWebGPU(samplerDef?.minFilter);
+		const { _ktx2: ktx2, _img: decoded } = image;
+		if (ktx2) texture._tex = createTexture(ctx, {
+			label,
+			width: ktx2.width,
+			height: ktx2.height,
+			format: ktx2.format,
+			mipLevels: ktx2.levels.map((level) => level.data)
+		});
+		else if (decoded) texture._tex = createTexture(ctx, {
+			label,
+			data: decoded,
+			format: pixelFormat,
+			mipmap: hasMipmap
+		});
+		else {
+			console.warn(`glTF loader: image ${source} was never decoded (a KHR_texture_basisu payload resolveImages had no ctx for, or a failed load).`);
+			return;
+		}
+		if (texture.sampler !== void 0 && !samplerCache.has(texture.sampler)) {
+			const magFilter = magFilterToWebGPU(samplerDef?.magFilter);
+			const allLinear = hasMipmap && magFilter === "linear" && minFilter === "linear" && mipmapFilter === "linear";
+			samplerCache.set(texture.sampler, createSampler(ctx, {
+				magFilter,
+				minFilter,
+				mipmapFilter,
+				addressModeU: wrapToWebGPU(samplerDef?.wrapS),
+				addressModeV: wrapToWebGPU(samplerDef?.wrapT),
+				...allLinear && { maxAnisotropy: 16 }
+			}));
+		}
+	}
+	const sampler = texture.sampler === void 0 ? void 0 : samplerCache.get(texture.sampler);
+	const textureTransform = materialTexture.extensions?.KHR_texture_transform;
+	const texCoord = materialTexture.texCoord;
+	if (texCoord || textureTransform || sampler) return {
+		texture: texture._tex,
+		...sampler && { sampler },
+		...textureTransform,
+		texCoord: (textureTransform?.texCoord ?? texCoord) === 1 ? 1 : 0,
+		...textureTransform?.rotation !== void 0 && { rotation: -textureTransform.rotation }
+	};
+	return texture._tex;
+}
+
+/**
+* Resolves a glTF node's local transform, decomposing `matrix` into TRS when
+* present.
+* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/node.schema.json
+*/
+function resolveNodeTransform(node) {
+	if (node.matrix) {
+		const mn = create$5();
+		const matrix = node.matrix;
+		const scale = [
+			Math.hypot(matrix[0], matrix[1], matrix[2]),
+			Math.hypot(matrix[4], matrix[5], matrix[6]),
+			Math.hypot(matrix[8], matrix[9], matrix[10])
+		];
+		for (const col of [
+			0,
+			1,
+			2
+		]) {
+			mn[col] = matrix[col] / scale[0];
+			mn[col + 4] = matrix[col + 4] / scale[1];
+			mn[col + 8] = matrix[col + 8] / scale[2];
+		}
+		return {
+			position: [
+				node.matrix[12],
+				node.matrix[13],
+				node.matrix[14]
+			],
+			rotation: Array.from(fromMat4$1(create$3(), mn)),
+			scale
+		};
+	}
+	return {
+		position: node.translation || [
+			0,
+			0,
+			0
+		],
+		rotation: node.rotation || [
+			0,
+			0,
+			0,
+			1
+		],
+		scale: node.scale || [
+			1,
+			1,
+			1
+		]
+	};
+}
+
+/**
+* Resolves a glTF camera definition into a generic camera data object.
+*
+* The aspect ratio is the viewport's, as the camera system derives it:
+* `aspectRatio` and `xmag` are ignored rather than stretching the image.
+* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/camera.schema.json
+*/
+function resolveCamera(camera) {
+	if (camera.type === "orthographic") return {
+		name: camera.name,
+		projection: "orthographic",
+		near: camera.orthographic.znear,
+		far: camera.orthographic.zfar,
+		size: camera.orthographic.ymag
+	};
+	return {
+		name: camera.name,
+		projection: "perspective",
+		near: camera.perspective.znear,
+		far: camera.perspective.zfar ?? Infinity,
+		fov: camera.perspective.yfov
+	};
+}
+
+/**
+* Resolves a KHR_lights_punctual light definition, caching the result on the
+* light object.
+* https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_lights_punctual
+*/
+function resolveLight(light) {
+	if (light._resolved) return light._resolved;
+	light._resolved = {
+		type: light.type,
+		name: light.name,
+		color: light.color ?? [
+			1,
+			1,
+			1
+		],
+		intensity: light.intensity ?? 1,
+		...(light.type === "point" || light.type === "spot") && { range: light.range },
+		...light.type === "spot" && {
+			innerConeAngle: light.spot?.innerConeAngle ?? 0,
+			outerConeAngle: light.spot?.outerConeAngle ?? Math.PI / 4
+		}
+	};
+	return light._resolved;
+}
+
+/**
+* Resolves a glTF accessor's data into a typed array (`accessor._data`),
+* caching the result on the accessor object. Handles bufferView byteStride
+* mismatches and sparse accessors.
+* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/accessor.schema.json
+*/
+function getAccessor(source, bufferViews) {
+	const accessor = source;
+	if (accessor._data) return accessor;
+	const numberOfComponents = GLTF_ACCESSOR_TYPE_COMPONENTS_NUMBER[accessor.type];
+	if (accessor.byteOffset === void 0) accessor.byteOffset = 0;
+	accessor._bufferView = bufferViews[accessor.bufferView];
+	const TypedArrayConstructor = WEBGL_TYPED_ARRAY_BY_COMPONENT_TYPES[accessor.componentType];
+	const itemBytes = GLTF_ACCESSOR_COMPONENT_TYPE_SIZE[accessor.componentType] * numberOfComponents;
+	const byteStride = accessor._bufferView.byteStride;
+	if (byteStride && byteStride !== itemBytes) {
+		accessor._data = new TypedArrayConstructor(accessor.count * numberOfComponents);
+		for (let i = 0; i < accessor.count; i++) accessor._data.set(new TypedArrayConstructor(accessor._bufferView._data, accessor.byteOffset + i * byteStride, numberOfComponents), i * numberOfComponents);
+	} else accessor._data = new TypedArrayConstructor(accessor._bufferView._data, accessor.byteOffset, accessor.count * numberOfComponents);
+	if (accessor.sparse !== void 0) {
+		const TypedArrayIndicesConstructor = WEBGL_TYPED_ARRAY_BY_COMPONENT_TYPES[accessor.sparse.indices.componentType];
+		const sparseIndices = new TypedArrayIndicesConstructor(bufferViews[accessor.sparse.indices.bufferView]._data, accessor.sparse.indices.byteOffset || 0, accessor.sparse.count);
+		const sparseValues = new TypedArrayConstructor(bufferViews[accessor.sparse.values.bufferView]._data, accessor.sparse.values.byteOffset || 0, accessor.sparse.count * numberOfComponents);
+		accessor._data = accessor._data.slice();
+		let valuesIndex = 0;
+		for (let indicesIndex = 0; indicesIndex < sparseIndices.length; indicesIndex++) {
+			let dataIndex = sparseIndices[indicesIndex] * numberOfComponents;
+			for (let componentIndex = 0; componentIndex < numberOfComponents; componentIndex++) accessor._data[dataIndex++] = sparseValues[valuesIndex++];
+		}
+	}
+	return accessor;
+}
+
+/**
+* Resolves a glTF skin's inverse bind matrices. `joints` stays as raw node
+* indices — resolving them to entities is loaders/glTF/pex-renderer.ts's job.
+* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/skin.schema.json
+*/
+function resolveSkin(skin, gltf) {
+	const data = getAccessor(gltf.accessors[skin.inverseBindMatrices], gltf.bufferViews)._data;
+	const inverseBindMatrices = [];
+	for (let i = 0; i < data.length; i += 16) inverseBindMatrices.push(data.slice(i, i + 16));
+	return {
+		jointNodeIndices: skin.joints,
+		inverseBindMatrices
+	};
+}
+
+/**
+* Resolves an animation's channels/samplers into per-keyframe output arrays.
+* `weights` channels group output values by the target mesh's declared morph
+* target count (from the glTF document, not from any built entity).
+* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/animation.schema.json
+*/
+function resolveAnimation(animation, gltf, index) {
+	const accessors = gltf.accessors;
+	const bufferViews = gltf.bufferViews;
+	const channels = animation.channels.map((channel) => {
+		const sampler = animation.samplers[channel.sampler];
+		const input = getAccessor(accessors[sampler.input], bufferViews);
+		const output = getAccessor(accessors[sampler.output], bufferViews);
+		const targetNode = gltf.nodes[channel.target.node];
+		const outputValues = output.normalized ? normalizeData(output._data) : output._data;
+		const stride = channel.target.path === "weights" ? gltf.meshes[targetNode.mesh].weights?.length ?? 1 : GLTF_ACCESSOR_TYPE_COMPONENTS_NUMBER[output.type];
+		const outputData = [];
+		for (let i = 0; i < outputValues.length; i += stride) outputData.push(Array.from(outputValues.slice(i, i + stride)));
+		return {
+			input: input._data,
+			output: outputData,
+			interpolation: sampler.interpolation ?? "LINEAR",
+			targetNodeIndex: channel.target.node,
+			path: channel.target.path
+		};
+	});
+	const duration = channels.reduce((duration, { input }) => Math.max(duration, input.at(-1) ?? 0), 0);
+	return {
+		name: animation.name || `Animation ${index}`,
+		duration,
+		channels
+	};
+}
+
+/** @module typedArrayInterleave */
+/**
+* @typedef {Int8Array
+*   | Uint8Array
+*   | Uint8ClampedArray
+*   | Int16Array
+*   | Uint16Array
+*   | Int32Array
+*   | Uint32Array
+*   | Float16Array
+*   | Float32Array
+*   | Float64Array} TypedArray
+*/
+/**
+* Interleave n typed arrays
+*
+* @param {function(new:TypedArray, number)} ResultConstructor Returned typed
+*   array constructor
+* @param {number[]} elements Number of elements to group for each typed array
+* @param {...TypedArray} arrays Arrays to interleave
+* @returns {TypedArray}
+* @alias module:typedArrayInterleave
+*/
+function typedArrayInterleave(ResultConstructor, elements, ...arrays) {
+	const totalLength = arrays.reduce((total, arr) => total + arr.length, 0);
+	const result = new ResultConstructor(totalLength);
+	const stride = elements.reduce((a, b) => a + b);
+	for (let i = 0; i < totalLength; i++) {
+		let offset = 0;
+		for (let j = 0; j < elements.length; j++) for (let k = 0; k < elements[j]; k++) {
+			result[i * stride + offset] = arrays[j][elements[j] * i + k];
+			offset++;
+		}
+	}
+	return result;
+}
+
 /**
 * A pool of decoder workers speaking a small request/response protocol:
 * requests carry a numeric `id`, replies are `{ type: "decode", id, ... }` on
@@ -13111,7 +19317,7 @@ var WorkerPool = class {
 				if (message.type === "error") callback.reject(new Error(message.error));
 				else callback.resolve(message);
 			};
-			worker.onerror = ({ message }) => this.#fail(entry, message ?? "worker error");
+			worker.onerror = ({ message = "worker error" }) => this.#fail(entry, message);
 			worker.onmessageerror = () => this.#fail(entry, "worker message could not be deserialized");
 			if (this.generation !== generation) {
 				worker.terminate();
@@ -13189,7 +19395,7 @@ var WorkerPool = class {
 		return pending;
 	}
 	#cached(key, cacheKey) {
-		if (!cacheKey) return void 0;
+		if (!cacheKey) return;
 		const entry = this.taskCache.get(cacheKey);
 		return entry?.key === key ? entry.promise : void 0;
 	}
@@ -13228,8 +19434,8 @@ var WorkerPool = class {
 };
 
 const WORKER_URL$1 = new URL("assets/draco-worker-Bbnnr7Eo.js", import.meta.url);
-const WRAPPER_URL = new URL("assets/draco_wasm_wrapper-DxJM36Ib.js", import.meta.url);
-const WASM_URL$1 = new URL("assets/draco_decoder-DsQ12WqX.wasm", import.meta.url);
+const WRAPPER_URL = new URL("assets/draco_wasm_wrapper-C_Tkza2a.js", import.meta.url);
+const WASM_URL$1 = new URL("assets/draco_decoder-C7nU2fZe.wasm", import.meta.url);
 const DEFAULT_TRANSCODE_CONFIG = {
 	attributeIDs: {
 		positions: "POSITION",
@@ -13289,8 +19495,18 @@ function getPool$1({ transcoderPath, workerPath, workerLimit }) {
 *   workers.
 */
 /**
+* @typedef {Int8Array
+*   | Uint8Array
+*   | Int16Array
+*   | Uint16Array
+*   | Int32Array
+*   | Uint32Array
+*   | Float32Array} DracoTypedArray
+*   Arrays the Draco decoder outputs.
+*/
+/**
 * @typedef {object} DracoAttribute
-* @property {import("./worker-pool.js").TypedArray} data
+* @property {DracoTypedArray} data
 * @property {number} itemSize Components per element.
 */
 /**
@@ -13304,7 +19520,7 @@ function getPool$1({ transcoderPath, workerPath, workerLimit }) {
 * @param {DracoOptions} [options]
 * @returns {Promise<Record<string, DracoAttribute>>} One entry per decoded
 *   attribute, plus `indices` for meshes.
-* @alias module:pex-loaders.loadDraco
+* @alias module:"pex-loaders".loadDraco
 */
 async function loadDraco(urlOrArrayBuffer, options = {}) {
 	const { transcoderPath, workerPath, transcodeConfig = DEFAULT_TRANSCODE_CONFIG, workerLimit } = options;
@@ -13586,74 +19802,6 @@ function read(data) {
 	return container;
 }
 
-let init;
-let instance;
-let heap;
-const IMPORT_OBJECT = { env: { emscripten_notify_memory_growth: (_) => {
-	heap = new Uint8Array(instance.exports.memory.buffer);
-} } };
-/**
-* ZSTD (Zstandard) decoder.
-*/
-var ZSTDDecoder = class {
-	init() {
-		if (init) return init;
-		if (typeof fetch !== "undefined") init = fetch(`data:application/wasm;base64,${wasm}`).then((response) => response.arrayBuffer()).then((arrayBuffer) => WebAssembly.instantiate(arrayBuffer, IMPORT_OBJECT)).then(this._init);
-		else init = WebAssembly.instantiate(Buffer.from(wasm, "base64"), IMPORT_OBJECT).then(this._init);
-		return init;
-	}
-	_init(result) {
-		instance = result.instance;
-		IMPORT_OBJECT.env.emscripten_notify_memory_growth(0);
-	}
-	decode(array, uncompressedSize = 0) {
-		if (!instance) throw new Error("ZSTDDecoder: Await .init() before decoding.");
-		const compressedSize = array.byteLength;
-		const compressedPtr = instance.exports.malloc(compressedSize);
-		heap.set(array, compressedPtr);
-		uncompressedSize = uncompressedSize || Number(instance.exports.ZSTD_findDecompressedSize(compressedPtr, compressedSize));
-		const uncompressedPtr = instance.exports.malloc(uncompressedSize);
-		const actualSize = instance.exports.ZSTD_decompress(uncompressedPtr, uncompressedSize, compressedPtr, compressedSize);
-		const dec = heap.slice(uncompressedPtr, uncompressedPtr + actualSize);
-		instance.exports.free(compressedPtr);
-		instance.exports.free(uncompressedPtr);
-		return dec;
-	}
-};
-/**
-* BSD License
-*
-* For Zstandard software
-*
-* Copyright (c) 2016-present, Yann Collet, Facebook, Inc. All rights reserved.
-*
-* Redistribution and use in source and binary forms, with or without modification,
-* are permitted provided that the following conditions are met:
-*
-*  * Redistributions of source code must retain the above copyright notice, this
-*    list of conditions and the following disclaimer.
-*
-*  * Redistributions in binary form must reproduce the above copyright notice,
-*    this list of conditions and the following disclaimer in the documentation
-*    and/or other materials provided with the distribution.
-*
-*  * Neither the name Facebook nor the names of its contributors may be used to
-*    endorse or promote products derived from this software without specific
-*    prior written permission.
-*
-* THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-* ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-* WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-* DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
-* ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-* (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-* LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-* ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-* (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-* SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-*/
-const wasm = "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AikACDcACCAHIDo3AAAgEUEZSA0BIARBGGohBANAIAIpABAhOiAEIAIpABg3AAggBCA6NwAAIAIpACAhOiAEIAIpACg3ABggBCA6NwAQIAJBIGohAiAEQSBqIgQgCkkNAAsMAQsCQAJAIAUoAswCIhEgBUHgAWogJUEHcUEMbGoiDygCACICaiIHIBxLDQAgCSAPKAIEIgogAmoiBmogG0sNACAGQSBqIBQgCWtNDQELIAUgDygCCDYCoAEgBSAPKQIANwOYASAJIBQgBUGYAWogBUHMAmogHCALIBcgIhAgIQYMAQsgAiAJaiEEIA8oAgghFSARKQAAITogCSARKQAINwAIIAkgOjcAAAJAIAJBEUkNACARKQAQITogCSARKQAYNwAYIAkgOjcAECACQRBrQRFIDQAgEUEQaiECIAlBIGohEgNAIAIpABAhOiASIAIpABg3AAggEiA6NwAAIAIpACAhOiASIAIpACg3ABggEiA6NwAQIAJBIGohAiASQSBqIhIgBEkNAAsLIAQgFWshAiAFIAc2AswCIAQgC2sgFUkEQCAVIAQgF2tLDQwgIiAiIAIgC2siD2oiByAKak8EQCAKRQ0CIAQgByAK/AoAAAwCC0EAIA9rIgIEQCAEIAcgAvwKAAALIAogD2ohCiAEIA9rIQQgCyECCyAVQRBPBEAgAikAACE6IAQgAikACDcACCAEIDo3AAAgCkERSA0BIAQgCmohByAEQRBqIQQDQCACKQAQITogBCACKQAYNwAIIAQgOjcAACACKQAgITogBCACKQAoNwAYIAQgOjcAECACQSBqIQIgBEEgaiIEIAdJDQALDAELAkAgFUEHTQRAIAQgAi0AADoAACAEIAItAAE6AAEgBCACLQACOgACIAQgAi0AAzoAAyAEIAIgFUECdCIHQeAaaigCAGoiAigAADYABCACIAdBgBtqKAIAayECDAELIAQgAikAADcAAAsgCkEJSQ0AIAQgCmohDyAEQQhqIgcgAkEIaiICa0EPTARAA0AgByACKQAANwAAIAJBCGohAiAHQQhqIgcgD0kNAAwCCwALIAIpAAAhOiAHIAIpAAg3AAggByA6NwAAIApBGUgNACAEQRhqIQQDQCACKQAQITogBCACKQAYNwAIIAQgOjcAACACKQAgITogBCACKQAoNwAYIAQgOjcAECACQSBqIQIgBEEgaiIEIA9JDQALCyAGQYh/SwRAIAYhAwwLCyAFQeABaiAlQQdxQQxsaiICIA02AgggAiAMNgIEIAIgEDYCAAsgBiAJaiEJICVBAWohJSAQIC1qIAxqIS0MAQsLIAUoArABIAUoArQBRw0HIAUoAqwBQSBHDQcgDiAoayEQA0ACQCAOIBBMBEBBACECA0AgAkEDRg0CIDIgAkECdCIDaiADICZqKAIANgIAIAJBAWohAgwACwALIAVB4AFqIBBBB3FBDGxqIQoCfwJAIAgoAoTsAUECRgRAIAUoAswCIg8gCigCACIEaiIHIAgoAoDsASICSwRAIAIgD0cEQCACIA9rIgIgFCAJa0sNCyAJIA8gAhAfIAogBCACayIENgIAIAIgCWohCQsgBSAWNgLMAiAIQQA2AoTsAQJAAkACQCAEQYCABEoNACAJIAooAgQiDSAEaiIGaiAbSw0AIAZBIGogFCAJa00NAQsgBSAKKAIINgJQIAUgCikCADcDSCAJIBQgBUHIAGogBUHMAmogGSALIBcgIhAgIQYMAQsgBCAWaiEHIAQgCWohDCAKKAIIIQogFikAACE6IAkgFikACDcACCAJIDo3AAACQCAEQRFJDQAgHikAACE6IAkgHikACDcAGCAJIDo3ABAgBEEQa0ERSA0AIAlBIGohAiAeIQQDQCAEKQAQITogAiAEKQAYNwAIIAIgOjcAACAEKQAgITogAiAEKQAoNwAYIAIgOjcAECAEQSBqIQQgAkEgaiICIAxJDQALCyAMIAprIQIgBSAHNgLMAiAMIAtrIApJBEAgCiAMIBdrSw0PICIgIiACIAtrIgdqIgQgDWpPBEAgDUUNAiAMIAQgDfwKAAAMAgtBACAHayICBEAgDCAEIAL8CgAACyAHIA1qIQ0gDCAHayEMIAshAgsgCkEQTwRAIAIpAAAhOiAMIAIpAAg3AAggDCA6NwAAIA1BEUgNASAMIA1qIQcgDEEQaiEEA0AgAikAECE6IAQgAikAGDcACCAEIDo3AAAgAikAICE6IAQgAikAKDcAGCAEIDo3ABAgAkEgaiECIARBIGoiBCAHSQ0ACwwBCwJAIApBB00EQCAMIAItAAA6AAAgDCACLQABOgABIAwgAi0AAjoAAiAMIAItAAM6AAMgDCACIApBAnQiBEHgGmooAgBqIgIoAAA2AAQgAiAEQYAbaigCAGshAgwBCyAMIAIpAAA3AAALIA1BCUkNACAMIA1qIQcgDEEIaiIEIAJBCGoiAmtBD0wEQANAIAQgAikAADcAACACQQhqIQIgBEEIaiIEIAdJDQAMAgsACyACKQAAITogBCACKQAINwAIIAQgOjcAACANQRlIDQAgDEEYaiEEA0AgAikAECE6IAQgAikAGDcACCAEIDo3AAAgAikAICE6IAQgAikAKDcAGCAEIDo3ABAgAkEgaiECIARBIGoiBCAHSQ0ACwsgBkGJf08EQCAGIQMMDgsgGSEcIAYgCWoMAwsgB0EgayECAkACQCAHIBxLDQAgCSAKKAIEIhIgBGoiDGogAksNACAMQSBqIBQgCWtNDQELIAUgCigCCDYCYCAFIAopAgA3A1ggCSAUIAIgBUHYAGogBUHMAmogHCALIBcgIhAhIQwMAgsgBCAJaiEGIAooAgghCiAPKQAAITogCSAPKQAINwAIIAkgOjcAAAJAIARBEUkNACAPKQAQITogCSAPKQAYNwAYIAkgOjcAECAEQRBrQRFIDQAgD0EQaiECIAlBIGohBANAIAIpABAhOiAEIAIpABg3AAggBCA6NwAAIAIpACAhOiAEIAIpACg3ABggBCA6NwAQIAJBIGohAiAEQSBqIgQgBkkNAAsLIAYgCmshAiAFIAc2AswCIAYgC2sgCkkEQCAKIAYgF2tLDQ0gIiAiIAIgC2siB2oiBCASak8EQCASRQ0DIAYgBCAS/AoAAAwDC0EAIAdrIgIEQCAGIAQgAvwKAAALIAcgEmohEiAGIAdrIQYgCyECCyAKQRBPBEAgAikAACE6IAYgAikACDcACCAGIDo3AAAgEkERSA0CIAYgEmohByAGQRBqIQQDQCACKQAQITogBCACKQAYNwAIIAQgOjcAACACKQAgITogBCACKQAoNwAYIAQgOjcAECACQSBqIQIgBEEgaiIEIAdJDQALDAILAkAgCkEHTQRAIAYgAi0AADoAACAGIAItAAE6AAEgBiACLQACOgACIAYgAi0AAzoAAyAGIAIgCkECdCIEQeAaaigCAGoiAigAADYABCACIARBgBtqKAIAayECDAELIAYgAikAADcAAAsgEkEJSQ0BIAYgEmohByAGQQhqIgQgAkEIaiICa0EPTARAA0AgBCACKQAANwAAIAJBCGohAiAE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";
-
 const WORKER_URL = new URL("assets/basis-worker-BAC--lch.js", import.meta.url);
 const TRANSCODER_URL = new URL("assets/basis_transcoder-hUMjzRyR.js", import.meta.url);
 const WASM_URL = new URL("assets/basis_transcoder-Cs4NvtKU.wasm", import.meta.url);
@@ -13744,11 +19892,11 @@ function getPool({ transcoderPath, workerPath, workerLimit, features }) {
 * @param {string | ArrayBuffer | ArrayBuffer[]} urlOrArrayBuffer
 * @param {BasisOptions} [options]
 * @returns {Promise<BasisResult>}
-* @alias module:pex-loaders.transcodeBasis
+* @alias module:"pex-loaders".transcodeBasis
 */
 async function transcodeBasis(ctx, urlOrArrayBuffer, options = {}) {
 	const { transcoderPath, workerPath, workerLimit, colorSpace = "linear", transcodeConfig } = options;
-	const buffers = Array.isArray(urlOrArrayBuffer) ? urlOrArrayBuffer : urlOrArrayBuffer instanceof ArrayBuffer ? [urlOrArrayBuffer] : [await loadArrayBuffer(urlOrArrayBuffer)];
+	const buffers = Array.isArray(urlOrArrayBuffer) ? urlOrArrayBuffer : [urlOrArrayBuffer instanceof ArrayBuffer ? urlOrArrayBuffer : await loadArrayBuffer(urlOrArrayBuffer)];
 	const taskConfig = {
 		colorSpace,
 		...transcodeConfig
@@ -13773,8 +19921,13 @@ async function transcodeBasis(ctx, urlOrArrayBuffer, options = {}) {
 	return result;
 }
 
-let zstd;
 let zstdPending;
+const createZstd = async () => {
+	const { ZSTDDecoder } = await import("./_chunks/zstddec-DKjlpqeC.js");
+	const decoder = new ZSTDDecoder();
+	await decoder.init();
+	return decoder;
+};
 const KTX2ChannelETC1S = {
 	RGB: 0,
 	RRR: 3,
@@ -13788,8 +19941,7 @@ const KTX2ChannelUASTC = {
 	RRRG: 5
 };
 const getAlpha = ({ colorModel, samples }) => {
-	if (colorModel === 166) return (samples[0].channelType & 15) === KTX2ChannelUASTC.RGBA;
-	return samples.length === 2 && (samples[1].channelType & 15) === KTX2ChannelETC1S.AAA;
+	return colorModel === 166 ? (samples[0].channelType & 15) === KTX2ChannelUASTC.RGBA : samples.length === 2 && (samples[1].channelType & 15) === KTX2ChannelETC1S.AAA;
 };
 /**
 * @typedef {object} Ktx2Options
@@ -13823,7 +19975,7 @@ const getAlpha = ({ colorModel, samples }) => {
 * @param {string | ArrayBuffer} urlOrArrayBuffer
 * @param {Ktx2Options} [options]
 * @returns {Promise<Ktx2Result>}
-* @alias module:pex-loaders.transcodeKtx2
+* @alias module:"pex-loaders".transcodeKtx2
 */
 async function transcodeKtx2(ctx, urlOrArrayBuffer, { basisOptions = {} } = {}) {
 	const buffer = urlOrArrayBuffer instanceof ArrayBuffer ? urlOrArrayBuffer : await loadArrayBuffer(urlOrArrayBuffer);
@@ -13832,11 +19984,8 @@ async function transcodeKtx2(ctx, urlOrArrayBuffer, { basisOptions = {} } = {}) 
 	if (ktx.layerCount > 1) throw new Error("pex-loaders: loadKtx2 does not support array textures.");
 	if (ktx.faceCount > 1) throw new Error("pex-loaders: loadKtx2 does not support cube textures.");
 	const isZstd = ktx.supercompressionScheme === 2;
-	if (isZstd) {
-		zstd ??= new ZSTDDecoder();
-		zstdPending ??= zstd.init();
-		await zstdPending;
-	}
+	if (isZstd) zstdPending ??= createZstd();
+	const zstd = isZstd ? await zstdPending : null;
 	const { pixelWidth: width, pixelHeight: height } = ktx;
 	const levels = ktx.levels.map((level, index) => ({
 		index,
@@ -13865,386 +20014,7 @@ async function transcodeKtx2(ctx, urlOrArrayBuffer, { basisOptions = {} } = {}) 
 	};
 }
 
-const GL_NEAREST = 9728;
-const GL_NEAREST_MIPMAP_NEAREST = 9984;
-const GL_LINEAR_MIPMAP_NEAREST = 9985;
-const GL_NEAREST_MIPMAP_LINEAR = 9986;
-const GL_CLAMP_TO_EDGE = 33071;
-const GL_MIRRORED_REPEAT = 33648;
-const loadImageBitmap = async (blob) => await createImageBitmap(blob, {
-	premultiplyAlpha: "none",
-	colorSpaceConversion: "none"
-});
-const loadCrossOriginImage = (url) => loadImage({
-	url,
-	crossOrigin: "anonymous"
-});
-function magFilterToWebGPU(glFilter) {
-	return glFilter === GL_NEAREST ? "nearest" : "linear";
-}
-function minFilterToWebGPU(glFilter) {
-	switch (glFilter) {
-		case GL_NEAREST: return {
-			minFilter: "nearest",
-			mipmapFilter: "nearest",
-			hasMipmap: false
-		};
-		case GL_NEAREST_MIPMAP_NEAREST: return {
-			minFilter: "nearest",
-			mipmapFilter: "nearest",
-			hasMipmap: true
-		};
-		case GL_LINEAR_MIPMAP_NEAREST: return {
-			minFilter: "linear",
-			mipmapFilter: "nearest",
-			hasMipmap: true
-		};
-		case GL_NEAREST_MIPMAP_LINEAR: return {
-			minFilter: "nearest",
-			mipmapFilter: "linear",
-			hasMipmap: true
-		};
-		default: return {
-			minFilter: "linear",
-			mipmapFilter: "linear",
-			hasMipmap: true
-		};
-	}
-}
-function wrapToWebGPU(glWrap) {
-	switch (glWrap) {
-		case GL_CLAMP_TO_EDGE: return "clamp-to-edge";
-		case GL_MIRRORED_REPEAT: return "mirror-repeat";
-		default: return "repeat";
-	}
-}
-const KTX2_MIME = "image/ktx2";
-const isKtx2 = (image) => image.mimeType === KTX2_MIME || typeof image.uri === "string" && image.uri.split("?", 1)[0].endsWith(".ktx2");
-/**
-* Decodes every glTF image (bufferView-embedded, data URI, or external file)
-* into `image._img`, ready for texture upload.
-* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/image.schema.json
-*/
-async function resolveImages(json, options) {
-	if (!json.images) return;
-	const bufferViews = json.bufferViews ?? [];
-	const buffers = json.buffers ?? [];
-	await Promise.all(json.images.map(async (image) => {
-		if (isKtx2(image)) {
-			if (!options.ctx) {
-				console.warn("glTF loader: KHR_texture_basisu image skipped (resolveImages needs a ctx to pick a transcode target).");
-				return;
-			}
-			const buffer = image.bufferView === void 0 ? await loadArrayBuffer(decodeURIComponent([options.basePath, image.uri].join("/"))) : bufferViews[image.bufferView]._data;
-			image._ktx2 = await transcodeKtx2(options.ctx, buffer);
-			return;
-		}
-		if (image.bufferView !== void 0) {
-			const bufferView = bufferViews[image.bufferView];
-			bufferView.byteOffset = bufferView.byteOffset || 0;
-			const data = buffers[bufferView.buffer]._data.slice(bufferView.byteOffset, bufferView.byteOffset + bufferView.byteLength);
-			const blob = new Blob([data], { type: image.mimeType ?? "" });
-			image._img = options.supportImageBitmap ? await loadImageBitmap(blob) : await loadCrossOriginImage(URL.createObjectURL(blob));
-		} else if (image.uri !== void 0 && isBase64(image.uri)) image._img = await loadCrossOriginImage(image.uri);
-		else {
-			const url = decodeURIComponent([options.basePath, image.uri].join("/"));
-			image._img = options.supportImageBitmap ? await loadImageBitmap(await loadBlob(url, { mode: "cors" })) : await loadCrossOriginImage(url);
-		}
-	}));
-}
-/**
-* Picks the image a texture should load from.
-*
-* Extensions each nominate their own image, replacing `texture.source` — which
-* a required extension may omit entirely, since there is then no fallback to
-* describe. KHR_texture_basisu wins over EXT_texture_webp when both are
-* present: it stays GPU-compressed, where webp decodes to RGBA like any other
-* image.
-*/
-function resolveTextureSource(texture) {
-	const basisu = texture.extensions?.KHR_texture_basisu;
-	const webp = texture.extensions?.EXT_texture_webp;
-	return basisu?.source ?? webp?.source ?? texture.source;
-}
-/**
-* Resolves a glTF textureInfo (`{ index, texCoord, extensions }`) into a
-* MaterialTexture: the GPU texture is uploaded once per glTF texture index and
-* cached on the texture object (`texture._tex`) — reused across every material
-* field that references it. If two fields reference the same texture index
-* requesting different pixelFormats (e.g. one sRGB, one linear), the first
-* requested format wins; this mirrors the previous WebGL loader's behavior.
-*
-* Returns undefined when no image source is usable, so the material simply
-* renders without that map rather than failing the whole load.
-* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/textureInfo.schema.json
-*/
-function resolveTexture(materialTexture, gltf, ctx, samplerCache, pixelFormat) {
-	const { textures = [], images = [], samplers } = gltf;
-	const texture = textures[materialTexture.index];
-	const source = resolveTextureSource(texture);
-	if (source === void 0) {
-		console.warn(`glTF loader: texture ${materialTexture.index} has no image source this loader supports (extensions: ${Object.keys(texture.extensions ?? {}).join(", ") || "none"}).`);
-		return;
-	}
-	const image = images[source];
-	const samplerDef = texture.sampler === void 0 ? void 0 : samplers?.[texture.sampler];
-	const label = image.uri || image.name || "glTF image";
-	if (!texture._tex) {
-		const { minFilter, mipmapFilter, hasMipmap } = minFilterToWebGPU(samplerDef?.minFilter);
-		const { _ktx2: ktx2, _img: decoded } = image;
-		if (ktx2) texture._tex = createTexture(ctx, {
-			label,
-			width: ktx2.width,
-			height: ktx2.height,
-			format: ktx2.format,
-			mipLevels: ktx2.levels.map((level) => level.data)
-		});
-		else if (decoded) texture._tex = createTexture(ctx, {
-			label,
-			data: decoded,
-			format: pixelFormat ?? "rgba8unorm",
-			mipmap: hasMipmap
-		});
-		else {
-			console.warn(`glTF loader: image ${source} was never decoded (a KHR_texture_basisu payload resolveImages had no ctx for, or a failed load).`);
-			return;
-		}
-		if (texture.sampler !== void 0 && !samplerCache.has(texture.sampler)) {
-			const magFilter = magFilterToWebGPU(samplerDef?.magFilter);
-			const allLinear = hasMipmap && magFilter === "linear" && minFilter === "linear" && mipmapFilter === "linear";
-			samplerCache.set(texture.sampler, createSampler(ctx, {
-				magFilter,
-				minFilter,
-				mipmapFilter,
-				addressModeU: wrapToWebGPU(samplerDef?.wrapS),
-				addressModeV: wrapToWebGPU(samplerDef?.wrapT),
-				...allLinear && { maxAnisotropy: 16 }
-			}));
-		}
-	}
-	const sampler = texture.sampler === void 0 ? void 0 : samplerCache.get(texture.sampler);
-	const textureTransform = materialTexture.extensions?.KHR_texture_transform;
-	const texCoord = materialTexture.texCoord;
-	if (texCoord || textureTransform || sampler) return {
-		texture: texture._tex,
-		...sampler && { sampler },
-		...textureTransform,
-		texCoord: (textureTransform?.texCoord ?? texCoord) === 1 ? 1 : 0,
-		...textureTransform?.rotation !== void 0 && { rotation: -textureTransform.rotation }
-	};
-	return texture._tex;
-}
-
-/**
-* Resolves a glTF node's local transform, decomposing `matrix` into TRS when
-* present.
-* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/node.schema.json
-*/
-function resolveNodeTransform(node) {
-	if (node.matrix) {
-		const mn = create$1();
-		const matrix = node.matrix;
-		const scale = [
-			Math.hypot(matrix[0], matrix[1], matrix[2]),
-			Math.hypot(matrix[4], matrix[5], matrix[6]),
-			Math.hypot(matrix[8], matrix[9], matrix[10])
-		];
-		for (const col of [
-			0,
-			1,
-			2
-		]) {
-			mn[col] = matrix[col] / scale[0];
-			mn[col + 4] = matrix[col + 4] / scale[1];
-			mn[col + 8] = matrix[col + 8] / scale[2];
-		}
-		return {
-			position: [
-				node.matrix[12],
-				node.matrix[13],
-				node.matrix[14]
-			],
-			rotation: Array.from(fromMat4(create$2(), mn)),
-			scale
-		};
-	}
-	return {
-		position: node.translation || [
-			0,
-			0,
-			0
-		],
-		rotation: node.rotation || [
-			0,
-			0,
-			0,
-			1
-		],
-		scale: node.scale || [
-			1,
-			1,
-			1
-		]
-	};
-}
-
-/**
-* Resolves a glTF camera definition into a generic camera data object.
-* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/camera.schema.json
-*/
-function resolveCamera(camera, ctx) {
-	if (camera.type === "orthographic") return {
-		name: camera.name,
-		projection: "orthographic",
-		near: camera.orthographic.znear,
-		far: camera.orthographic.zfar,
-		left: -camera.orthographic.xmag,
-		right: camera.orthographic.xmag,
-		top: camera.orthographic.ymag,
-		bottom: -camera.orthographic.ymag
-	};
-	return {
-		name: camera.name,
-		projection: "perspective",
-		near: camera.perspective.znear,
-		far: camera.perspective.zfar ?? Infinity,
-		fov: camera.perspective.yfov,
-		aspect: camera.perspective.aspectRatio ?? ctx.width / ctx.height
-	};
-}
-
-/**
-* Resolves a KHR_lights_punctual light definition, caching the result on the
-* light object.
-* https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_lights_punctual
-*/
-function resolveLight(light) {
-	if (light._resolved) return light._resolved;
-	light._resolved = {
-		type: light.type,
-		name: light.name,
-		color: light.color ?? [
-			1,
-			1,
-			1
-		],
-		intensity: light.intensity ?? 1,
-		...(light.type === "point" || light.type === "spot") && { range: light.range },
-		...light.type === "spot" && {
-			innerConeAngle: light.spot?.innerConeAngle ?? 0,
-			outerConeAngle: light.spot?.outerConeAngle ?? Math.PI / 4
-		}
-	};
-	return light._resolved;
-}
-
-/**
-* Resolves a glTF accessor's data into a typed array (`accessor._data`),
-* caching the result on the accessor object. Handles bufferView byteStride
-* mismatches and sparse accessors.
-* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/accessor.schema.json
-*/
-function getAccessor(source, bufferViews) {
-	const accessor = source;
-	if (accessor._data) return accessor;
-	const numberOfComponents = GLTF_ACCESSOR_TYPE_COMPONENTS_NUMBER[accessor.type];
-	if (accessor.byteOffset === void 0) accessor.byteOffset = 0;
-	accessor._bufferView = bufferViews[accessor.bufferView];
-	const TypedArrayConstructor = WEBGL_TYPED_ARRAY_BY_COMPONENT_TYPES[accessor.componentType];
-	const itemBytes = GLTF_ACCESSOR_COMPONENT_TYPE_SIZE[accessor.componentType] * numberOfComponents;
-	const byteStride = accessor._bufferView.byteStride;
-	if (byteStride && byteStride !== itemBytes) {
-		accessor._data = new TypedArrayConstructor(accessor.count * numberOfComponents);
-		for (let i = 0; i < accessor.count; i++) accessor._data.set(new TypedArrayConstructor(accessor._bufferView._data, accessor.byteOffset + i * byteStride, numberOfComponents), i * numberOfComponents);
-	} else accessor._data = new TypedArrayConstructor(accessor._bufferView._data, accessor.byteOffset, accessor.count * numberOfComponents);
-	if (accessor.sparse !== void 0) {
-		const TypedArrayIndicesConstructor = WEBGL_TYPED_ARRAY_BY_COMPONENT_TYPES[accessor.sparse.indices.componentType];
-		const sparseIndices = new TypedArrayIndicesConstructor(bufferViews[accessor.sparse.indices.bufferView]._data, accessor.sparse.indices.byteOffset || 0, accessor.sparse.count);
-		const sparseValues = new TypedArrayConstructor(bufferViews[accessor.sparse.values.bufferView]._data, accessor.sparse.values.byteOffset || 0, accessor.sparse.count * numberOfComponents);
-		if (accessor._data !== null) accessor._data = accessor._data.slice();
-		let valuesIndex = 0;
-		for (let indicesIndex = 0; indicesIndex < sparseIndices.length; indicesIndex++) {
-			let dataIndex = sparseIndices[indicesIndex] * numberOfComponents;
-			for (let componentIndex = 0; componentIndex < numberOfComponents; componentIndex++) accessor._data[dataIndex++] = sparseValues[valuesIndex++];
-		}
-	}
-	return accessor;
-}
-
-/**
-* Resolves a glTF skin's inverse bind matrices. `joints` stays as raw node
-* indices — resolving them to entities is loaders/glTF/pex-renderer.ts's job.
-* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/skin.schema.json
-*/
-function resolveSkin(skin, gltf) {
-	const data = getAccessor(gltf.accessors[skin.inverseBindMatrices], gltf.bufferViews)._data;
-	const inverseBindMatrices = [];
-	for (let i = 0; i < data.length; i += 16) inverseBindMatrices.push(data.slice(i, i + 16));
-	return {
-		jointNodeIndices: skin.joints,
-		inverseBindMatrices
-	};
-}
-
-/**
-* Resolves an animation's channels/samplers into per-keyframe output arrays.
-* `weights` channels group output values by the target mesh's declared morph
-* target count (from the glTF document, not from any built entity).
-* https://github.com/KhronosGroup/glTF/blob/main/specification/2.0/schema/animation.schema.json
-*/
-function resolveAnimation(animation, gltf, index) {
-	const accessors = gltf.accessors;
-	const bufferViews = gltf.bufferViews;
-	const channels = animation.channels.map((channel) => {
-		const sampler = animation.samplers[channel.sampler];
-		const input = getAccessor(accessors[sampler.input], bufferViews);
-		const output = getAccessor(accessors[sampler.output], bufferViews);
-		const targetNode = gltf.nodes[channel.target.node];
-		const outputValues = output.normalized ? normalizeData(output._data) : output._data;
-		const stride = channel.target.path === "weights" ? gltf.meshes[targetNode.mesh].weights?.length ?? 1 : GLTF_ACCESSOR_TYPE_COMPONENTS_NUMBER[output.type];
-		const outputData = [];
-		for (let i = 0; i < outputValues.length; i += stride) outputData.push(Array.from(outputValues.slice(i, i + stride)));
-		return {
-			input: input._data,
-			output: outputData,
-			interpolation: sampler.interpolation ?? "LINEAR",
-			targetNodeIndex: channel.target.node,
-			path: channel.target.path
-		};
-	});
-	const duration = channels.reduce((duration, { input }) => Math.max(duration, input.at(-1) ?? 0), 0);
-	return {
-		name: animation.name || `Animation ${index}`,
-		duration,
-		channels
-	};
-}
-
-/**
-* @module typedArrayInterleave
-*/
-/**
-* Interleave n typed arrays
-*
-* @alias module:typedArrayInterleave
-* @param {TypedArray} ResultConstructor Returned typed array constructor
-* @param {Array} elements Number of elements to group for each typed array
-* @param {...TypedArray} arrays Arrays to interleave
-* @returns {TypedArray}
-*/
-function typedArrayInterleave(ResultConstructor, elements, ...arrays) {
-	const totalLength = arrays.reduce((total, arr) => total + arr.length, 0);
-	const result = new ResultConstructor(totalLength);
-	const stride = elements.reduce((a, b) => a + b);
-	for (let i = 0; i < totalLength; i++) {
-		let offset = 0;
-		for (let j = 0; j < elements.length; j++) for (let k = 0; k < elements[j]; k++) {
-			result[i * stride + offset] = arrays[j][elements[j] * i + k];
-			offset++;
-		}
-	}
-	return result;
-}
+var pex_loaders_exports = /* @__PURE__ */ __exportAll({ transcodeKtx2: () => transcodeKtx2 });
 
 /**
 * Decodes a Draco-compressed primitive into its geometry attributes, keyed by
@@ -14491,13 +20261,14 @@ function resolveAttributes(attributesMap, gltf, ctx) {
 		if (accessor.sparse) data = accessor._data;
 		if (accessor.normalized) data = normalizeData(data ?? accessor._data);
 		if (name === "COLOR_0" && accessor.type === "VEC3") data = typedArrayInterleave(Float32Array, [3, 1], data ?? accessor._data, new Float32Array(accessor.count).fill(1));
-		const joints = name === "JOINTS_0" ? accessor.componentType === WEBGL_CONSTANTS.UNSIGNED_BYTE ? {
+		let joints;
+		if (name === "JOINTS_0") joints = accessor.componentType === WEBGL_CONSTANTS.UNSIGNED_BYTE ? {
 			format: "uint8x4",
 			arrayStride: 4
 		} : {
 			format: "uint16x4",
 			arrayStride: 8
-		} : void 0;
+		};
 		if (data) attributes[name] = joints ? {
 			data,
 			...joints
@@ -14758,7 +20529,7 @@ async function loadGltfDocument(urlOrData, options) {
 		};
 		if (opts.includeCameras && Number.isInteger(node.camera)) {
 			resolved.cameraIndex = node.camera;
-			resolved.camera = resolveCamera(json.cameras[node.camera], ctx);
+			resolved.camera = resolveCamera(json.cameras[node.camera]);
 		}
 		const lightIndex = (node.extensions?.KHR_lights_punctual)?.light;
 		if (opts.includeLights && Number.isInteger(lightIndex)) {
@@ -14821,7 +20592,8 @@ function mapGeometry(geometry) {
 	else if (GEOMETRY_PASSTHROUGH.has(key)) result[key] = geometry[key];
 	else if (PEX_ATTRIBUTE_NAME_MAP[key]) result[PEX_ATTRIBUTE_NAME_MAP[key]] = geometry[key];
 	else if (key.startsWith("_")) {
-		const attributes = result.attributes ??= {};
+		result.attributes ??= {};
+		const attributes = result.attributes;
 		attributes[key.slice(1).toLowerCase()] = geometry[key];
 	} else console.debug(`${NAMESPACE} glTF loader: unsupported attribute`, key);
 	return result;
@@ -14879,7 +20651,7 @@ function buildLightComponent(light) {
 			innerConeAngle: light.innerConeAngle,
 			outerConeAngle: light.outerConeAngle
 		});
-		default: throw new Error(`Unexpected light type: ${light.type}`);
+		default: throw new Error(`Unexpected light type: ${String(light.type)}`);
 	}
 }
 function buildNode(nodeIndex, ctx, parentTransform, sceneEntities) {
@@ -14938,7 +20710,7 @@ function resolveSkins(ctx) {
 		const joints = node.skin.jointNodeIndices.map((jointNodeIndex) => ctx.nodeEntities.get(jointNodeIndex)[0]);
 		skinComponent.inverseBindMatrices = node.skin.inverseBindMatrices;
 		skinComponent.joints = joints;
-		skinComponent.jointMatrices = joints.map(() => create$1());
+		skinComponent.jointMatrices = joints.map(() => create$5());
 	});
 }
 function buildAnimations(document, nodeEntities) {
@@ -15174,6 +20946,7 @@ var shaders_exports = /* @__PURE__ */ __exportAll({
 	blit: () => blit_exports,
 	depthPass: () => depth_pass_exports,
 	depthResolve: () => depth_resolve_exports,
+	error: () => error_exports,
 	line: () => line_exports,
 	overlay: () => overlay_exports,
 	postProcessing: () => post_processing_exports,

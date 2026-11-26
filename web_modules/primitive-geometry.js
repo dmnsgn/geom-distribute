@@ -1,4 +1,4 @@
-import { r as __exportAll } from "./_chunks/rolldown-runtime-ppdSCyCg.js";
+import { r as __exportAll } from "./_chunks/rolldown-runtime-BuyAiOSE.js";
 
 /**
 * @module primitiveGeometry
@@ -1437,15 +1437,14 @@ function getPlaneCornerReference(value, half) {
 	return value < -half ? -half : value > half ? half : null;
 }
 /**
-* Whether the corner at [cx, cy] is rounded. `roundCorners` is a boolean or a
-* [-u-v, +u-v, +u+v, -u+v] array.
+* Whether the corner region containing [x, y] is rounded. `roundCorners` is a
+* boolean or a [-u-v, +u-v, +u+v, -u+v] array.
 *
 * @private
 */
-function isPlaneCornerRounded(cx, cy, roundCorners) {
-	if (cx === null || cy === null) return false;
+function isPlaneCornerRounded(x, y, roundCorners) {
 	if (roundCorners === true || roundCorners === false) return roundCorners;
-	return roundCorners[cx < 0 ? cy < 0 ? 0 : 3 : cy < 0 ? 1 : 2];
+	return roundCorners[x < 0 ? y < 0 ? 0 : 3 : y < 0 ? 1 : 2];
 }
 /**
 * A plane as one welded grid, optionally with rounded corners. su/sv are the
@@ -1483,7 +1482,7 @@ function computePlane(geometry, indices, su, sv, nu, nv, direction = "z", pw = 0
 		if (cornerRadius > 0) {
 			const cx = getPlaneCornerReference(x0, su / 2);
 			const cy = getPlaneCornerReference(y0, sv / 2);
-			if (isPlaneCornerRounded(cx, cy, roundCorners)) {
+			if (cx !== null && cy !== null && isPlaneCornerRounded(x0, y0, roundCorners)) {
 				const [dx, dy] = remapCornerOffset(x0 - cx, y0 - cy);
 				x = cx + dx;
 				y = cy + dy;
@@ -3674,6 +3673,11 @@ function cube({ sx = 1, sy = sx, sz = sx, nx = 1, ny = nx, nz = nx } = {}) {
 * @module primitiveGeometry
 * @ignore
 */
+const AXES = [
+	"x",
+	"y",
+	"z"
+];
 const DIRECTIONS = [
 	"x",
 	"-x",
@@ -3688,8 +3692,8 @@ const DIRECTIONS = [
 *
 * @private
 */
-function computeBox(geometry, indices, dims, center, fullSize) {
-	for (const direction of DIRECTIONS) {
+function computeBox(geometry, indices, { dims, center, faces }, fullSize) {
+	for (const direction of faces) {
 		const [u, v, w, flipU, flipV] = PLANE_DIRECTIONS[direction];
 		const su = dims[u];
 		const sv = dims[v];
@@ -3726,18 +3730,23 @@ function hollowCube({ sx = 1, sy = sx, sz = sx, thickness = sx * .2 } = {}) {
 	];
 	const t = thickness;
 	const boxes = [];
-	for (const su of [-1, 1]) for (const sv of [-1, 1]) for (const sw of [-1, 1]) boxes.push({
-		dims: [
-			t,
-			t,
-			t
-		],
-		center: [
-			su * (half[0] - t / 2),
-			sv * (half[1] - t / 2),
-			sw * (half[2] - t / 2)
-		]
-	});
+	for (const su of [-1, 1]) for (const sv of [-1, 1]) for (const sw of [-1, 1]) {
+		const signs = [
+			su,
+			sv,
+			sw
+		];
+		const inward = new Set(signs.map((s, i) => (s > 0 ? "-" : "") + AXES[i]));
+		boxes.push({
+			dims: [
+				t,
+				t,
+				t
+			],
+			center: signs.map((s, i) => s * (half[i] - t / 2)),
+			faces: DIRECTIONS.filter((d) => !inward.has(d))
+		});
+	}
 	for (let axis = 0; axis < 3; axis++) {
 		const [u, v] = [
 			0,
@@ -3758,24 +3767,27 @@ function hollowCube({ sx = 1, sy = sx, sz = sx, thickness = sx * .2 } = {}) {
 			];
 			center[u] = su * (half[u] - t / 2);
 			center[v] = sv * (half[v] - t / 2);
+			const ends = /* @__PURE__ */ new Set([AXES[axis], `-${AXES[axis]}`]);
 			boxes.push({
 				dims,
-				center
+				center,
+				faces: DIRECTIONS.filter((d) => !ends.has(d))
 			});
 		}
 	}
-	const size = boxes.length * 6 * 4;
+	const faceCount = boxes.reduce((sum, { faces }) => sum + faces.length, 0);
+	const size = faceCount * 4;
 	const geometry = {
 		positions: new Float32Array(size * 3),
 		normals: new Float32Array(size * 3),
 		uvs: new Float32Array(size * 2),
-		cells: new (getCellsTypedArray(size))(boxes.length * 6 * 2 * 3)
+		cells: new (getCellsTypedArray(size))(faceCount * 2 * 3)
 	};
 	const indices = {
 		vertex: 0,
 		cell: 0
 	};
-	for (const { dims, center } of boxes) computeBox(geometry, indices, dims, center, fullSize);
+	for (const box of boxes) computeBox(geometry, indices, box, fullSize);
 	return geometry;
 }
 

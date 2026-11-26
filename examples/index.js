@@ -1,4 +1,4 @@
-import { distribute } from "../index.js";
+import { distribute } from "geom-distribute";
 
 import * as gpu from "pex-gpu";
 import { quat } from "pex-math";
@@ -65,7 +65,7 @@ const cameraEntity = world.add(
     postProcessing: components.postProcessing({
       smaa: components.postProcessing.smaa(),
     }),
-    orbiter: components.orbiter({ element: ctx.canvas }),
+    controls: components.controls.orbit(),
   }),
 );
 world.add(
