@@ -96,19 +96,20 @@ export function distribute(geometry, options = {}) {
     barycentrics: new Float32Array(0),
   };
   if (totalWeight > 0) {
-    sample =
-      density === undefined
-        ? sampleCount(
-            faceWeights,
-            poisson ? target * oversampling : target,
-            random,
-          )
-        : sampleDensity(
-            faceWeights,
-            Math.min(Math.max(0, density), maxCount / totalWeight),
-            maxCount,
-            random.int(2 ** 32),
-          );
+    if (density === undefined) {
+      sample = sampleCount(
+        faceWeights,
+        poisson ? target * oversampling : target,
+        random,
+      );
+    } else {
+      sample = sampleDensity(
+        faceWeights,
+        Math.min(Math.max(0, density), maxCount / totalWeight),
+        maxCount,
+        random.int(2 ** 32),
+      );
+    }
   }
 
   let pointPositions = interpolate(positions, 3, cells, sample);
