@@ -1,6 +1,6 @@
 {
   "name": "geom-distribute",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Distribute points on the faces of a triangle mesh: by count or density, random or Poisson disk, weighted by a per-vertex density, with stable per-face seeds and interpolated vertex attributes.",
   "keywords": [
     "geom",
